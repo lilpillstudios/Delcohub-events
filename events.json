@@ -1,189 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-11-29T17:58:46.841505+00:00",
+  "scraped_at": "2026-11-30T22:43:52.640197+00:00",
   "horizon_days": 180,
   "event_count": 463,
   "listings": [
-    {
-      "id": "ev-wayne-hired-hands-the-eagles-friends-tribute-ban-c3ed18",
-      "name": "Hired Hands: The Eagles & Friends Tribute Band at 118 North",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Hired Hands: The Eagles & Friends Tribute Band at 118 North Sunday, November 29, 2026 Doors: 6:30 PM | Show: 7:30 PM 21+ Unless Accompanied by Parent or Legal Guardian...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-11-29",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1476931197101949/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/d3ee9101-20ef-4d14-b7c2-83b499685949.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Nov 29",
-      "nextDate": "2026-11-29",
-      "dates": [
-        "2026-11-29"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-kenn-kweder-the-men-from-wawa-at-118-north-71f444",
-      "name": "Kenn Kweder & the Men From Wawa at 118 North",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Kenn Kweder & the Men From Wawa at 118 North Sunday, November 29, 2026 Doors: 3:00 PM | Show: 4:00 PM 21+ Unless Accompanied by Parent or Legal Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-11-29",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1074100632146371/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/220822T170928%7Ct15kFHOqLEekjkyjQUm09A.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Nov 29",
-      "nextDate": "2026-11-29",
-      "dates": [
-        "2026-11-29"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-aldan-miracle-on-34th-street-431e1e",
-      "name": "Miracle on 34th Street",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "faith",
-        "holiday",
-        "lifestyle"
-      ],
-      "shortDescription": "The holiday classic comes to life on stage!",
-      "address": "Colonial Playhouse, Aldan, PA",
-      "town": "Aldan",
-      "lat": 39.916243,
-      "lng": -75.294573,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-13",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://colonialplayhouse.net/miracle-34/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/sUZGwfmCmkeUcNCadXPf7w.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Sat, Sun, Nov 29 - Dec 13",
-      "nextDate": "2026-11-29",
-      "dates": [
-        "2026-11-29",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "occurrences": 7
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-11-29",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "20 dates, Nov 29 - Jan 2",
-      "nextDate": "2026-11-29",
-      "dates": [
-        "2026-11-29",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 20
-    },
     {
       "id": "ev-wayne-3d-printer-for-teens-b6e34c",
       "name": "3D Printer for Teens",
@@ -1141,6 +961,62 @@
       "occurrences": 1
     },
     {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-03",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "19 dates, Dec 3 - Jan 2",
+      "nextDate": "2026-12-03",
+      "dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 19
+    },
+    {
       "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
       "name": "Thursday Karaoke at Casey's Restaurant (Drexel Hill - Delaware County",
       "category": "events",
@@ -1478,6 +1354,51 @@
         "2026-12-04"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-aldan-miracle-on-34th-street-431e1e",
+      "name": "Miracle on 34th Street",
+      "category": "events",
+      "subcategories": [
+        "christmas",
+        "faith",
+        "holiday",
+        "lifestyle"
+      ],
+      "shortDescription": "The holiday classic comes to life on stage!",
+      "address": "Colonial Playhouse, Aldan, PA",
+      "town": "Aldan",
+      "lat": 39.916243,
+      "lng": -75.294573,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-13",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://colonialplayhouse.net/miracle-34/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/sUZGwfmCmkeUcNCadXPf7w.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Sat, Sun, Dec 4 - Dec 13",
+      "nextDate": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "occurrences": 6
     },
     {
       "id": "ev-newtown-square-squash-boys-jv-masa-3bbddc",
@@ -12555,6 +12476,47 @@
       "occurrences": 1
     },
     {
+      "id": "ev-chester-voices-of-freedom-gospel-celebration-57c1d9",
+      "name": "Voices of Freedom Gospel Celebration",
+      "category": "events",
+      "subcategories": [
+        "destinations",
+        "faith",
+        "holiday",
+        "lifestyle"
+      ],
+      "shortDescription": "The NANBPWC, Inc. – Chester Club invites church choirs and singing/music groups to be part of the Voices of Freedom Gospel Celebration – a special Black History Month...",
+      "address": "Chester High School, Chester, PA",
+      "town": "Chester",
+      "lat": 39.849322,
+      "lng": -75.368409,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group",
+        "historic"
+      ],
+      "hours": {},
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.chestercity.com/event/voices-of-freedom-gospel-celebration/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/08e27546-cb90-4eb6-9150-6c0c7d7bf89b.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Feb 6",
+      "nextDate": "2027-02-06",
+      "dates": [
+        "2027-02-06"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-widener-pride-men-s-basketball-vs-messia-d6282c",
       "name": "Widener Pride: Men's Basketball vs Messiah",
       "category": "events",
@@ -13546,6 +13508,44 @@
       "nextDate": "2027-02-17",
       "dates": [
         "2027-02-17"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-bryn-mawr-understanding-the-upper-school-course-54cf15",
+      "name": "Understanding the Upper School Course Selection",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "learning"
+      ],
+      "shortDescription": "Understanding the Upper School Course Selection at The Agnes Irwin School in Bryn Mawr.",
+      "address": "The Agnes Irwin School, Bryn Mawr, PA",
+      "town": "Bryn Mawr",
+      "lat": 40.028689,
+      "lng": -75.350103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-18",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-801-1869",
+      "website": "https://agnesirwin-org.zoom.us/j/91894977711",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c78057ba-b40c-484a-a845-22ab8e251692.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Feb 18",
+      "nextDate": "2027-02-18",
+      "dates": [
+        "2027-02-18"
       ],
       "occurrences": 1
     },
