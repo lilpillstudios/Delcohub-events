@@ -1,211 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-02T07:03:04.607785+00:00",
+  "scraped_at": "2026-12-03T11:44:53.652801+00:00",
   "horizon_days": 180,
-  "event_count": 467,
+  "event_count": 469,
   "listings": [
-    {
-      "id": "ev-wayne-chess-club-634d75",
-      "name": "Chess Club",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "games",
-        "health-wellness",
-        "learning"
-      ],
-      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-23",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17971793",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wednesdays, Dec 2 - Dec 23",
-      "nextDate": "2026-12-02",
-      "dates": [
-        "2026-12-02",
-        "2026-12-09",
-        "2026-12-16",
-        "2026-12-23"
-      ],
-      "occurrences": 4
-    },
-    {
-      "id": "media-dining-under-the-stars",
-      "name": "Dining Under the Stars",
-      "category": "events",
-      "subcategories": [
-        "food-festival",
-        "street-dining"
-      ],
-      "shortDescription": "Media's signature warm-weather event closing State Street so restaurants serve al fresco dinners under string lights.",
-      "address": "State St, Media, PA 19063",
-      "town": "Media",
-      "lat": 39.9166,
-      "lng": -75.388,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "date",
-        "group",
-        "family"
-      ],
-      "hours": {},
-      "startDate": "",
-      "endDate": "",
-      "recurring": "weekly",
-      "venueId": "media-state-street-district",
-      "phone": "",
-      "website": "",
-      "images": [],
-      "featured": false,
-      "localsGuide": false,
-      "source": "visitdelco.com",
-      "needsVerify": true,
-      "schedule": "Wednesdays, June-August",
-      "nextDate": "2026-12-02",
-      "imageUrl": "",
-      "occurrences": 1,
-      "dates": [
-        "2026-12-02"
-      ]
-    },
-    {
-      "id": "ev-chester-pre-kwanzaa-celebration-8170d4",
-      "name": "Pre-Kwanzaa Celebration",
-      "category": "events",
-      "subcategories": [
-        "destinations",
-        "holiday",
-        "lifestyle"
-      ],
-      "shortDescription": "Come enjoy fellowship and learn about this cultural tradition!",
-      "address": "Michelle M. Davis Belonging Lounge, Chester, PA",
-      "town": "Chester",
-      "lat": 39.84956,
-      "lng": -75.35575,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-02",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.widener.edu/events/pre-kwanzaa-celebration",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3e539077-7473-4b1e-88e9-cd12f3ba6917.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 2",
-      "nextDate": "2026-12-02",
-      "dates": [
-        "2026-12-02"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-the-wonton-soups-at-118-north-c3c637",
-      "name": "The Wonton Soups at 118 North",
-      "category": "events",
-      "subcategories": [
-        "food",
-        "food-drink",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "The Wonton Soups at 118 North Wednesday, December 2, 2026 Doors: 5:30 PM | Show: 7:30 PM 21+ Unless Accompanied by Parent or Legal Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-02",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/2255579255233616/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6e2f509b-30a3-4bcb-a676-4ab5c83e2641.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 2",
-      "nextDate": "2026-12-02",
-      "dates": [
-        "2026-12-02"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-chester-widener-pride-men-s-basketball-vs-easter-e89c6f",
-      "name": "Widener Pride: Men's Basketball vs Eastern",
-      "category": "events",
-      "subcategories": [
-        "special-audience",
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Men's Basketball vs Eastern Streaming Video: https://gomacsports.tv/widenerpride/",
-      "address": "Schwartz Center, Chester, PA",
-      "town": "Chester",
-      "lat": 39.84956,
-      "lng": -75.35575,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-02",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://widenerpride.com/calendar.aspx?game_id=14656&amp;sport_id=3",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 2",
-      "nextDate": "2026-12-02",
-      "dates": [
-        "2026-12-02"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-newtown-square-boston-alumni-social-ce3f84",
       "name": "Boston Alumni Social",
@@ -1775,6 +1573,43 @@
       "occurrences": 1
     },
     {
+      "id": "ev-drexel-hill-usher-vs-chris-brown-ffe247",
+      "name": "Usher Vs Chris Brown",
+      "category": "events",
+      "subcategories": [
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "2 of RnB’s Greats Go Head To Head .. Whose Catalog is better ? You decide !!!",
+      "address": "Casey's Drexel Hill, Drexel Hill, PA",
+      "town": "Drexel Hill",
+      "lat": 39.959937,
+      "lng": -75.288952,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-05",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/usher-vs-chris-brown-tickets-2005513064563",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Dc-DywXZn0-VRQPlj4HCZg.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 5",
+      "nextDate": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-wayne-oratorio-society-concert-messiah-750e30",
       "name": "Wayne Oratorio Society Concert: Messiah",
       "category": "events",
@@ -3040,6 +2875,48 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-chess-club-634d75",
+      "name": "Chess Club",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "games",
+        "health-wellness",
+        "learning"
+      ],
+      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-23",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/17290379",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wednesdays, Dec 9 - Dec 23",
+      "nextDate": "2026-12-09",
+      "dates": [
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-23"
+      ],
+      "occurrences": 3
+    },
+    {
       "id": "ev-wayne-cozy-crafting-for-teens-4a8e39",
       "name": "Cozy Crafting for Teens",
       "category": "events",
@@ -3077,6 +2954,46 @@
         "2026-12-09"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "media-dining-under-the-stars",
+      "name": "Dining Under the Stars",
+      "category": "events",
+      "subcategories": [
+        "food-festival",
+        "street-dining"
+      ],
+      "shortDescription": "Media's signature warm-weather event closing State Street so restaurants serve al fresco dinners under string lights.",
+      "address": "State St, Media, PA 19063",
+      "town": "Media",
+      "lat": 39.9166,
+      "lng": -75.388,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "date",
+        "group",
+        "family"
+      ],
+      "hours": {},
+      "startDate": "",
+      "endDate": "",
+      "recurring": "weekly",
+      "venueId": "media-state-street-district",
+      "phone": "",
+      "website": "",
+      "images": [],
+      "featured": false,
+      "localsGuide": false,
+      "source": "visitdelco.com",
+      "needsVerify": true,
+      "schedule": "Wednesdays, June-August",
+      "nextDate": "2026-12-09",
+      "imageUrl": "",
+      "occurrences": 1,
+      "dates": [
+        "2026-12-09"
+      ]
     },
     {
       "id": "ev-wayne-gentle-yoga-and-meditation-135d96",
@@ -4155,6 +4072,42 @@
       "website": "https://newlingristmill.org/habitat-stewards/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/O-Y2Bs_Wak2KG7bfvcoJpQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 12",
+      "nextDate": "2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-bryn-mawr-holiday-sound-immersion-59171f",
+      "name": "Holiday Sound Immersion",
+      "category": "events",
+      "subcategories": [
+        "holiday"
+      ],
+      "shortDescription": "The holiday season can be full of activity. Take an evening to slow down, settle in, and make space for rest.",
+      "address": "Medley Arts Center, Bryn Mawr, PA",
+      "town": "Bryn Mawr",
+      "lat": 40.02467,
+      "lng": -75.326,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-12",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/holiday-sound-immersion-tickets-2005394260216",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/W0DfaNq12Uu0ad9mWcihvw.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -6292,6 +6245,44 @@
       "occurrences": 1
     },
     {
+      "id": "ev-chester-jingle-with-johnnie-live-music-experienc-79b9da",
+      "name": "Jingle with Johnnie - Live Music Experience",
+      "category": "events",
+      "subcategories": [
+        "live-music",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "A little jingle, a whole lot of soul! Come for the live music, stay for the vibe. R&B favorites, sing-alongs, and a little holiday cheer.",
+      "address": "Everybody Eats, Chester, PA",
+      "town": "Chester",
+      "lat": 39.848032,
+      "lng": -75.360686,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-19",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/jingle-with-johnnie-live-music-experience-tickets-2004987737295",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/RQHomnUfnk-uY_R75s0d8w.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 19",
+      "nextDate": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-luther-relives-ugo-f66b92",
       "name": "Luther ReLives & UGO",
       "category": "events",
@@ -6402,6 +6393,46 @@
       "nextDate": "2026-12-19",
       "dates": [
         "2026-12-19"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-delco-winter-social-a-holiday-fundrai-981216",
+      "name": "Delco Winter Social: A Holiday Fundraiser for Delco Historical Society",
+      "category": "events",
+      "subcategories": [
+        "civic",
+        "fundraiser",
+        "live-music",
+        "music"
+      ],
+      "shortDescription": "Delco Historical Society presents the Delco Winter Social, a fundraiser party to help us close out the year! Food, live music, and prizes!",
+      "address": "Warehouse3Live, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901413,
+      "lng": -75.349694,
+      "priceTier": 2,
+      "tags": [
+        "group",
+        "historic"
+      ],
+      "hours": {},
+      "startDate": "2026-12-20",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/delco-winter-social-a-holiday-fundraiser-for-delco-historical-society-tickets-2004770455399",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9GgP04yIqkSgC7kZ2nMg6Q.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Dec 20",
+      "nextDate": "2026-12-20",
+      "dates": [
+        "2026-12-20"
       ],
       "occurrences": 1
     },
@@ -15504,6 +15535,44 @@
       "nextDate": "2027-03-22",
       "dates": [
         "2027-03-22"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-lansdowne-rob-schneider-489829",
+      "name": "Rob Schneider",
+      "category": "events",
+      "subcategories": [
+        "live-music",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Rob Schneider at Lansdowne Theater in Lansdowne.",
+      "address": "Lansdowne Theater, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.939419,
+      "lng": -75.272179,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-03-26",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.etix.com/ticket/p/90094761/rob-schneider-lansdowne-lansdowne-theater?fbclid=IwY2xjawV9NqZleHRuA2FlbQIxMABwZG9mBWJyaWQRMUt0ZWVuZDBlMDJQMXlxR0JzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEffegeaJaIOvgIWH78dx0TH0rN00RBupIUelr4DYHuMT_kQSMz9i4C7ixHkR4_aem_4_Hbe0tt8JR1GDOzqSvPbA",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/-lN6AcWpDECKi8ei3dgKAw.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Mar 26",
+      "nextDate": "2027-03-26",
+      "dates": [
+        "2027-03-26"
       ],
       "occurrences": 1
     },
