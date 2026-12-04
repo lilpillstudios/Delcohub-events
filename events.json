@@ -1,437 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-03T11:44:53.652801+00:00",
+  "scraped_at": "2026-12-04T18:08:34.075041+00:00",
   "horizon_days": 180,
-  "event_count": 469,
+  "event_count": 464,
   "listings": [
-    {
-      "id": "ev-newtown-square-boston-alumni-social-ce3f84",
-      "name": "Boston Alumni Social",
-      "category": "events",
-      "subcategories": [
-        "destinations"
-      ],
-      "shortDescription": "Boston Alumni Social at a Delco venue in Newtown Square.",
-      "address": "Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/51fb3e9f-8aca-4381-a3f0-b5a499fcbeac.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-lansdowne-david-jacobs-strain-and-bob-beach-at-l-1ae628",
-      "name": "David Jacobs-Strain and Bob Beach at Lansdowne Folk Club",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Lansdowne Folk Club presents multi-generational bicoastal roots duo David Jacobs-Strain and Bob Beach on Thursday, December 3, 2026.",
-      "address": "Lansdowne Folk Club, Lansdowne, PA",
-      "town": "Lansdowne",
-      "lat": 39.935566,
-      "lng": -75.272017,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://folkclub.org",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/XqUE96VV7EaryUuvX67Vxg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-four-lean-hounds-at-118-north-58c2a0",
-      "name": "Four Lean Hounds at 118 North",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Four Lean Hounds at 118 North Thursday, December 3, 2026 Doors: 6:00 PM | Show: 8:00 PM 21+ Unless Accompanied by Parent or Legal Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1986505925335995/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/96f6c056-3947-4861-bad5-eee763bc4463.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-radnor-holiday-cooking-class-entertaining-with-h-d0004e",
-      "name": "Holiday Cooking Class: Entertaining with Hors d'Oeuvres",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "learning"
-      ],
-      "shortDescription": "Make holiday entertaining easy, elegant, and delicious! Join Chef Koren and the Koren’s Kitchen culinary team for festive, hands-on cooking.",
-      "address": "Koren's Kitchen Catering & Private Events, Radnor, PA",
-      "town": "Radnor",
-      "lat": 40.048414,
-      "lng": -75.355823,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/holiday-cooking-class-entertaining-with-hors-doeuvres-tickets-2004481548270",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/gGLoKkvZ4Uq1KXuFEqqPQg.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-havertown-keep-the-change-c547a5",
-      "name": "Keep the Change",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "live-music",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "KEEP THE CHANGE BAND was founded in 2011 by Jeff Perlman along with former member Rowland Adamoli.",
-      "address": "Barnaby's Havertown, Havertown, PA",
-      "town": "Havertown",
-      "lat": 39.976545,
-      "lng": -75.334958,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.bandsintown.com/e/108571374?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=event",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cf7b575e-9163-4377-aa9d-54d6f1017ad9.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-lecture-the-language-of-painting-fabric-as-ff1c58",
-      "name": "Lecture: The Language of Painting Fabric as a Vehicle for Gesture with Maggie Siner",
-      "category": "events",
-      "subcategories": [
-        "learning",
-        "lifestyle",
-        "multicultural",
-        "talks-lectures"
-      ],
-      "shortDescription": "Maggie Siner, accomplished painter and inspiring teacher will lead you on a voyage into the inner world of the artist's visual thinking focusing on drapery as an...",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2184/lecture-the-language-of-painting-fabric-as-a-vehicle-for-gesture-with-maggie-siner",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/aVttpEaaF0CqSFxV0mWt4w.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-tail-waggin-tutors-70c78c",
-      "name": "Tail Waggin' Tutors",
-      "category": "events",
-      "subcategories": [
-        "lifestyle",
-        "literary-arts"
-      ],
-      "shortDescription": "Peter Rabbit Room - Registration required - Grades K-5th Practice reading to therapy dogs Benny and Chewy.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17980268",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/0f2575b7-6157-40f2-9d56-21499a4ccb9a.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-tech-help-classes-for-adults-55-2-3pm-and-0a69df",
-      "name": "Tech Help Classes for Adults 55 (2-3pm) and Walk-In Help (3-4pm)",
-      "category": "events",
-      "subcategories": [
-        "civic",
-        "classes",
-        "fitness",
-        "learning"
-      ],
-      "shortDescription": "Tech Help Classes for Adults 55 Thursday, 12/3 Class 2-3pm Walk-in- 3-4 Conference Room Francis Lyons is Wayne Senior Center's 'Digital Navigator', offering technology...",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17605417",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3cb0182a-32ed-447f-8670-a1b9d369e732.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 3",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "19 dates, Dec 3 - Jan 2",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 19
-    },
-    {
-      "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
-      "name": "Thursday Karaoke at Casey's Restaurant (Drexel Hill - Delaware County",
-      "category": "events",
-      "subcategories": [
-        "food",
-        "food-drink",
-        "open-mic",
-        "performing-arts"
-      ],
-      "shortDescription": "Sing your heart out at Casey's Restaurant every Thursday night with some karaoke fun in Drexel Hill, Delaware County, PA! Starts at 8pm.",
-      "address": "Casey's Saloon & Restaurant, Drexel Hill, PA",
-      "town": "Drexel Hill",
-      "lat": 39.960126,
-      "lng": -75.288562,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-03",
-      "endDate": "2027-05-27",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/thursday-karaoke-at-caseys-restaurant-drexel-hill-delaware-county-pa-tickets-1061653848239",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pgpVzPSpoUaADfBllel6lw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thursdays, Dec 3 - May 27",
-      "nextDate": "2026-12-03",
-      "dates": [
-        "2026-12-03",
-        "2026-12-10",
-        "2026-12-17",
-        "2026-12-24",
-        "2026-12-31",
-        "2027-01-07",
-        "2027-01-14",
-        "2027-01-21",
-        "2027-01-28",
-        "2027-02-04",
-        "2027-02-11",
-        "2027-02-18",
-        "2027-02-25",
-        "2027-03-04",
-        "2027-03-11",
-        "2027-03-18",
-        "2027-03-25",
-        "2027-04-01",
-        "2027-04-08",
-        "2027-04-15",
-        "2027-04-22",
-        "2027-04-29",
-        "2027-05-06",
-        "2027-05-13",
-        "2027-05-20",
-        "2027-05-27"
-      ],
-      "occurrences": 26
-    },
     {
       "id": "ev-chester-3rd-sunday-collaboration-choir-dc6e76",
       "name": "3rd Sunday Collaboration Choir",
@@ -868,6 +440,61 @@
         "2026-12-04"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "18 dates, Dec 4 - Jan 2",
+      "nextDate": "2026-12-04",
+      "dates": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 18
     },
     {
       "id": "ev-lansdowne-tommy-james-the-shondells-effec5",
@@ -2574,7 +2201,7 @@
       ],
       "hours": {},
       "startDate": "2026-12-08",
-      "endDate": "2027-05-25",
+      "endDate": "2027-06-01",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -2585,7 +2212,7 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Tuesdays, Dec 8 - May 25",
+      "schedule": "Tuesdays, Dec 8 - Jun 1",
       "nextDate": "2026-12-08",
       "dates": [
         "2026-12-08",
@@ -2612,9 +2239,10 @@
         "2027-05-04",
         "2027-05-11",
         "2027-05-18",
-        "2027-05-25"
+        "2027-05-25",
+        "2027-06-01"
       ],
-      "occurrences": 25
+      "occurrences": 26
     },
     {
       "id": "ev-wayne-preschool-ballet-3317b3",
@@ -3611,6 +3239,108 @@
         "2026-12-10"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-thriving-thursday-laughter-yoga-570f3f",
+      "name": "Thriving Thursday Laughter Yoga",
+      "category": "events",
+      "subcategories": [
+        "health-wellness",
+        "lifestyle"
+      ],
+      "shortDescription": "When's the last time you had a really good, cleansing laugh?",
+      "address": "Park Avenue Community Center (PAC Center) - Park Avenue Room, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-10",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://laughteryogawithalexa.com/laughter-club/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3g9KlwrpRUuk_OIV0_N4sQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Dec 10",
+      "nextDate": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
+      "name": "Thursday Karaoke at Casey's Restaurant (Drexel Hill - Delaware County",
+      "category": "events",
+      "subcategories": [
+        "food",
+        "food-drink",
+        "open-mic",
+        "performing-arts"
+      ],
+      "shortDescription": "Sing your heart out at Casey's Restaurant every Thursday night with some karaoke fun in Drexel Hill, Delaware County, PA! Starts at 8pm.",
+      "address": "Casey's Saloon & Restaurant, Drexel Hill, PA",
+      "town": "Drexel Hill",
+      "lat": 39.960126,
+      "lng": -75.288562,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-10",
+      "endDate": "2027-05-27",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/thursday-karaoke-at-caseys-restaurant-drexel-hill-delaware-county-pa-tickets-1061653848239",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pgpVzPSpoUaADfBllel6lw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thursdays, Dec 10 - May 27",
+      "nextDate": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-12-17",
+        "2026-12-24",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-28",
+        "2027-02-04",
+        "2027-02-11",
+        "2027-02-18",
+        "2027-02-25",
+        "2027-03-04",
+        "2027-03-11",
+        "2027-03-18",
+        "2027-03-25",
+        "2027-04-01",
+        "2027-04-08",
+        "2027-04-15",
+        "2027-04-22",
+        "2027-04-29",
+        "2027-05-06",
+        "2027-05-13",
+        "2027-05-20",
+        "2027-05-27"
+      ],
+      "occurrences": 25
     },
     {
       "id": "ev-wayne-wine-d-through-wayne-happy-holidays-f67145",
@@ -16532,6 +16262,41 @@
       "occurrences": 1
     },
     {
+      "id": "ev-bryn-mawr-conversation-galante-6db369",
+      "name": "Conversation Galante",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "Dialogues of Mortals and Gods",
+      "address": "Bryn Mawr, PA",
+      "town": "Bryn Mawr",
+      "lat": 40.00273,
+      "lng": -75.36424,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-04-25",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/conversation-galante-tickets-2000231369872",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/JYHyJ74ejUy4fa-hlDdFOw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Apr 25",
+      "nextDate": "2027-04-25",
+      "dates": [
+        "2027-04-25"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-senior-lunch-ed6659",
       "name": "Senior Lunch",
       "category": "events",
@@ -17496,6 +17261,44 @@
       "nextDate": "2027-05-27",
       "dates": [
         "2027-05-27"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-newtown-square-ms-bbq-797263",
+      "name": "MS BBQ",
+      "category": "events",
+      "subcategories": [
+        "food",
+        "food-drink"
+      ],
+      "shortDescription": "MS BBQ at Minnick Porch in Newtown Square.",
+      "address": "Minnick Porch, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.98678,
+      "lng": -75.40103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-06-01",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/2833a197-150d-419a-98fb-dd3e9cb4ae62.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tue, Jun 1",
+      "nextDate": "2027-06-01",
+      "dates": [
+        "2027-06-01"
       ],
       "occurrences": 1
     },
