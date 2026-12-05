@@ -1,539 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-04T18:08:34.075041+00:00",
+  "scraped_at": "2026-12-05T18:11:05.108997+00:00",
   "horizon_days": 180,
-  "event_count": 464,
+  "event_count": 458,
   "listings": [
-    {
-      "id": "ev-chester-3rd-sunday-collaboration-choir-dc6e76",
-      "name": "3rd Sunday Collaboration Choir",
-      "category": "events",
-      "subcategories": [
-        "civic",
-        "concert",
-        "fundraiser",
-        "music"
-      ],
-      "shortDescription": "6th Anniversary & Benefit concert supporting Upcoming Album Recording & Community Outreach Holiday Dinner Giveaways & Homeless Survival Kits",
-      "address": "St. Luke Community Christian Church, Chester, PA",
-      "town": "Chester",
-      "lat": 39.839459,
-      "lng": -75.378225,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/3rd-sunday-collaboration-choir-tickets-2004950454782",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/qpagp-NNLUuCuxBOTnaQ0Q.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-boys-jv-v-friends-cent-9a1240",
-      "name": "Basketball - Boys JV v Friends Central",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Boys JV v Friends Central",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/71fb6e77-be06-4af3-87c9-8c3c6563f966.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-boys-varsity-v-friends-f482b7",
-      "name": "Basketball - Boys Varsity v Friends Central",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Boys Varsity v Friends Central",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dce3bfdb-89e5-4b34-a3fc-0a2507a30f0e.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-girls-varsity-hill-tou-3cced6",
-      "name": "Basketball - Girls Varsity @ Hill Tourney",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls Varsity @ Hill Tourney",
-      "address": "The Hill School, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-06",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Daily, Dec 4 - Dec 6",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06"
-      ],
-      "occurrences": 3
-    },
-    {
-      "id": "ev-wayne-christmas-in-wayne-tree-lighting-ice-rink-a76094",
-      "name": "Christmas in Wayne - Tree Lighting, Ice Rink, Trolley Rides",
-      "category": "events",
-      "subcategories": [
-        "carnival",
-        "christmas",
-        "destinations",
-        "family"
-      ],
-      "shortDescription": "Christmas in Wayne: A Hometown Holiday Celebration Wayne Business Association Annual Christmas in Wayne, presented by @Cocoon Remodeling.Fun for the whole...",
-      "address": "Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.04505,
-      "lng": -75.39125,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "outdoor"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://waynebusiness.com/event/christmas-in-wayne-2/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/yxf2HwvSr0Ofz6CaAqi9OQ.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-chester-dse-live-at-bats-0eb512",
-      "name": "DSE Live at Bats",
-      "category": "events",
-      "subcategories": [
-        "nature",
-        "outdoor-recreation",
-        "performing-arts",
-        "sports-outdoors"
-      ],
-      "shortDescription": "DSE presents Live At Bats Night! 8-12th grade Pitchers and catchers will be invited to throw live against hitters of the same age.",
-      "address": "Schwartz Athletic Center, Chester, PA",
-      "town": "Chester",
-      "lat": 39.843033,
-      "lng": -75.364483,
-      "priceTier": 3,
-      "tags": [
-        "group",
-        "outdoor"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/dse-live-at-bats-tickets-2003997336981",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/piuM9YkcA0iRwVMvKEEU8A.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-aston-inside-thoughts-0dd60d",
-      "name": "Inside Thoughts",
-      "category": "events",
-      "subcategories": [
-        "visual-arts"
-      ],
-      "shortDescription": "Prepare for an overshare. Inside Thoughts is a one-night solo exhibition of abstract paintings by Delaware County artist Maya Shumar—along with all the questions,...",
-      "address": "Aston Mills Arts, Aston, PA",
-      "town": "Aston",
-      "lat": 39.884953,
-      "lng": -75.444995,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/inside-thoughts-a-one-night-art-show-tickets-2004681788193",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/_-TtddNOmk6QGbPdfvX5bQ.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-aldan-miracle-on-34th-street-431e1e",
-      "name": "Miracle on 34th Street",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "faith",
-        "holiday",
-        "lifestyle"
-      ],
-      "shortDescription": "The holiday classic comes to life on stage!",
-      "address": "Colonial Playhouse, Aldan, PA",
-      "town": "Aldan",
-      "lat": 39.916243,
-      "lng": -75.294573,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-13",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://colonialplayhouse.net/miracle-34/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/sUZGwfmCmkeUcNCadXPf7w.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Sat, Sun, Dec 4 - Dec 13",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "occurrences": 6
-    },
-    {
-      "id": "ev-newtown-square-squash-boys-jv-masa-3bbddc",
-      "name": "Squash - Boys JV @ MASA",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Squash - Boys JV @ MASA at MASA Squash Tournament in Newtown Square.",
-      "address": "MASA Squash Tournament, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-05",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/027e8224-00cf-435c-a1ea-83ce2a143a73.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Daily, Dec 4 - Dec 5",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04",
-        "2026-12-05"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-folsom-stealing-savanah-2726d5",
-      "name": "Stealing Savanah",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "live-music",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "STEALING SAVANAH is a 5-piece powerhouse hailing from southern New Jersey, that performs over 200 shows per year all over the country.",
-      "address": "Tom N Jerry's, Folsom, PA",
-      "town": "Folsom",
-      "lat": 39.880547,
-      "lng": -75.340887,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.bandsintown.com/e/108883127?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=event",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/mW-aB_H_F0uHz98oQivbAg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-the-circus-hearts-bob-lowery-band-at-118-n-5bd425",
-      "name": "The Circus Hearts & Bob Lowery Band at 118 North",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "The Circus Hearts & Bob Lowery Band at 118 North Friday, December 4, 2026 Doors: 7:00 PM | Show: 8:00 PM 21+ Unless Accompanied by a Parent or Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/916035084681856/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/304f74b9-4a91-4bb5-a4f7-7c385cb4436b.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "18 dates, Dec 4 - Jan 2",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 18
-    },
-    {
-      "id": "ev-lansdowne-tommy-james-the-shondells-effec5",
-      "name": "Tommy James & The Shondells",
-      "category": "events",
-      "subcategories": [
-        "live-music",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "TOMMY JAMES & THE SHONDELLS Friday, December 4, 2026 8:00pm / Doors at 7:00pm Lansdowne Theater 31 N.",
-      "address": "Lansdowne Theater, Lansdowne, PA",
-      "town": "Lansdowne",
-      "lat": 39.939419,
-      "lng": -75.272179,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-04",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://brepresents.com/event/tommy-james-the-shondells/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9zmfG9p4e0mA-l7Q64k5Rg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 4",
-      "nextDate": "2026-12-04",
-      "dates": [
-        "2026-12-04"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-wayne-2nd-annual-light-up-wayne-hanukkah-festiva-239bc8",
       "name": "2nd Annual Light Up Wayne Hanukkah Festival & Menorah Lighting",
@@ -613,6 +83,45 @@
         "2026-12-05"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-newtown-square-basketball-girls-varsity-hill-tou-3cced6",
+      "name": "Basketball - Girls Varsity @ Hill Tourney",
+      "category": "events",
+      "subcategories": [
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Basketball - Girls Varsity @ Hill Tourney",
+      "address": "The Hill School, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.98678,
+      "lng": -75.40103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Daily, Dec 5 - Dec 6",
+      "nextDate": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "occurrences": 2
     },
     {
       "id": "ev-wayne-christmas-in-wayne-santa-parade-70d4fb",
@@ -966,6 +475,50 @@
       "occurrences": 1
     },
     {
+      "id": "ev-aldan-miracle-on-34th-street-431e1e",
+      "name": "Miracle on 34th Street",
+      "category": "events",
+      "subcategories": [
+        "christmas",
+        "faith",
+        "holiday",
+        "lifestyle"
+      ],
+      "shortDescription": "The holiday classic comes to life on stage!",
+      "address": "Colonial Playhouse, Aldan, PA",
+      "town": "Aldan",
+      "lat": 39.916243,
+      "lng": -75.294573,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-13",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://colonialplayhouse.net/miracle-34/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/sUZGwfmCmkeUcNCadXPf7w.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Sat, Sun, Dec 5 - Dec 13",
+      "nextDate": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "occurrences": 5
+    },
+    {
       "id": "ridley-park-farmers-market",
       "name": "Ridley Park Farmers Market",
       "category": "events",
@@ -1122,6 +675,44 @@
       ]
     },
     {
+      "id": "ev-newtown-square-squash-boys-jv-masa-3bbddc",
+      "name": "Squash - Boys JV @ MASA",
+      "category": "events",
+      "subcategories": [
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Squash - Boys JV @ MASA at MASA Squash Tournament in Newtown Square.",
+      "address": "MASA Squash Tournament, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.98678,
+      "lng": -75.40103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-05",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/027e8224-00cf-435c-a1ea-83ce2a143a73.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 5",
+      "nextDate": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "swarthmore-farmers-market-swarthmore",
       "name": "Swarthmore Farmers Market",
       "category": "events",
@@ -1198,6 +789,60 @@
         "2026-12-05"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-05",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "17 dates, Dec 5 - Jan 2",
+      "nextDate": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 17
     },
     {
       "id": "ev-drexel-hill-usher-vs-chris-brown-ffe247",
@@ -3654,6 +3299,44 @@
       "occurrences": 2
     },
     {
+      "id": "ev-swarthmore-2nd-saturdays-family-fun-light-up-the-bbeaa6",
+      "name": "2nd Saturdays Family Fun: Light up the Holidays!",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Light Up The Holidays: Fun festive songs, happy dances, holiday stories, and creative traditions inspired by Christmas, Hanukkah, Kwanzaa, and winter delights around the...",
+      "address": "Park Avenue Community Center (PAC Center) - Park Avenue Room, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-12",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.thepac.center/full-calendar/2nd-saturdays-family-fun-light-up-the-holidays",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7CiQ80V430Cwas5jH5IbPQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 12",
+      "nextDate": "2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-basketball-boys-jv-gfs-d4a2bc",
       "name": "Basketball - Boys JV @ GFS",
       "category": "events",
@@ -4185,6 +3868,46 @@
       "website": "https://www.eventbrite.com/e/troop-191-breakfast-with-the-grinch-tickets-2004930875219",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/VM7UBFDND0SXzjPzqHv-Jw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 12",
+      "nextDate": "2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-victorian-holiday-tea-f7d9a2",
+      "name": "Victorian Holiday Tea",
+      "category": "events",
+      "subcategories": [
+        "destinations",
+        "festival",
+        "food-drink",
+        "music"
+      ],
+      "shortDescription": "Gather with friends for a festive Victorian Tea in our beautifully decorated Great Hall.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 3,
+      "tags": [
+        "group",
+        "outdoor"
+      ],
+      "hours": {},
+      "startDate": "2026-12-12",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "267-405-1395",
+      "website": "https://www.thepac.center/full-calendar/victorian-tea",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/atMWPCGnGESbuhnm1noPRg.medium.jpg",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -4925,6 +4648,47 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Dec 16",
+      "nextDate": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-little-elves-workshop-dfd34c",
+      "name": "Little Elves Workshop",
+      "category": "events",
+      "subcategories": [
+        "kids",
+        "music",
+        "performing-arts",
+        "special-audience"
+      ],
+      "shortDescription": "Let your little elves craft a few holiday gifts for their loved ones.",
+      "address": "Park Avenue Community Center (PAC Center) - Park Avenue Room, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "family",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2026-12-16",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.thepac.center/full-calendar/little-elves-workshop-ages-1-5-with-caregiver",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/4z-6P6uP306y8xhBoN9EnQ.medium.jpg",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
