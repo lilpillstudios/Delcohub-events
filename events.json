@@ -1,573 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-06T18:00:26.914702+00:00",
+  "scraped_at": "2026-12-07T23:01:54.077659+00:00",
   "horizon_days": 180,
-  "event_count": 445,
+  "event_count": 438,
   "listings": [
-    {
-      "id": "ev-newtown-square-basketball-girls-varsity-hill-tou-3cced6",
-      "name": "Basketball - Girls Varsity @ Hill Tourney",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls Varsity @ Hill Tourney",
-      "address": "The Hill School, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-norwood-beads-tinis-7b8630",
-      "name": "Beads & tinis",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "crafts",
-        "drinks",
-        "food-drink"
-      ],
-      "shortDescription": "Learn to make a beaded flower pot Or make a bag charm!! All while sipping on delicious martinis made by The Perfect Pour. Safe space for all",
-      "address": "Neighborhood nutrition, Norwood, PA",
-      "town": "Norwood",
-      "lat": 39.890641,
-      "lng": -75.302168,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/beads-tinis-tickets-2004820686642",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/wyVvhawF7k6fLQlPGcrAcw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-breakfast-with-santa-2026-192e83",
-      "name": "Breakfast with Santa 2026",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "food",
-        "food-drink",
-        "holiday"
-      ],
-      "shortDescription": "Join us at The INN for Breakfast with Santa! Enjoy a festive breakfast, meet Santa, and make magical holiday memories with the family!",
-      "address": "The Inn at Villanova University, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.050831,
-      "lng": -75.348961,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/breakfast-with-santa-2026-tickets-2003473019734",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/IxByA54F70KAuBhxpmL6fg.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-craftforms-2026-jurors-talks-74367b",
-      "name": "CraftForms 2026 Jurors Talks",
-      "category": "events",
-      "subcategories": [
-        "crafts",
-        "family",
-        "learning",
-        "special-audience"
-      ],
-      "shortDescription": "CraftForms 2026 jurors Patrick Benesh-Liu and Dr.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2080/craftforms-2026-jurors-talks",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/a6a676fd-bf53-422b-be7f-a3cfc2a003f8.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-fabric-as-a-vehicle-for-gesture-with-maggi-a915cc",
-      "name": "Fabric as a Vehicle for Gesture with Maggie Siner",
-      "category": "events",
-      "subcategories": [
-        "learning",
-        "talks-lectures"
-      ],
-      "shortDescription": "Lecture: Thursday, December 3",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2105/fabric-as-a-vehicle-for-gesture-with-maggie-siner",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/4zZIw2GO3k2e3gBvmbuDAw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-gingerbread-house-event-da9c30",
-      "name": "Gingerbread House Event",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "holiday"
-      ],
-      "shortDescription": "Gingerbread House Event at Tierney Dining Hall - Upper in Newtown Square.",
-      "address": "Tierney Dining Hall - Upper, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/31d3062b-068a-42fd-814c-379354625422.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-holiday-workshop-family-fun-day-with-multi-8b6d59",
-      "name": "Holiday Workshop Family Fun Day with Multiple Workshops!",
-      "category": "events",
-      "subcategories": [
-        "family",
-        "learning",
-        "special-audience",
-        "workshop"
-      ],
-      "shortDescription": "Projects will be announced soon and may vary, but each activity is designed to take approximately 20-25 minutes, allowing families to explore at their own pace.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 3,
-      "tags": [
-        "family",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2160/holiday-workshop-family-fun-day-with-multiple-workshops",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/313bdebb-d487-4524-8543-19810ace3603.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-aldan-miracle-on-34th-street-431e1e",
-      "name": "Miracle on 34th Street",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "faith",
-        "holiday",
-        "lifestyle"
-      ],
-      "shortDescription": "The holiday classic comes to life on stage!",
-      "address": "Colonial Playhouse, Aldan, PA",
-      "town": "Aldan",
-      "lat": 39.916243,
-      "lng": -75.294573,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-13",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://colonialplayhouse.net/miracle-34/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/sUZGwfmCmkeUcNCadXPf7w.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Sat, Sun, Dec 6 - Dec 13",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "occurrences": 4
-    },
-    {
-      "id": "ev-springfield-philadelphia-freedom-chorus-english-c80aa8",
-      "name": "Philadelphia Freedom Chorus - English Garden Tea Event",
-      "category": "events",
-      "subcategories": [
-        "destinations",
-        "food-drink",
-        "music",
-        "parks-gardens"
-      ],
-      "shortDescription": "Join the Philadelphia Freedom Chorus for an English Garden Tea Event filled with tea, sweet and savory treats and beautiful entertainment!",
-      "address": "First Presbyterian Church of Springfield, Springfield, PA",
-      "town": "Springfield",
-      "lat": 39.935649,
-      "lng": -75.334252,
-      "priceTier": 2,
-      "tags": [
-        "group",
-        "outdoor"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/philadelphia-freedom-chorus-english-garden-tea-event-tickets-1998381859938",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dQ4XBSGhMEiKg9lzQGLXQQ.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-riot-nerd-video-bingo-holiday-edition-at-1-9239c0",
-      "name": "Riot Nerd: Video Bingo - Holiday Edition at 118 North",
-      "category": "events",
-      "subcategories": [
-        "games",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Riot Nerd: Video Bingo - Holiday Edition at 118 North Sunday, December 6, 2026 Doors: 3:00 PM | Event: 4:00 PM 21+ Unless Accompanied by Parent or Legal Guardian Tickets...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1331477619008396/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/220822T170928%7CbjIHd-6H7ESsQvJa7BAe4A.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-stagefright-the-music-of-the-last-waltz-at-b7bbf2",
-      "name": "Stagefright - The Music of The Last Waltz at 118 North",
-      "category": "events",
-      "subcategories": [
-        "dance",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Stagefright - The Music of The Last Waltz at 118 North Sunday, December 26, 2026 Doors: 5:30 PM | Show: 7:30 PM 21+ Unless Accompanied by Parent or Legal Guardian...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/978973984499689/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/220822T170928%7CbjIHd-6H7ESsQvJa7BAe4A.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "16 dates, Dec 6 - Jan 2",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 16
-    },
-    {
-      "id": "ev-darby-volunteer-fall-planting-day-8c8ef3",
-      "name": "Volunteer: Fall Planting Day",
-      "category": "events",
-      "subcategories": [
-        "civic",
-        "volunteering"
-      ],
-      "shortDescription": "A sunset volunteer opportunity. Help us plant for next season's bounty.",
-      "address": "New County Park, Darby, PA",
-      "town": "Darby",
-      "lat": 39.923215,
-      "lng": -75.273636,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/volunteer-fall-planting-day-registration-2004963354365",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9VlrlauyzkmN0g5lQNKXtw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-wayne-oratorio-society-concert-messiah-750e30",
-      "name": "Wayne Oratorio Society Concert: Messiah",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "faith",
-        "lifestyle",
-        "music"
-      ],
-      "shortDescription": "Join us in the Sanctuary on Saturday, December 5 and Sunday, December 6 at 7:00PM for an annual seasonal favorite, not to be missed.",
-      "address": "Wayne Presbyterian Church, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044478,
-      "lng": -75.386927,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-06",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://waynebusiness.com/event/wayne-oratorio-society-concert-messiah-2/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/tymy98F8JUKQdHWlmv7G2Q.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 6",
-      "nextDate": "2026-12-06",
-      "dates": [
-        "2026-12-06"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-wayne-3d-printer-for-teens-b6e34c",
       "name": "3D Printer for Teens",
@@ -606,6 +42,79 @@
         "2026-12-14"
       ],
       "occurrences": 2
+    },
+    {
+      "id": "ev-wayne-craftforms-2026-3afb09",
+      "name": "CraftForms 2026",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "visual-arts"
+      ],
+      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
+      "address": "Wayne Art Center, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.03894,
+      "lng": -75.394446,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-23",
+      "recurring": "seasonal",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.craftforms.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Select dates, Dec 7 - Jan 23",
+      "nextDate": "2026-12-07",
+      "dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "occurrences": 36
     },
     {
       "id": "ev-newtown-square-ice-hockey-varsity-hill-school-cac826",
@@ -1369,6 +878,42 @@
       "occurrences": 1
     },
     {
+      "id": "ev-springfield-township-arts-tarot-travel-club-pott-524d57",
+      "name": "Arts & Tarot Travel Club - POTTERY EVENT",
+      "category": "events",
+      "subcategories": [
+        "visual-arts"
+      ],
+      "shortDescription": "Enjoy Pottery Painting with Optional Full Tarot Reading. Completed Pottery Is Yours To Keep!!",
+      "address": "Busy Bees Pottery & Arts Studio, Springfield Township, Delaware County, PA",
+      "town": "Springfield Township",
+      "lat": 39.920602,
+      "lng": -75.322647,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-09",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/arts-tarot-travel-club-pottery-event-tickets-2005175810828",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/x0ZyRwkL4kmNbSSEh7CGVA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Dec 9",
+      "nextDate": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-chess-club-634d75",
       "name": "Chess Club",
       "category": "events",
@@ -2107,6 +1652,58 @@
       "occurrences": 1
     },
     {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-10",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "15 dates, Dec 10 - Jan 2",
+      "nextDate": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 15
+    },
+    {
       "id": "ev-swarthmore-thriving-thursday-laughter-yoga-570f3f",
       "name": "Thriving Thursday Laughter Yoga",
       "category": "events",
@@ -2362,6 +1959,48 @@
         "2026-12-11"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-aldan-miracle-on-34th-street-431e1e",
+      "name": "Miracle on 34th Street",
+      "category": "events",
+      "subcategories": [
+        "christmas",
+        "faith",
+        "holiday",
+        "lifestyle"
+      ],
+      "shortDescription": "The holiday classic comes to life on stage!",
+      "address": "Colonial Playhouse, Aldan, PA",
+      "town": "Aldan",
+      "lat": 39.916243,
+      "lng": -75.294573,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://colonialplayhouse.net/miracle-34/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/sUZGwfmCmkeUcNCadXPf7w.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Daily, Dec 11 - Dec 13",
+      "nextDate": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "occurrences": 3
     },
     {
       "id": "ev-wayne-mistletoe-and-mocktails-singles-affair-55-0d6211",
@@ -4455,6 +4094,45 @@
       "occurrences": 1
     },
     {
+      "id": "ev-bryn-mawr-swift-technique-live-showcase-at-medle-1d097b",
+      "name": "Swift Technique Live Showcase at Medley Arts Center",
+      "category": "events",
+      "subcategories": [
+        "concert",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Swift Technique, Medley Arts Center's house band, plays a free live showcase on Thursday, December 17, 2026, from 6:00 to 8:00 PM at Medley Arts Center in Bryn Mawr.",
+      "address": "Medley Arts Center, Bryn Mawr, PA",
+      "town": "Bryn Mawr",
+      "lat": 40.02467,
+      "lng": -75.326,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-17",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/swift-technique-live-showcase-at-medley-arts-center-tickets-2005799646738",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fGCfDA0KT0ergghB6Hgs7Q.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Dec 17",
+      "nextDate": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-the-science-of-soccer-engineered-by-the-fr-467539",
       "name": "The Science of Soccer: Engineered by The Franklin Institute",
       "category": "events",
@@ -5262,6 +4940,47 @@
       "occurrences": 1
     },
     {
+      "id": "ev-swarthmore-rhythm-rhyme-time-51be1e",
+      "name": "Rhythm & Rhyme Time",
+      "category": "events",
+      "subcategories": [
+        "kids",
+        "music",
+        "performing-arts",
+        "special-audience"
+      ],
+      "shortDescription": "Rhythm & Rhyme Time is an engaging, interactive music and reading experience designed especially for young children.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 1,
+      "tags": [
+        "family",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2026-12-19",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.thepac.center/full-calendar/rhythm-rhyme-time-6b5ra-9rjaf-lbtt8",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Yv4Ti0F48U--swBqYv1Kdg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 19",
+      "nextDate": "2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-winter-track-boys-jim-mitchell-in-d2ee2d",
       "name": "Winter Track - Boys @ Jim Mitchell Invitational @ The Armory",
       "category": "events",
@@ -5368,6 +5087,44 @@
       "website": "https://www.facebook.com/events/1633288491781748/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/CcEpmt26i0icSXnxokMN6g.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Dec 20",
+      "nextDate": "2026-12-20",
+      "dates": [
+        "2026-12-20"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-winter-solstice-sound-bath-ccc3a4",
+      "name": "Winter Solstice Sound Bath",
+      "category": "events",
+      "subcategories": [
+        "faith",
+        "health-wellness",
+        "lifestyle"
+      ],
+      "shortDescription": "The winter solstice marks a turning point in the season, when daylight begins its gradual return.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-20",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.thepac.center/full-calendar/winter-solstic-sound-bath",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/nMPWW8zbHUy01AQqlny-KQ.medium.jpg",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
