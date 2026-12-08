@@ -1,401 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-07T23:01:54.077659+00:00",
+  "scraped_at": "2026-12-08T21:28:32.138245+00:00",
   "horizon_days": 180,
   "event_count": 438,
   "listings": [
-    {
-      "id": "ev-wayne-3d-printer-for-teens-b6e34c",
-      "name": "3D Printer for Teens",
-      "category": "events",
-      "subcategories": [
-        "special-audience"
-      ],
-      "shortDescription": "Drop in to use the 3D printer. First come, first served. For grades 6-12. Teen Room",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-14",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/18049222",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c9315526-eea5-4cdc-b9eb-4ffa8188ea57.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mondays, Dec 7 - Dec 14",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-12-14"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-wayne-craftforms-2026-3afb09",
-      "name": "CraftForms 2026",
-      "category": "events",
-      "subcategories": [
-        "crafts",
-        "visual-arts"
-      ],
-      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "2027-01-23",
-      "recurring": "seasonal",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.craftforms.org",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Select dates, Dec 7 - Jan 23",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-05",
-        "2027-01-06",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-12",
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-19",
-        "2027-01-20",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23"
-      ],
-      "occurrences": 36
-    },
-    {
-      "id": "ev-newtown-square-ice-hockey-varsity-hill-school-cac826",
-      "name": "Ice Hockey - Varsity @ Hill School",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "learning",
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Ice Hockey - Varsity @ Hill School",
-      "address": "The Hill School, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "2027-02-01",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b4351687-8a0c-4088-acc1-2bcfde3fe079.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mondays, Dec 7 - Feb 1",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2027-02-01"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-newtown-square-ms-play-auditions-167a20",
-      "name": "MS Play Auditions",
-      "category": "events",
-      "subcategories": [
-        "performing-arts"
-      ],
-      "shortDescription": "MS Play Auditions at Black Box in Newtown Square.",
-      "address": "Black Box, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.986873,
-      "lng": -75.400724,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-08",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/f30029a8-7fc0-480c-9eac-737765fc32d9.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Daily, Dec 7 - Dec 8",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-12-08"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-media-make-your-own-small-book-fa1d64",
-      "name": "Make your own Small Book",
-      "category": "events",
-      "subcategories": [
-        "literary-arts"
-      ],
-      "shortDescription": "Get crafty and bring your own tiny story to life by making a cool little book from scratch. They make a great gift!",
-      "address": "Nimble Craft LLC, Media, PA",
-      "town": "Media",
-      "lat": 39.91804,
-      "lng": -75.388534,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/make-your-own-small-book-tickets-2004288708481",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/DGPh6WuJOEOYNUXj13aDAg.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 7",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-glenolden-monday-trivia-night-at-the-fainting-go-c68d01",
-      "name": "Monday Trivia Night at The Fainting Goat (Glenolden - Delaware County",
-      "category": "events",
-      "subcategories": [
-        "animals",
-        "destinations",
-        "farms",
-        "games"
-      ],
-      "shortDescription": "Monday Night Trivia Starts at 7pm at the Fainting Goat in Glenolden, PA. $50 gift card for 1st Place team and $25 for 2nd Place.",
-      "address": "The Fainting Goat Bar and Restaurant, Glenolden, PA",
-      "town": "Glenolden",
-      "lat": 39.903658,
-      "lng": -75.29411,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-28",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/monday-trivia-night-at-the-fainting-goat-glenolden-delaware-county-pa-tickets-1106985927709",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/QD52Na3--EGn6QKh_-aT8g.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mondays, Dec 7 - Dec 28",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-12-14",
-        "2026-12-21",
-        "2026-12-28"
-      ],
-      "occurrences": 4
-    },
-    {
-      "id": "ev-wayne-pop-up-card-workshop-with-the-art-playspac-7d8d98",
-      "name": "Pop-Up Card Workshop with The Art Playspace",
-      "category": "events",
-      "subcategories": [
-        "learning",
-        "music",
-        "performing-arts",
-        "visual-arts"
-      ],
-      "shortDescription": "Winsor Room - Registration required - Ages 7-12 Book artist Stephanie Krause will teach simple and fun techniques to make your own pop-up cards, for the holidays or any...",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/18014968",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c96db1a2-c336-42a5-916d-4dd596e05c81.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 7",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-toddler-storytime-ages-2-3-years-67d052",
-      "name": "Toddler Storytime (Ages 2 - 3 years)",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "kids",
-        "learning",
-        "lifestyle"
-      ],
-      "shortDescription": "Ages 2 - 3 years - Winsor Room Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-17",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17721354",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Thu, Dec 7 - Dec 17",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07",
-        "2026-12-10",
-        "2026-12-14",
-        "2026-12-17"
-      ],
-      "occurrences": 4
-    },
-    {
-      "id": "ev-boothwyn-wilmington-women-s-connection-luncheon-37f6e9",
-      "name": "Wilmington Women's Connection Luncheon",
-      "category": "events",
-      "subcategories": [
-        "special-audience"
-      ],
-      "shortDescription": "Our Feature Guest is GRETCHEN THOMPSON of Hockessin, DE, who is a PAMPERED CHEF Advanced Director.",
-      "address": "The Phoenix Ballroom, Boothwyn, PA",
-      "town": "Boothwyn",
-      "lat": 39.840342,
-      "lng": -75.440514,
-      "priceTier": 2,
-      "tags": [
-        "family",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-07",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "6103121658",
-      "website": "https://sites.google.com/view/wilmingtondewomensconnection/meetings",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6c230cf7-0d16-48d9-a771-2a6ace096f9c.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 7",
-      "nextDate": "2026-12-07",
-      "dates": [
-        "2026-12-07"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-chester-ceu-movie-discussion-holiday-edition-not-8da121",
       "name": "CEU: Movie & Discussion (Holiday Edition): Nothing like the Holidays (2008)",
@@ -437,6 +45,78 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-craftforms-2026-3afb09",
+      "name": "CraftForms 2026",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "visual-arts"
+      ],
+      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
+      "address": "Wayne Art Center, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.03894,
+      "lng": -75.394446,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-23",
+      "recurring": "seasonal",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.craftforms.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Select dates, Dec 8 - Jan 23",
+      "nextDate": "2026-12-08",
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "occurrences": 35
+    },
+    {
       "id": "ev-wayne-in-conversation-moira-egan-emily-wilson-on-5d7a0e",
       "name": "In Conversation: Moira Egan & Emily Wilson on Women in Greek Myth",
       "category": "events",
@@ -462,6 +142,43 @@
       "website": "https://www.eventbrite.com/e/in-conversation-moira-egan-emily-wilson-on-women-in-greek-myth-tickets-1998512689252",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/P52yxqPTBUSAnyZF60jb4g.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tue, Dec 8",
+      "nextDate": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-newtown-square-ms-play-auditions-167a20",
+      "name": "MS Play Auditions",
+      "category": "events",
+      "subcategories": [
+        "performing-arts"
+      ],
+      "shortDescription": "MS Play Auditions at Black Box in Newtown Square.",
+      "address": "Black Box, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.986873,
+      "lng": -75.400724,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-08",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/f30029a8-7fc0-480c-9eac-737765fc32d9.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -1805,6 +1522,50 @@
         "2027-06-03"
       ],
       "occurrences": 26
+    },
+    {
+      "id": "ev-wayne-toddler-storytime-ages-2-3-years-67d052",
+      "name": "Toddler Storytime (Ages 2 - 3 years)",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "kids",
+        "learning",
+        "lifestyle"
+      ],
+      "shortDescription": "Ages 2 - 3 years - Winsor Room Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-17",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/17721457",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Thu, Dec 10 - Dec 17",
+      "nextDate": "2026-12-10",
+      "dates": [
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-17"
+      ],
+      "occurrences": 3
     },
     {
       "id": "ev-wayne-wine-d-through-wayne-happy-holidays-f67145",
@@ -3279,6 +3040,44 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-3d-printer-for-teens-b6e34c",
+      "name": "3D Printer for Teens",
+      "category": "events",
+      "subcategories": [
+        "special-audience"
+      ],
+      "shortDescription": "Drop in to use the 3D printer. First come, first served. For grades 6-12. Teen Room",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-14",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18049244",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c9315526-eea5-4cdc-b9eb-4ffa8188ea57.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Dec 14",
+      "nextDate": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-ice-hockey-varsity-sch-a42d1e",
       "name": "Ice Hockey - Varsity @ SCH",
       "category": "events",
@@ -3353,6 +3152,48 @@
         "2026-12-14"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-glenolden-monday-trivia-night-at-the-fainting-go-c68d01",
+      "name": "Monday Trivia Night at The Fainting Goat (Glenolden - Delaware County",
+      "category": "events",
+      "subcategories": [
+        "animals",
+        "destinations",
+        "farms",
+        "games"
+      ],
+      "shortDescription": "Monday Night Trivia Starts at 7pm at the Fainting Goat in Glenolden, PA. $50 gift card for 1st Place team and $25 for 2nd Place.",
+      "address": "The Fainting Goat Bar and Restaurant, Glenolden, PA",
+      "town": "Glenolden",
+      "lat": 39.903658,
+      "lng": -75.29411,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-28",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/monday-trivia-night-at-the-fainting-goat-glenolden-delaware-county-pa-tickets-1106985927709",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/QD52Na3--EGn6QKh_-aT8g.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mondays, Dec 14 - Dec 28",
+      "nextDate": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-12-21",
+        "2026-12-28"
+      ],
+      "occurrences": 3
     },
     {
       "id": "ev-wayne-mountain-laurel-book-club-49ca5c",
@@ -10522,6 +10363,46 @@
       "occurrences": 2
     },
     {
+      "id": "ev-newtown-square-ice-hockey-varsity-hill-school-cac826",
+      "name": "Ice Hockey - Varsity @ Hill School",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "learning",
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Ice Hockey - Varsity @ Hill School",
+      "address": "The Hill School, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.98678,
+      "lng": -75.40103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-01",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b4351687-8a0c-4088-acc1-2bcfde3fe079.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Feb 1",
+      "nextDate": "2027-02-01",
+      "dates": [
+        "2027-02-01"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-ceu-the-weight-of-pain-rethinking-suicid-a1b747",
       "name": "CEU: The Weight of Pain: Rethinking Suicide",
       "category": "events",
@@ -15693,6 +15574,44 @@
       "occurrences": 1
     },
     {
+      "id": "ev-lansdowne-beth-hart-18de05",
+      "name": "Beth Hart",
+      "category": "events",
+      "subcategories": [
+        "live-music",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Beth Hart Thursday, May 6, 2027 8:00pm / Doors at 7:00pm Lansdowne Theater 31 N.",
+      "address": "Lansdowne Theater, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.939419,
+      "lng": -75.272179,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-05-06",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.etix.com/ticket/p/37776851/beth-hart-lansdowne-lansdowne-theater?_gl=1*10rheab*_ga*NjMwMzczNTc1LjE3NjUyMDYzMjA.*_ga_XPKMCZJK6D*czE3OTY3NDYxMDQkbzEyOCRnMSR0MTc5Njc0NjExMiRqNTIkbDAkaDE1NjY1MjczNDc.*_gcl_au*MTYyNDk5ODQ3My4xNzg5NDkwMjg3*_ga_F5KZGC85YC*czE3OTY3NDYxMDQkbzI3NiRnMSR0MTc5Njc0NjExNyRqNDckbDAkaDE3ODMwODI2MTE.",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Y9SltWR3KU-ExGH15yfSww.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, May 6",
+      "nextDate": "2027-05-06",
+      "dates": [
+        "2027-05-06"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-eapa-spring-fashion-show-2af2a1",
       "name": "EAPA Spring Fashion Show",
       "category": "events",
@@ -16303,6 +16222,81 @@
       "nextDate": "2027-06-03",
       "dates": [
         "2027-06-03"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-aldan-24th-annual-colonial-quickies-f9a4f3",
+      "name": "24th Annual Colonial Quickies",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "The 24th Annual Quickies are something you won't want to miss! Stellar lineup and even better casting, this year will be exci",
+      "address": "Colonial Playhouse, Aldan, PA",
+      "town": "Aldan",
+      "lat": 39.916243,
+      "lng": -75.294573,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-06-05",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://colonialplayhouse.net/quickies-2026/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/I75937u7KkCiNQXVizQrSw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jun 5",
+      "nextDate": "2027-06-05",
+      "dates": [
+        "2027-06-05"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-newtown-square-senior-parent-celebration-63c9f9",
+      "name": "Senior Parent Celebration",
+      "category": "events",
+      "subcategories": [
+        "destinations",
+        "lifestyle",
+        "special-audience"
+      ],
+      "shortDescription": "Senior Parent Celebration",
+      "address": "Lowry House, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.98678,
+      "lng": -75.40103,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-06-05",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/ad9f05a0-86c7-496c-9be7-6803512f211f.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jun 5",
+      "nextDate": "2027-06-05",
+      "dates": [
+        "2027-06-05"
       ],
       "occurrences": 1
     },
