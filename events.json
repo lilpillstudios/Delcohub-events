@@ -1,47 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-10T00:13:04.879666+00:00",
+  "scraped_at": "2026-12-11T02:45:01.499907+00:00",
   "horizon_days": 180,
-  "event_count": 429,
+  "event_count": 422,
   "listings": [
-    {
-      "id": "ev-newtown-square-basketball-girls-ms-a-notre-dame-424bd6",
-      "name": "Basketball - Girls MS A @ Notre Dame",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls MS A @ Notre Dame",
-      "address": "Academy of Notre Dame de Namur, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dce3bfdb-89e5-4b34-a3fc-0a2507a30f0e.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-bryn-mawr-basketball-upper-school-955b14",
       "name": "Basketball - Upper School",
@@ -63,7 +25,7 @@
         "group"
       ],
       "hours": {},
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-11",
       "endDate": "2027-02-10",
       "recurring": "seasonal",
       "venueId": "",
@@ -75,10 +37,9 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Select dates, Dec 10 - Feb 10",
-      "nextDate": "2026-12-10",
+      "schedule": "Select dates, Dec 11 - Feb 10",
+      "nextDate": "2026-12-11",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-16",
         "2027-01-06",
@@ -97,7 +58,7 @@
         "2027-02-05",
         "2027-02-10"
       ],
-      "occurrences": 18
+      "occurrences": 17
     },
     {
       "id": "ev-wayne-craftforms-2026-3afb09",
@@ -118,7 +79,7 @@
         "group"
       ],
       "hours": {},
-      "startDate": "2026-12-10",
+      "startDate": "2026-12-11",
       "endDate": "2027-01-23",
       "recurring": "none",
       "venueId": "",
@@ -130,10 +91,9 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "33 dates, Dec 10 - Jan 23",
-      "nextDate": "2026-12-10",
+      "schedule": "32 dates, Dec 11 - Jan 23",
+      "nextDate": "2026-12-11",
       "dates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-15",
@@ -167,552 +127,7 @@
         "2027-01-22",
         "2027-01-23"
       ],
-      "occurrences": 33
-    },
-    {
-      "id": "ev-swarthmore-fgi-philadelphia-holiday-party-abec9d",
-      "name": "FGI Philadelphia Holiday Party",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "destinations",
-        "holiday"
-      ],
-      "shortDescription": "Celebrate Fashion Group International (FGI) Philadelphia’s accomplishments, welcome new members, and look ahead to the new year.",
-      "address": "The Inn at Swarthmore, Swarthmore, PA",
-      "town": "Swarthmore",
-      "lat": 39.901656,
-      "lng": -75.351131,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/fgi-philadelphia-holiday-party-tickets-2004267401752",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/nu0nRzOUb0ymGIco8WJsLQ.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-film-screening-hanna-klaus-holocaust-survi-4590c0",
-      "name": "Film Screening: Hanna Klaus, Holocaust Survivor and Member of the Medical Mission Sisters",
-      "category": "events",
-      "subcategories": [
-        "film",
-        "health-wellness",
-        "lifestyle",
-        "visual-arts"
-      ],
-      "shortDescription": "Hanna Klaus, Holocaust Survivor Member of the Medical Mission Sisters Produced by Filmographers John Ricciutti and Jill Frechie Cosponsored by Radnor Historical Society...",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group",
-        "historic"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17975910",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/01d52a81-7b85-426c-85d1-95dcc0e7aae5.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-game-night-cf0a5d",
-      "name": "Game Night",
-      "category": "events",
-      "subcategories": [
-        "games"
-      ],
-      "shortDescription": "Game Night at Parlor (Mansion) Room in Media.",
-      "address": "Parlor (Mansion) Room, Media, PA",
-      "town": "Media",
-      "lat": 39.920906,
-      "lng": -75.38843,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.mediaborough.com/calendar.aspx?EID=2710",
-      "images": [],
-      "imageUrl": "",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-holiday-appetizers-wine-with-stoney-run-wi-35c6a8",
-      "name": "Holiday Appetizers & Wine with Stoney Run Winery with Karen Bentz",
-      "category": "events",
-      "subcategories": [
-        "fitness",
-        "food",
-        "food-drink",
-        "holiday"
-      ],
-      "shortDescription": "Impress your guests this holiday season with these simple and elegant holiday appetizers.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2144/holiday-appetizers-wine-with-stoney-run-winery-with-karen-bentz",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/U6_3IV25JUC86jH7AEbdFg.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-hometown-holiday-decorating-contest-4135e1",
-      "name": "Hometown Holiday Decorating Contest",
-      "category": "events",
-      "subcategories": [],
-      "shortDescription": "Hometown Holiday Decorating Contest at a Delco venue in Media.",
-      "address": "Media, PA",
-      "town": "Media",
-      "lat": 39.91678,
-      "lng": -75.38769,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.mediaborough.com/calendar.aspx?EID=2933",
-      "images": [],
-      "imageUrl": "",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-mac-at-the-library-2026-act-4-opening-rece-ccfec6",
-      "name": "MAC At the Library 2026 Act 4 Opening Reception",
-      "category": "events",
-      "subcategories": [
-        "destinations",
-        "literary-arts"
-      ],
-      "shortDescription": "MAC At the Library 2026 Act 4 Opening Reception",
-      "address": "Upper Providence Free Library, Media, PA",
-      "town": "Media",
-      "lat": 39.919018,
-      "lng": -75.389002,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.mediaartscouncil.org/calendar/q92tequcfg2w2rqk7twrkwef54mbq8",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6lwzuqGAQUGLYLcyoPoa3A.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-preschool-storytime-craft-ages-3-5-years-7202f3",
-      "name": "Preschool Storytime & Craft (Ages 3-5 years)",
-      "category": "events",
-      "subcategories": [
-        "crafts",
-        "kids",
-        "literary-arts",
-        "music"
-      ],
-      "shortDescription": "Ages 3 - 5 years Winsor Room - Registration required Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-17",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17721524",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c537856d-867f-43e4-8bdd-b49297ef9405.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thursdays, Dec 10 - Dec 17",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10",
-        "2026-12-17"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-newtown-square-squash-ms-boys-a-v-vf-te-b1a8f9",
-      "name": "Squash - MS Boys A v VF/TE",
-      "category": "events",
-      "subcategories": [],
-      "shortDescription": "Squash - MS Boys A v VF/TE",
-      "address": "Madeira Squash Pavilion, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "15 dates, Dec 10 - Jan 2",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 15
-    },
-    {
-      "id": "ev-swarthmore-thriving-thursday-laughter-yoga-570f3f",
-      "name": "Thriving Thursday Laughter Yoga",
-      "category": "events",
-      "subcategories": [
-        "health-wellness",
-        "lifestyle"
-      ],
-      "shortDescription": "When's the last time you had a really good, cleansing laugh?",
-      "address": "Park Avenue Community Center (PAC Center) - Park Avenue Room, Swarthmore, PA",
-      "town": "Swarthmore",
-      "lat": 39.901274,
-      "lng": -75.350011,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://laughteryogawithalexa.com/laughter-club/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3g9KlwrpRUuk_OIV0_N4sQ.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
-      "name": "Thursday Karaoke at Casey's Restaurant (Drexel Hill - Delaware County",
-      "category": "events",
-      "subcategories": [
-        "food",
-        "food-drink",
-        "open-mic",
-        "performing-arts"
-      ],
-      "shortDescription": "Sing your heart out at Casey's Restaurant every Thursday night with some karaoke fun in Drexel Hill, Delaware County, PA! Starts at 8pm.",
-      "address": "Casey's Saloon & Restaurant, Drexel Hill, PA",
-      "town": "Drexel Hill",
-      "lat": 39.960126,
-      "lng": -75.288562,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "2027-06-03",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/thursday-karaoke-at-caseys-restaurant-drexel-hill-delaware-county-pa-tickets-1061653848239",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pgpVzPSpoUaADfBllel6lw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thursdays, Dec 10 - Jun 3",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10",
-        "2026-12-17",
-        "2026-12-24",
-        "2026-12-31",
-        "2027-01-07",
-        "2027-01-14",
-        "2027-01-21",
-        "2027-01-28",
-        "2027-02-04",
-        "2027-02-11",
-        "2027-02-18",
-        "2027-02-25",
-        "2027-03-04",
-        "2027-03-11",
-        "2027-03-18",
-        "2027-03-25",
-        "2027-04-01",
-        "2027-04-08",
-        "2027-04-15",
-        "2027-04-22",
-        "2027-04-29",
-        "2027-05-06",
-        "2027-05-13",
-        "2027-05-20",
-        "2027-05-27",
-        "2027-06-03"
-      ],
-      "occurrences": 26
-    },
-    {
-      "id": "ev-wayne-toddler-storytime-ages-2-3-years-67d052",
-      "name": "Toddler Storytime (Ages 2 - 3 years)",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "kids",
-        "learning",
-        "lifestyle"
-      ],
-      "shortDescription": "Ages 2 - 3 years - Winsor Room Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-17",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17721457",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Thu, Dec 10 - Dec 17",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10",
-        "2026-12-14",
-        "2026-12-17"
-      ],
-      "occurrences": 3
-    },
-    {
-      "id": "ev-wayne-wine-d-through-wayne-happy-holidays-f67145",
-      "name": "Wine'd Through Wayne - Happy Holidays",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "food",
-        "food-drink",
-        "games"
-      ],
-      "shortDescription": "Join us for an evening filled with delicious drinks, holiday cheer, and good company.",
-      "address": "Eagle Village Shops, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.045835,
-      "lng": -75.401785,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-10",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://waynebusiness.com/event/wined-through-wayne-happy-holidays/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/kXbLZj-LZUyp2ydvIkAYiA.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thu, Dec 10",
-      "nextDate": "2026-12-10",
-      "dates": [
-        "2026-12-10"
-      ],
-      "occurrences": 1
+      "occurrences": 32
     },
     {
       "id": "ev-media-dead-flowers-rolling-stones-tribuite-2c47eb",
@@ -950,6 +365,57 @@
         "2026-12-11"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "14 dates, Dec 11 - Jan 2",
+      "nextDate": "2026-12-11",
+      "dates": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 14
     },
     {
       "id": "ev-wayne-the-wankers-holiday-show-at-118-north-eacb40",
@@ -2384,6 +1850,49 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-toddler-storytime-ages-2-3-years-67d052",
+      "name": "Toddler Storytime (Ages 2 - 3 years)",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "kids",
+        "learning",
+        "lifestyle"
+      ],
+      "shortDescription": "Ages 2 - 3 years - Winsor Room Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/17721355",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Thu, Dec 14 - Dec 17",
+      "nextDate": "2026-12-14",
+      "dates": [
+        "2026-12-14",
+        "2026-12-17"
+      ],
+      "occurrences": 2
+    },
+    {
       "id": "ev-chester-widener-pride-men-s-basketball-vs-gallau-9568bf",
       "name": "Widener Pride: Men's Basketball vs Gallaudet",
       "category": "events",
@@ -2604,7 +2113,7 @@
       ],
       "hours": {},
       "startDate": "2026-12-15",
-      "endDate": "2027-06-01",
+      "endDate": "2027-06-08",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -2615,7 +2124,7 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Tuesdays, Dec 15 - Jun 1",
+      "schedule": "Tuesdays, Dec 15 - Jun 8",
       "nextDate": "2026-12-15",
       "dates": [
         "2026-12-15",
@@ -2642,9 +2151,10 @@
         "2027-05-11",
         "2027-05-18",
         "2027-05-25",
-        "2027-06-01"
+        "2027-06-01",
+        "2027-06-08"
       ],
-      "occurrences": 25
+      "occurrences": 26
     },
     {
       "id": "ev-wayne-preschool-ballet-3317b3",
@@ -3213,6 +2723,48 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-preschool-storytime-craft-ages-3-5-years-7202f3",
+      "name": "Preschool Storytime & Craft (Ages 3-5 years)",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "kids",
+        "literary-arts",
+        "music"
+      ],
+      "shortDescription": "Ages 3 - 5 years Winsor Room - Registration required Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2026-12-17",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/17721525",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c537856d-867f-43e4-8bdd-b49297ef9405.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Dec 17",
+      "nextDate": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-squash-boys-varsity-v-penn-charte-c84eda",
       "name": "Squash - Boys Varsity v Penn Charter",
       "category": "events",
@@ -3401,6 +2953,70 @@
         "2026-12-17"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
+      "name": "Thursday Karaoke at Casey's Restaurant (Drexel Hill - Delaware County",
+      "category": "events",
+      "subcategories": [
+        "food",
+        "food-drink",
+        "open-mic",
+        "performing-arts"
+      ],
+      "shortDescription": "Sing your heart out at Casey's Restaurant every Thursday night with some karaoke fun in Drexel Hill, Delaware County, PA! Starts at 8pm.",
+      "address": "Casey's Saloon & Restaurant, Drexel Hill, PA",
+      "town": "Drexel Hill",
+      "lat": 39.960126,
+      "lng": -75.288562,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-17",
+      "endDate": "2027-06-03",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/thursday-karaoke-at-caseys-restaurant-drexel-hill-delaware-county-pa-tickets-1061653848239",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pgpVzPSpoUaADfBllel6lw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thursdays, Dec 17 - Jun 3",
+      "nextDate": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-24",
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-28",
+        "2027-02-04",
+        "2027-02-11",
+        "2027-02-18",
+        "2027-02-25",
+        "2027-03-04",
+        "2027-03-11",
+        "2027-03-18",
+        "2027-03-25",
+        "2027-04-01",
+        "2027-04-08",
+        "2027-04-15",
+        "2027-04-22",
+        "2027-04-29",
+        "2027-05-06",
+        "2027-05-13",
+        "2027-05-20",
+        "2027-05-27",
+        "2027-06-03"
+      ],
+      "occurrences": 25
     },
     {
       "id": "ev-chester-widener-pride-men-s-basketball-vs-immacu-3846f3",
@@ -6285,6 +5901,45 @@
       "website": "https://www.eventbrite.com/e/hope-new-beginnings-a-journaling-workshop-with-gabrielle-kaplan-mayer-tickets-2004536895816",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Rpoc4PPWhEWxzsnCzPL3tA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Jan 10",
+      "nextDate": "2027-01-10",
+      "dates": [
+        "2027-01-10"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wallingford-tri-state-jazz-concert-the-midiri-br-7ed785",
+      "name": "Tri State Jazz Concert: The Midiri Brothers Sextet",
+      "category": "events",
+      "subcategories": [
+        "concert",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "For more information go to https://tristatejazz.org/next-concert/the-midiri-br",
+      "address": "Community Arts Center, Wallingford, PA",
+      "town": "Wallingford",
+      "lat": 39.908927,
+      "lng": -75.365674,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-10",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://communityartscenter.org/events/?pno=",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/59ba8c3a-935c-4c96-b29c-d00fce8897b3.medium.PNG",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -10868,6 +10523,43 @@
       "nextDate": "2027-02-06",
       "dates": [
         "2027-02-06"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-dali-quartet-with-jonathan-ragonese-a2e40b",
+      "name": "Dali Quartet with Jonathan Ragonese",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Experience an evening where chamber music meets the spontaneity of jazz.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-07",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.thepac.center/full-calendar/park-avenue-concert-series-dal-quartet-with-jonathan-ragonese",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pqCzttJkakSOQk-j3bMJIg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Feb 7",
+      "nextDate": "2027-02-07",
+      "dates": [
+        "2027-02-07"
       ],
       "occurrences": 1
     },
@@ -15984,7 +15676,7 @@
       ],
       "hours": {},
       "startDate": "2027-06-07",
-      "endDate": "",
+      "endDate": "2027-06-08",
       "recurring": "none",
       "venueId": "",
       "phone": "",
@@ -15995,10 +15687,50 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Mon, Jun 7",
+      "schedule": "Daily, Jun 7 - Jun 8",
       "nextDate": "2027-06-07",
       "dates": [
-        "2027-06-07"
+        "2027-06-07",
+        "2027-06-08"
+      ],
+      "occurrences": 2
+    },
+    {
+      "id": "ev-newtown-square-alumni-society-class-of-2027-picn-a33982",
+      "name": "Alumni Society Class of 2027 Picnic",
+      "category": "events",
+      "subcategories": [
+        "destinations",
+        "food",
+        "food-drink"
+      ],
+      "shortDescription": "Alumni Society Class of 2027 Picnic",
+      "address": "Sherrerd House Conference Room, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.98678,
+      "lng": -75.40103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-06-08",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eefb91e3-73bc-4c8d-9bea-17781be9091d.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tue, Jun 8",
+      "nextDate": "2027-06-08",
+      "dates": [
+        "2027-06-08"
       ],
       "occurrences": 1
     },
