@@ -1,322 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-13T01:19:44.666663+00:00",
+  "scraped_at": "2026-12-14T01:06:26.378680+00:00",
   "horizon_days": 180,
-  "event_count": 399,
+  "event_count": 393,
   "listings": [
-    {
-      "id": "ev-swarthmore-chester-children-s-chorus-winter-conc-0e70de",
-      "name": "Chester Children's Chorus Winter Concerts",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "kids",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Don't miss the CCC's final performances of the year!",
-      "address": "Swarthmore College, Swarthmore, PA",
-      "town": "Swarthmore",
-      "lat": 39.907015,
-      "lng": -75.355829,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.swarthmore.edu/chester-childrens-chorus/concert-schedule",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dPh3OC5g60GOAZ6wrXJk0g.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-fireside-collective-at-118-north-0316c5",
-      "name": "Fireside Collective at 118 North",
-      "category": "events",
-      "subcategories": [
-        "learning",
-        "lifestyle",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Fireside Collective at 118 North Sunday, December 13, 2026 Doors: 6:30 PM | Show: 7:30 PM 21+ Unless Accompanied by Parent or Legal Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1384288937226215/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/220822T170928%7CsFFFRGoNA0ea4O_xk9X-Vw.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-gingerbread-house-decorating-workshop-afte-e151ac",
-      "name": "Gingerbread House Decorating Workshop (Afternoon)",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "holiday",
-        "learning",
-        "workshop"
-      ],
-      "shortDescription": "Gum drops, sprinkles and frosting--oh my!",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2161/gingerbread-house-decorating-workshop-afternoon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/CGRbBnBlvk-fnaoEVnrIOg.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-gingerbread-house-decorating-workshop-morn-1629df",
-      "name": "Gingerbread House Decorating Workshop (Morning)",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "holiday",
-        "learning",
-        "workshop"
-      ],
-      "shortDescription": "Gum drops, sprinkles and frosting--oh my!",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2162/gingerbread-house-decorating-workshop-morning",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/FJ-wsth96k-UdFAWr1LSlQ.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-aston-holiday-plant-bingo-at-2sp-brewing-company-17e056",
-      "name": "Holiday Plant Bingo at 2SP Brewing Company",
-      "category": "events",
-      "subcategories": [
-        "drinks",
-        "food-drink",
-        "games"
-      ],
-      "shortDescription": "Fun, friends, plants, and BINGO! What more do you need? Join us for a chance at festive themed holiday plant prizes!",
-      "address": "2SP Brewing Company, Aston, PA",
-      "town": "Aston",
-      "lat": 39.856095,
-      "lng": -75.403905,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/holiday-plant-bingo-at-2sp-brewing-company-tickets-2003894924663",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/0PVkDSArc0ut71wC7ytjIQ.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-aldan-miracle-on-34th-street-431e1e",
-      "name": "Miracle on 34th Street",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "faith",
-        "holiday",
-        "lifestyle"
-      ],
-      "shortDescription": "The holiday classic comes to life on stage!",
-      "address": "Colonial Playhouse, Aldan, PA",
-      "town": "Aldan",
-      "lat": 39.916243,
-      "lng": -75.294573,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://colonialplayhouse.net/miracle-34/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/sUZGwfmCmkeUcNCadXPf7w.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-the-intimate-object-breathing-life-still-l-75b863",
-      "name": "The Intimate Object: Breathing Life Still Life with Jon Redmond",
-      "category": "events",
-      "subcategories": [
-        "lifestyle",
-        "visual-arts"
-      ],
-      "shortDescription": "This workshop will focus on working though the complexities of oil painting while studying the light, form and space of a small scaled still life.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2137/the-intimate-object-breathing-life-still-life-with-jon-redmond",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/b8AQOp4YOUuSTXiWSTWfZw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-vahe-sarkissian-at-118-north-0db84e",
-      "name": "Vahe Sarkissian at 118 North",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Vahe Sarkissian at 118 North Sunday, December 13, 2026 Doors: 2:00 PM | Show: 3:00 PM 21+ Unless Accompanied by a Parent or Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-13",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1663532958440487/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9ffd6ad4-a5fe-4ee8-a746-02776a158996.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sun, Dec 13",
-      "nextDate": "2026-12-13",
-      "dates": [
-        "2026-12-13"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-wayne-3d-printer-for-teens-b6e34c",
       "name": "3D Printer for Teens",
@@ -2078,6 +1765,46 @@
       "website": "https://delcolibraries.libcal.com/event/18057994",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/28d9b7a8-e1c6-4462-80da-cf668a2edae2.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Dec 18",
+      "nextDate": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-media-deconstructing-the-beatles-christmas-editi-3d18c2",
+      "name": "Deconstructing The Beatles: Christmas Edition",
+      "category": "events",
+      "subcategories": [
+        "christmas",
+        "holiday",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Deconstructing the Beatles: Christmas Edition With Grammy Award winning Producer Phil Nicolo",
+      "address": "Delaware County Institute of Science, Media, PA",
+      "town": "Media",
+      "lat": 39.918825,
+      "lng": -75.391589,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-18",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.mediaartscouncil.org/calendar/christmas-with-the-beatles-presented-by-phil-nicolo",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/R6ONFhu9VE6F2aabP6xWkw.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -14833,6 +14560,44 @@
       "nextDate": "2027-06-08",
       "dates": [
         "2027-06-08"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-lansdowne-the-rascals-dda2b7",
+      "name": "The Rascals",
+      "category": "events",
+      "subcategories": [
+        "live-music",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "THE RASCALS Groovin' Forever Tour Friday, June 11, 2027 8:00pm / Doors at 7:00pm Lansdowne Theater 31 N.",
+      "address": "Lansdowne Theater, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.939419,
+      "lng": -75.272179,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-06-11",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.etix.com/ticket/p/62138534/the-rascals-lansdowne-lansdowne-theater?fbclid=IwY2xjawV9OWtleHRuA2FlbQIxMABwZG9mBWJyaWQRMUt0ZWVuZDBlMDJQMXlxR0JzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEffegeaJaIOvgIWH78dx0TH0rN00RBupIUelr4DYHuMT_kQSMz9i4C7ixHkR4_aem_4_Hbe0tt8JR1GDOzqSvPbA",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9RRxzPzd6kWl214CQfJ5ZA.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Jun 11",
+      "nextDate": "2027-06-11",
+      "dates": [
+        "2027-06-11"
       ],
       "occurrences": 1
     },
