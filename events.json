@@ -1,329 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-14T01:06:26.378680+00:00",
+  "scraped_at": "2026-12-15T06:49:57.430841+00:00",
   "horizon_days": 180,
-  "event_count": 393,
+  "event_count": 391,
   "listings": [
-    {
-      "id": "ev-wayne-3d-printer-for-teens-b6e34c",
-      "name": "3D Printer for Teens",
-      "category": "events",
-      "subcategories": [
-        "special-audience"
-      ],
-      "shortDescription": "Drop in to use the 3D printer. First come, first served. For grades 6-12. Teen Room",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/18049244",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c9315526-eea5-4cdc-b9eb-4ffa8188ea57.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 14",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-ice-hockey-varsity-sch-a42d1e",
-      "name": "Ice Hockey - Varsity @ SCH",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Ice Hockey - Varsity @ SCH",
-      "address": "Springside Chestnut Hill Academy, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "2027-01-21",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/42bfdde5-7066-4857-8e2b-c33b0d3abba6.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "2 dates, Dec 14 - Jan 21",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2027-01-21"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-media-maker-mondays-e4e42e",
-      "name": "Maker Mondays",
-      "category": "events",
-      "subcategories": [
-        "crafts"
-      ],
-      "shortDescription": "Maker Mondays at Parlor (Mansion) Room in Media.",
-      "address": "Parlor (Mansion) Room, Media, PA",
-      "town": "Media",
-      "lat": 39.920906,
-      "lng": -75.38843,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.mediaborough.com/calendar.aspx?EID=2722",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bd3a038a-7c16-4116-8ffd-2a210530e12a.medium.PNG",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 14",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-glenolden-monday-trivia-night-at-the-fainting-go-c68d01",
-      "name": "Monday Trivia Night at The Fainting Goat (Glenolden - Delaware County",
-      "category": "events",
-      "subcategories": [
-        "animals",
-        "destinations",
-        "farms",
-        "games"
-      ],
-      "shortDescription": "Monday Night Trivia Starts at 7pm at the Fainting Goat in Glenolden, PA. $50 gift card for 1st Place team and $25 for 2nd Place.",
-      "address": "The Fainting Goat Bar and Restaurant, Glenolden, PA",
-      "town": "Glenolden",
-      "lat": 39.903658,
-      "lng": -75.29411,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-28",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/monday-trivia-night-at-the-fainting-goat-glenolden-delaware-county-pa-tickets-1106985927709",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/QD52Na3--EGn6QKh_-aT8g.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mondays, Dec 14 - Dec 28",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2026-12-21",
-        "2026-12-28"
-      ],
-      "occurrences": 3
-    },
-    {
-      "id": "ev-wayne-mountain-laurel-book-club-49ca5c",
-      "name": "Mountain Laurel Book Club",
-      "category": "events",
-      "subcategories": [
-        "kids",
-        "literary-arts",
-        "outdoor-recreation",
-        "special-audience"
-      ],
-      "shortDescription": "Peter Rabbit Storytime Room - Registration required - Grades 3rd-5th A book club featuring discussion of 2026-2027 Mountain Laurel Award-winning books along with a...",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly",
-        "outdoor"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17967124",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3f703fca-10f0-4ff3-917e-cf044452a35c.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 14",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-squash-jv-boys-shipley-75d6fa",
-      "name": "Squash - JV Boys @ Shipley",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Squash - JV Boys @ Shipley",
-      "address": "The Shipley School, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/027e8224-00cf-435c-a1ea-83ce2a143a73.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 14",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-toddler-storytime-ages-2-3-years-67d052",
-      "name": "Toddler Storytime (Ages 2 - 3 years)",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "kids",
-        "learning",
-        "lifestyle"
-      ],
-      "shortDescription": "Ages 2 - 3 years - Winsor Room Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-17",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17721355",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Thu, Dec 14 - Dec 17",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14",
-        "2026-12-17"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-chester-widener-pride-men-s-basketball-vs-gallau-9568bf",
-      "name": "Widener Pride: Men's Basketball vs Gallaudet",
-      "category": "events",
-      "subcategories": [
-        "special-audience",
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Men's Basketball vs Gallaudet Streaming Video: https://gomacsports.tv/widenerpride/",
-      "address": "Schwartz Center, Chester, PA",
-      "town": "Chester",
-      "lat": 39.84956,
-      "lng": -75.35575,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-14",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://widenerpride.com/calendar.aspx?game_id=14659&amp;sport_id=3",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/5b5aeea4-791b-4732-b870-55f870e5cb21.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 14",
-      "nextDate": "2026-12-14",
-      "dates": [
-        "2026-12-14"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-newtown-square-basketball-boys-3rds-v-friends-ce-de81f7",
       "name": "Basketball - Boys 3rds v Friends Central",
@@ -1583,6 +1263,48 @@
       "occurrences": 26
     },
     {
+      "id": "ev-wayne-toddler-storytime-ages-2-3-years-67d052",
+      "name": "Toddler Storytime (Ages 2 - 3 years)",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "kids",
+        "learning",
+        "lifestyle"
+      ],
+      "shortDescription": "Ages 2 - 3 years - Winsor Room Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2026-12-17",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/17721458",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Dec 17",
+      "nextDate": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-widener-pride-men-s-basketball-vs-immacu-3846f3",
       "name": "Widener Pride: Men's Basketball vs Immaculata",
       "category": "events",
@@ -2821,6 +2543,47 @@
       "occurrences": 1
     },
     {
+      "id": "ev-glenolden-monday-trivia-night-at-the-fainting-go-c68d01",
+      "name": "Monday Trivia Night at The Fainting Goat (Glenolden - Delaware County",
+      "category": "events",
+      "subcategories": [
+        "animals",
+        "destinations",
+        "farms",
+        "games"
+      ],
+      "shortDescription": "Monday Night Trivia Starts at 7pm at the Fainting Goat in Glenolden, PA. $50 gift card for 1st Place team and $25 for 2nd Place.",
+      "address": "The Fainting Goat Bar and Restaurant, Glenolden, PA",
+      "town": "Glenolden",
+      "lat": 39.903658,
+      "lng": -75.29411,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-28",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/monday-trivia-night-at-the-fainting-goat-glenolden-delaware-county-pa-tickets-1106985927709",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/QD52Na3--EGn6QKh_-aT8g.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mondays, Dec 21 - Dec 28",
+      "nextDate": "2026-12-21",
+      "dates": [
+        "2026-12-21",
+        "2026-12-28"
+      ],
+      "occurrences": 2
+    },
+    {
       "id": "ev-media-winter-solstice-83ae05",
       "name": "Winter Solstice",
       "category": "events",
@@ -4024,6 +3787,43 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wallingford-mad-poets-society-reading-e76ffe",
+      "name": "Mad Poets Society Reading",
+      "category": "events",
+      "subcategories": [
+        "literary-arts"
+      ],
+      "shortDescription": "For more information on who will be reading go to https://www.madpoetssociety.com",
+      "address": "Community Arts Center, Wallingford, PA",
+      "town": "Wallingford",
+      "lat": 39.908927,
+      "lng": -75.365674,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-06",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://communityartscenter.org/events/?pno=",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/I5hy8nk9Wk2ZscZnfII-qg.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Jan 6",
+      "nextDate": "2027-01-06",
+      "dates": [
+        "2027-01-06"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-signing-day-ef3e80",
       "name": "Signing Day",
       "category": "events",
@@ -4742,6 +4542,42 @@
       "nextDate": "2027-01-10",
       "dates": [
         "2027-01-10"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-acotar-7-midnight-release-party-9e515e",
+      "name": "ACOTAR 7 Midnight Release Party",
+      "category": "events",
+      "subcategories": [
+        "destinations"
+      ],
+      "shortDescription": "Games, Prizes, BookNerds! Costumes Encouraged!",
+      "address": "Main Point Books, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.04479,
+      "lng": -75.388152,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-11",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/acotar-7-midnight-release-party-tickets-2005213550709",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/rVlB30PONkyKQDRhK2eeQw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Jan 11",
+      "nextDate": "2027-01-11",
+      "dates": [
+        "2027-01-11"
       ],
       "occurrences": 1
     },
@@ -5966,6 +5802,42 @@
       "occurrences": 1
     },
     {
+      "id": "ev-chester-royal-rebellion-the-dahsar-ball-f6ef74",
+      "name": "Royal Rebellion The DAHSAR BALL",
+      "category": "events",
+      "subcategories": [
+        "destinations"
+      ],
+      "shortDescription": "This is a royal ball second annual Dahsar Adult Prom themed ROYAL REBELLION. This will be a very eventful occasion so come at your best",
+      "address": "DREAM Terminal, Chester, PA",
+      "town": "Chester",
+      "lat": 39.847649,
+      "lng": -75.359945,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-16",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/royal-rebellion-the-dahsar-ball-tickets-2004050742719",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/rbGvOyScHEeXSzW6J7W69A.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 16",
+      "nextDate": "2027-01-16",
+      "dates": [
+        "2027-01-16"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-widener-pride-men-s-swimming-vs-arcadia-e014b2",
       "name": "Widener Pride: Men's Swimming vs Arcadia",
       "category": "events",
@@ -6551,6 +6423,44 @@
       "nextDate": "2027-01-20",
       "dates": [
         "2027-01-20"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-newtown-square-ice-hockey-varsity-sch-a42d1e",
+      "name": "Ice Hockey - Varsity @ SCH",
+      "category": "events",
+      "subcategories": [
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Ice Hockey - Varsity @ SCH",
+      "address": "Springside Chestnut Hill Academy, Newtown Square, PA",
+      "town": "Newtown Square",
+      "lat": 39.98678,
+      "lng": -75.40103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-21",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.episcopalacademy.org/calendar",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/42bfdde5-7066-4857-8e2b-c33b0d3abba6.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Jan 21",
+      "nextDate": "2027-01-21",
+      "dates": [
+        "2027-01-21"
       ],
       "occurrences": 1
     },
@@ -14386,8 +14296,8 @@
       ],
       "hours": {},
       "startDate": "2027-06-05",
-      "endDate": "2027-06-07",
-      "recurring": "none",
+      "endDate": "2027-06-12",
+      "recurring": "weekly",
       "venueId": "",
       "phone": "",
       "website": "https://colonialplayhouse.net/quickies-2026/",
@@ -14397,14 +14307,15 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Daily, Jun 5 - Jun 7",
+      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 12",
       "nextDate": "2027-06-05",
       "dates": [
         "2027-06-05",
         "2027-06-06",
-        "2027-06-07"
+        "2027-06-07",
+        "2027-06-12"
       ],
-      "occurrences": 3
+      "occurrences": 4
     },
     {
       "id": "ev-newtown-square-senior-parent-celebration-63c9f9",
