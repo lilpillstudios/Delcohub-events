@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-16T04:25:12.872262+00:00",
+  "scraped_at": "2026-12-16T19:31:38.821916+00:00",
   "horizon_days": 180,
-  "event_count": 386,
+  "event_count": 389,
   "listings": [
     {
       "id": "ev-newtown-square-basketball-boys-varsity-v-phelps-e832e8",
@@ -9292,6 +9292,46 @@
       "occurrences": 1
     },
     {
+      "id": "ev-chester-haverford-college-women-s-basketball-at-8c2977",
+      "name": "Haverford College Women's Basketball at Washington",
+      "category": "events",
+      "subcategories": [
+        "special-audience",
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Haverford College Women's Basketball at Washington Streaming Video: https://www.centennialconference.tv/washcollsports/",
+      "address": "Chestertown, Chester, PA",
+      "town": "Chester",
+      "lat": 39.84956,
+      "lng": -75.35575,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-10",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://haverfordathletics.com/calendar.aspx?game_id=8506&amp;sport_id=15",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/71fb6e77-be06-4af3-87c9-8c3c6563f966.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Feb 10",
+      "nextDate": "2027-02-10",
+      "dates": [
+        "2027-02-10"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-widener-pride-men-s-basketball-vs-york-276222",
       "name": "Widener Pride: Men's Basketball vs York",
       "category": "events",
@@ -10318,6 +10358,86 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/74870156-3405-4a44-a5eb-21cdb70a9736.medium.PNG",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Feb 20",
+      "nextDate": "2027-02-20",
+      "dates": [
+        "2027-02-20"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-swarthmore-college-men-s-basketball-v-0e8e59",
+      "name": "Swarthmore College Men's Basketball vs Haverford College - Senior Day",
+      "category": "events",
+      "subcategories": [
+        "special-audience",
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Swarthmore College Men's Basketball vs Haverford College - Senior Day\\nStreaming Video: https://www.centennialconference.tv/swarthmoreathletics/\\n",
+      "address": "Tarble Pavilion, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.90206,
+      "lng": -75.34991,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-20",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://swarthmoreathletics.com/calendar.aspx?game_id=31245&sport_id=4",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dce3bfdb-89e5-4b34-a3fc-0a2507a30f0e.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Feb 20",
+      "nextDate": "2027-02-20",
+      "dates": [
+        "2027-02-20"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-swarthmore-college-women-s-basketball-362a3a",
+      "name": "Swarthmore College Women's Basketball vs Haverford College - Senior Day",
+      "category": "events",
+      "subcategories": [
+        "special-audience",
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Swarthmore College Women's Basketball vs Haverford College - Senior Day\\nStreaming Video: https://www.centennialconference.tv/swarthmoreathletics/\\n",
+      "address": "Tarble Pavilion, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.90206,
+      "lng": -75.34991,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-20",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://swarthmoreathletics.com/calendar.aspx?game_id=31270&sport_id=15",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd7fcb1c-2598-4537-95d4-c5aef83193b9.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
