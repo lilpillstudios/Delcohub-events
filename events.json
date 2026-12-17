@@ -1,442 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-16T19:31:38.821916+00:00",
+  "scraped_at": "2026-12-17T15:53:44.658768+00:00",
   "horizon_days": 180,
-  "event_count": 389,
+  "event_count": 395,
   "listings": [
-    {
-      "id": "ev-newtown-square-basketball-boys-varsity-v-phelps-e832e8",
-      "name": "Basketball - Boys Varsity v Phelps",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Boys Varsity v Phelps",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 16",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-girls-ms-c-montgomery-95d423",
-      "name": "Basketball - Girls MS C @ Montgomery",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls MS C @ Montgomery",
-      "address": "Montgomery School, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 16",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-bryn-mawr-basketball-upper-school-955b14",
-      "name": "Basketball - Upper School",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "learning",
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Upper School at The Agnes Irwin School in Bryn Mawr.",
-      "address": "The Agnes Irwin School, Bryn Mawr, PA",
-      "town": "Bryn Mawr",
-      "lat": 40.028689,
-      "lng": -75.350103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "2027-02-10",
-      "recurring": "seasonal",
-      "venueId": "",
-      "phone": "+1 610-801-1869",
-      "website": "https://www.baldwinschool.org/page/team-page?Team=302968&fromId=249696",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/94f14392-5a57-4160-b378-7b637cfb697d.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Select dates, Dec 16 - Feb 10",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16",
-        "2027-01-06",
-        "2027-01-08",
-        "2027-01-12",
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-19",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-26",
-        "2027-01-28",
-        "2027-01-29",
-        "2027-02-02",
-        "2027-02-03",
-        "2027-02-05",
-        "2027-02-10"
-      ],
-      "occurrences": 16
-    },
-    {
-      "id": "ev-wayne-chess-club-634d75",
-      "name": "Chess Club",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "games",
-        "health-wellness",
-        "learning"
-      ],
-      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-23",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17971785",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wednesdays, Dec 16 - Dec 23",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16",
-        "2026-12-23"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-wayne-craftforms-2026-3afb09",
-      "name": "CraftForms 2026",
-      "category": "events",
-      "subcategories": [
-        "crafts",
-        "visual-arts"
-      ],
-      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "2027-01-23",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.craftforms.org",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "29 dates, Dec 16 - Jan 23",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-05",
-        "2027-01-06",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-12",
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-19",
-        "2027-01-20",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23"
-      ],
-      "occurrences": 29
-    },
-    {
-      "id": "media-dining-under-the-stars",
-      "name": "Dining Under the Stars",
-      "category": "events",
-      "subcategories": [
-        "food-festival",
-        "street-dining"
-      ],
-      "shortDescription": "Media's signature warm-weather event closing State Street so restaurants serve al fresco dinners under string lights.",
-      "address": "State St, Media, PA 19063",
-      "town": "Media",
-      "lat": 39.9166,
-      "lng": -75.388,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "date",
-        "group",
-        "family"
-      ],
-      "hours": {},
-      "startDate": "",
-      "endDate": "",
-      "recurring": "weekly",
-      "venueId": "media-state-street-district",
-      "phone": "",
-      "website": "",
-      "images": [],
-      "featured": false,
-      "localsGuide": false,
-      "source": "visitdelco.com",
-      "needsVerify": true,
-      "schedule": "Wednesdays, June-August",
-      "nextDate": "2026-12-16",
-      "imageUrl": "",
-      "occurrences": 1,
-      "dates": [
-        "2026-12-16"
-      ]
-    },
-    {
-      "id": "ev-swarthmore-little-elves-workshop-dfd34c",
-      "name": "Little Elves Workshop",
-      "category": "events",
-      "subcategories": [
-        "kids",
-        "music",
-        "performing-arts",
-        "special-audience"
-      ],
-      "shortDescription": "Let your little elves craft a few holiday gifts for their loved ones.",
-      "address": "Park Avenue Community Center (PAC Center) - Park Avenue Room, Swarthmore, PA",
-      "town": "Swarthmore",
-      "lat": 39.901274,
-      "lng": -75.350011,
-      "priceTier": 2,
-      "tags": [
-        "family",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.thepac.center/full-calendar/little-elves-workshop-ages-1-5-with-caregiver",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/4z-6P6uP306y8xhBoN9EnQ.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 16",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-pageturners-book-club-131a40",
-      "name": "Pageturners Book Club",
-      "category": "events",
-      "subcategories": [
-        "literary-arts"
-      ],
-      "shortDescription": "Librarians at RML invite you to join in a lively discussion of this month's book selection, Heartwood by Amity Gaige. All are welcome. No registration necessary.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17461083",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/db613de4-0621-4422-a0e4-74ccf1a63a8b.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 16",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-squash-boys-jv-v-gfs-3271be",
-      "name": "Squash - Boys JV v GFS",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Squash - Boys JV v GFS at Madeira Squash Pavilion in Newtown Square.",
-      "address": "Madeira Squash Pavilion, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/027e8224-00cf-435c-a1ea-83ce2a143a73.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 16",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-tech-fun-with-the-meta-quest-vr-headset-3c07f7",
-      "name": "Tech Fun with the Meta Quest VR Headset",
-      "category": "events",
-      "subcategories": [
-        "games",
-        "special-audience"
-      ],
-      "shortDescription": "Drop in to try out the Quest virtual reality headset- play a game, create art, or travel to a virtual world! First come, first served. For grades 6-12. Teen Room",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-16",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/18049249",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/28499b9f-804b-40d6-928a-c0eba0b74f69.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 16",
-      "nextDate": "2026-12-16",
-      "dates": [
-        "2026-12-16"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-newtown-square-alumni-college-event-a82b73",
       "name": "Alumni College Event",
@@ -473,6 +40,71 @@
         "2026-12-17"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-craftforms-2026-3afb09",
+      "name": "CraftForms 2026",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "visual-arts"
+      ],
+      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
+      "address": "Wayne Art Center, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.03894,
+      "lng": -75.394446,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-17",
+      "endDate": "2027-01-23",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.craftforms.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "28 dates, Dec 17 - Jan 23",
+      "nextDate": "2026-12-17",
+      "dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "occurrences": 28
     },
     {
       "id": "ev-media-demitri-grivas-1b1362",
@@ -2498,6 +2130,86 @@
       "occurrences": 15
     },
     {
+      "id": "ev-wayne-chess-club-634d75",
+      "name": "Chess Club",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "games",
+        "health-wellness",
+        "learning"
+      ],
+      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-23",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/17971809",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Dec 23",
+      "nextDate": "2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "media-dining-under-the-stars",
+      "name": "Dining Under the Stars",
+      "category": "events",
+      "subcategories": [
+        "food-festival",
+        "street-dining"
+      ],
+      "shortDescription": "Media's signature warm-weather event closing State Street so restaurants serve al fresco dinners under string lights.",
+      "address": "State St, Media, PA 19063",
+      "town": "Media",
+      "lat": 39.9166,
+      "lng": -75.388,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "date",
+        "group",
+        "family"
+      ],
+      "hours": {},
+      "startDate": "",
+      "endDate": "",
+      "recurring": "weekly",
+      "venueId": "media-state-street-district",
+      "phone": "",
+      "website": "",
+      "images": [],
+      "featured": false,
+      "localsGuide": false,
+      "source": "visitdelco.com",
+      "needsVerify": true,
+      "schedule": "Wednesdays, June-August",
+      "nextDate": "2026-12-23",
+      "imageUrl": "",
+      "occurrences": 1,
+      "dates": [
+        "2026-12-23"
+      ]
+    },
+    {
       "id": "ev-wayne-eric-mintel-quartet-charlie-brown-christma-c4af0a",
       "name": "Eric Mintel Quartet: Charlie Brown Christmas at 118 North",
       "category": "events",
@@ -2606,6 +2318,45 @@
       "website": "https://www.facebook.com/events/4375980329380216/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/GgNcI3c_6k-Au-F-_ftMLg.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Dec 26",
+      "nextDate": "2026-12-26",
+      "dates": [
+        "2026-12-26"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-media-rkstdy-band-jamaican-jazz-ska-reggae-db53a4",
+      "name": "RKSTDY Band - Jamaican Jazz - Ska - Reggae",
+      "category": "events",
+      "subcategories": [
+        "concert",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Philly’s all-star ska, reggae, and jazz musicians playing ‘60s-style traditional ska, soul",
+      "address": "Shere-E-Punjab Indian Restaurant, Media, PA",
+      "town": "Media",
+      "lat": 39.918127,
+      "lng": -75.392515,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-26",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/rkstdy-band-jamaican-jazz-ska-reggae-tickets-2006656063303",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/XWi7aZpxXUmoebY8UHj4zw.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -3430,6 +3181,46 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-clayton-platt-author-of-magic-in-the-momen-f3c2b1",
+      "name": "Clayton Platt, author of Magic in the Moment: Mindfulness in Real Time",
+      "category": "events",
+      "subcategories": [
+        "author-event",
+        "faith",
+        "lifestyle",
+        "literary-arts"
+      ],
+      "shortDescription": "Clayton Platt, author, Magic in the Moment: Mindfulness in Real Time Tuesday, January 5 7:00pm Winsor Room Join author Clayton Platt for an exploration of how...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-05",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18227285",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/57ccc8db-4805-49df-a7c9-227eadc64b86.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tue, Jan 5",
+      "nextDate": "2027-01-05",
+      "dates": [
+        "2027-01-05"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-ice-hockey-varsity-lawrenceville-7c3d05",
       "name": "Ice Hockey - Varsity @ Lawrenceville",
       "category": "events",
@@ -3583,6 +3374,60 @@
         "2027-01-06"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-bryn-mawr-basketball-upper-school-955b14",
+      "name": "Basketball - Upper School",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "learning",
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Basketball - Upper School at The Agnes Irwin School in Bryn Mawr.",
+      "address": "The Agnes Irwin School, Bryn Mawr, PA",
+      "town": "Bryn Mawr",
+      "lat": 40.028689,
+      "lng": -75.350103,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-06",
+      "endDate": "2027-02-10",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-801-1869",
+      "website": "https://www.baldwinschool.org/page/team-page?Team=302968&fromId=249696",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/94f14392-5a57-4160-b378-7b637cfb697d.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "15 dates, Jan 6 - Feb 10",
+      "nextDate": "2027-01-06",
+      "dates": [
+        "2027-01-06",
+        "2027-01-08",
+        "2027-01-12",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-19",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-26",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-02-02",
+        "2027-02-03",
+        "2027-02-05",
+        "2027-02-10"
+      ],
+      "occurrences": 15
     },
     {
       "id": "ev-wallingford-mad-poets-society-reading-e76ffe",
@@ -4034,6 +3879,47 @@
       "occurrences": 1
     },
     {
+      "id": "ev-swarthmore-2nd-saturdays-family-fun-bear-s-winte-94d57a",
+      "name": "2nd Saturdays Family Fun: Bear's Winter Wonderland",
+      "category": "events",
+      "subcategories": [
+        "family",
+        "kids",
+        "special-audience"
+      ],
+      "shortDescription": "Bear’s Winter Wonderland: Bundle up for an adventure through the forest to bear’s cave on a snowy day.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "267-405-1395",
+      "website": "https://www.thepac.center/events",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/J-X89yaQ6kmP9rapcJE6fA.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 9",
+      "nextDate": "2027-01-09",
+      "dates": [
+        "2027-01-09"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-basketball-boys-varsity-moorestow-565fd8",
       "name": "Basketball - Boys Varsity @ Moorestown",
       "category": "events",
@@ -4060,6 +3946,42 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/71fb6e77-be06-4af3-87c9-8c3c6563f966.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 9",
+      "nextDate": "2027-01-09",
+      "dates": [
+        "2027-01-09"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-frida-kahla-journal-circle-df1442",
+      "name": "Frida Kahla Journal Circle",
+      "category": "events",
+      "subcategories": [
+        "visual-arts"
+      ],
+      "shortDescription": "Most of us know Frida Kahlo’s artwork—but have you seen her diary?",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "2674051395",
+      "website": "https://www.thepac.center/music-arts-and-culture-winter-2027",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/FgD41YKE2kK5Lcz67ZfJ6Q.medium.jpg",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -4303,6 +4225,45 @@
         "2027-01-10"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-myofascial-release-workshop-196783",
+      "name": "Myofascial Release Workshop",
+      "category": "events",
+      "subcategories": [
+        "fitness",
+        "sports-outdoors"
+      ],
+      "shortDescription": "The Myofascial Release workshop is a comprehensive approach to improving mobility, combining stretching, flexibility and mobility work.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-10",
+      "endDate": "2027-03-14",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "2674051395",
+      "website": "https://www.thepac.center/health-and-wellness-winter-2027#cat-workshops",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/k8gNMmSrD0SHKGD9NsOZng.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sundays, Jan 10 - Mar 14",
+      "nextDate": "2027-01-10",
+      "dates": [
+        "2027-01-10",
+        "2027-02-28",
+        "2027-03-14"
+      ],
+      "occurrences": 3
     },
     {
       "id": "ev-wallingford-tri-state-jazz-concert-the-midiri-br-7ed785",
@@ -5220,6 +5181,47 @@
       "occurrences": 7
     },
     {
+      "id": "ev-wayne-delco-the-movie-2025-68c518",
+      "name": "DELCO: THE MOVIE (2025)",
+      "category": "events",
+      "subcategories": [
+        "film",
+        "performing-arts",
+        "special-audience",
+        "theater"
+      ],
+      "shortDescription": "DELCO: THE MOVIE (2025) FRIDAY, JANUARY 15 7PM Winsor Room No registration required Delco: The Movie is a 2025 coming-of-age comedy-drama written and directed by Chris...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-15",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18207699",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/d920b3c4-a427-45fb-9d8d-095699b0cb31.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Jan 15",
+      "nextDate": "2027-01-15",
+      "dates": [
+        "2027-01-15"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-eapa-winterfest-cfda42",
       "name": "EAPA Winterfest",
       "category": "events",
@@ -5600,6 +5602,49 @@
       "occurrences": 1
     },
     {
+      "id": "ev-swarthmore-rhythm-ryme-time-34a999",
+      "name": "Rhythm & Ryme Time",
+      "category": "events",
+      "subcategories": [
+        "family",
+        "kids",
+        "special-audience"
+      ],
+      "shortDescription": "Rhythm & Rhyme Time is an engaging, interactive music and reading experience designed especially for young children.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-16",
+      "endDate": "2027-03-20",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "2674051395",
+      "website": "https://www.thepac.center/children-and-youth-winter-2027",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/15qYYskChU6lS_44PmFdHQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Saturdays, Jan 16 - Mar 20",
+      "nextDate": "2027-01-16",
+      "dates": [
+        "2027-01-16",
+        "2027-02-20",
+        "2027-03-20"
+      ],
+      "occurrences": 3
+    },
+    {
       "id": "ev-chester-royal-rebellion-the-dahsar-ball-f6ef74",
       "name": "Royal Rebellion The DAHSAR BALL",
       "category": "events",
@@ -5741,6 +5786,43 @@
       "website": "https://www.scottarboretum.org/calendar/walkovic-and-schumacher-memorial-lecture-the-gravel-garden-visionary-drought-defying-naturalistic-designs/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fdPyp_DR6E-BZSEj-M0r0A.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Jan 17",
+      "nextDate": "2027-01-17",
+      "dates": [
+        "2027-01-17"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-rotary-arts-conversation-with-horticu-c67220",
+      "name": "Rotary Arts Conversation with Horticulturist Andrew Bunting",
+      "category": "events",
+      "subcategories": [
+        "learning",
+        "talks-lectures"
+      ],
+      "shortDescription": "Dreaming of greener days? Join horticulturist Andrew Bunting for a Rotary Arts Conversation exploring the creativity of gardening and the beauty of the natural world.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 1,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-17",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "267-405-1395",
+      "website": "https://www.thepac.center/events",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dN5vFaIy8kqw2KTPVjwHxA.medium.jpg",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -6025,6 +6107,46 @@
         "2027-01-19"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-pageturners-book-club-131a40",
+      "name": "Pageturners Book Club",
+      "category": "events",
+      "subcategories": [
+        "literary-arts"
+      ],
+      "shortDescription": "Librarians at RML invite you to join in a lively discussion of this month's book selection, The Borrowed life of Frederick Fife by Anna Johnston.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-20",
+      "endDate": "2027-04-21",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18208204",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/db613de4-0621-4422-a0e4-74ccf1a63a8b.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wednesdays, Jan 20 - Apr 21",
+      "nextDate": "2027-01-20",
+      "dates": [
+        "2027-01-20",
+        "2027-02-17",
+        "2027-03-17",
+        "2027-04-21"
+      ],
+      "occurrences": 4
     },
     {
       "id": "ev-lansdowne-richard-thompson-band-d2089f",
@@ -6646,6 +6768,43 @@
       "occurrences": 1
     },
     {
+      "id": "ev-swarthmore-seasonal-yoga-mini-retreat-ab65bb",
+      "name": "Seasonal Yoga Mini Retreat",
+      "category": "events",
+      "subcategories": [
+        "fitness",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Treat yourself to a unique retreat that combines yoga and acupressure.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-23",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "267-405-1395",
+      "website": "https://www.thepac.center/health-and-wellness-winter-2027#cat-workshops",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/F1RIHBeDV0iY7jzmDGWNZg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 23",
+      "nextDate": "2027-01-23",
+      "dates": [
+        "2027-01-23"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-shaman-the-santana-experience-at-118-north-d37df9",
       "name": "Shaman: The Santana Experience at 118 North",
       "category": "events",
@@ -6843,6 +7002,45 @@
         "2027-01-23"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-sound-bath-with-audrey-uchimoto-299294",
+      "name": "Sound Bath with Audrey Uchimoto",
+      "category": "events",
+      "subcategories": [
+        "faith",
+        "lifestyle"
+      ],
+      "shortDescription": "Join Audrey Uchimoto, a local healing intuitive, as she leads us in an immersive and transformative experience of Sound Meditation, also known as a Sound Bath.",
+      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-24",
+      "endDate": "2027-03-12",
+      "recurring": "seasonal",
+      "venueId": "",
+      "phone": "267-405-1395",
+      "website": "https://www.thepac.center/health-and-wellness-winter-2027#cat-workshops",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9SWMqBo5rESVMJVd_4XhmQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Select dates, Jan 24 - Mar 12",
+      "nextDate": "2027-01-24",
+      "dates": [
+        "2027-01-24",
+        "2027-02-21",
+        "2027-03-12"
+      ],
+      "occurrences": 3
     },
     {
       "id": "ev-bryn-mawr-sylvan-consort-the-expanding-consort-f5fb0c",
@@ -9579,8 +9777,8 @@
       ],
       "hours": {},
       "startDate": "2027-02-12",
-      "endDate": "",
-      "recurring": "none",
+      "endDate": "2027-02-19",
+      "recurring": "weekly",
       "venueId": "",
       "phone": "",
       "website": "https://wayneart.org/events/2195/adding-simple-impressionistic-people-in-our-paintings-with-mick-mcandrews",
@@ -9590,12 +9788,13 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Fri, Feb 12",
+      "schedule": "Fridays, Feb 12 - Feb 19",
       "nextDate": "2027-02-12",
       "dates": [
-        "2027-02-12"
+        "2027-02-12",
+        "2027-02-19"
       ],
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "ev-newtown-square-basketball-boys-3rds-v-haverford-8eee7d",
@@ -11845,8 +12044,8 @@
       ],
       "hours": {},
       "startDate": "2027-03-19",
-      "endDate": "",
-      "recurring": "none",
+      "endDate": "2027-04-02",
+      "recurring": "weekly",
       "venueId": "",
       "phone": "",
       "website": "https://wayneart.org/events/2213/painting-winter-in-watercolor-with-mick-mcandrews",
@@ -11856,12 +12055,13 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Fri, Mar 19",
+      "schedule": "Fridays, Mar 19 - Apr 2",
       "nextDate": "2027-03-19",
       "dates": [
-        "2027-03-19"
+        "2027-03-19",
+        "2027-04-02"
       ],
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "ev-wayne-bud-break-spring-on-the-branch-with-margar-f65115",
@@ -13856,6 +14056,45 @@
       "occurrences": 1
     },
     {
+      "id": "ev-media-media-spring-arts-show-2027-f8f50b",
+      "name": "Media Spring Arts Show 2027",
+      "category": "events",
+      "subcategories": [
+        "civic",
+        "visual-arts",
+        "volunteering"
+      ],
+      "shortDescription": "Media Spring Arts Show 2027",
+      "address": "State Street, Media, PA",
+      "town": "Media",
+      "lat": 39.91678,
+      "lng": -75.38769,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-05-16",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.mediaartscouncil.org/calendar/media-spring-arts-show-2027",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/5pJBcpp-zEO0ONtFtpLIpA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, May 16",
+      "nextDate": "2027-05-16",
+      "dates": [
+        "2027-05-16"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "swarthmore-rotary-fun-fair",
       "name": "Swarthmore Rotary Charity Fun Fair",
       "category": "events",
@@ -14214,7 +14453,7 @@
       ],
       "hours": {},
       "startDate": "2027-06-05",
-      "endDate": "2027-06-13",
+      "endDate": "2027-06-14",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -14225,16 +14464,17 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 13",
+      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 14",
       "nextDate": "2027-06-05",
       "dates": [
         "2027-06-05",
         "2027-06-06",
         "2027-06-07",
         "2027-06-12",
-        "2027-06-13"
+        "2027-06-13",
+        "2027-06-14"
       ],
-      "occurrences": 5
+      "occurrences": 6
     },
     {
       "id": "ev-newtown-square-senior-parent-celebration-63c9f9",
