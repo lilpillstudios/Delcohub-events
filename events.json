@@ -1,470 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-18T15:51:29.044177+00:00",
+  "scraped_at": "2026-12-19T15:04:11.666455+00:00",
   "horizon_days": 180,
-  "event_count": 396,
+  "event_count": 388,
   "listings": [
-    {
-      "id": "ev-newtown-square-basketball-girls-jv-v-notre-dame-c116ca",
-      "name": "Basketball - Girls JV v Notre Dame",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls JV v Notre Dame",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/71fb6e77-be06-4af3-87c9-8c3c6563f966.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-girls-varsity-v-notre-707029",
-      "name": "Basketball - Girls Varsity v Notre Dame",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls Varsity v Notre Dame",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/5b5aeea4-791b-4732-b870-55f870e5cb21.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-blood-drive-082730",
-      "name": "Blood Drive",
-      "category": "events",
-      "subcategories": [
-        "civic",
-        "special-audience",
-        "volunteering"
-      ],
-      "shortDescription": "American Red Cross Blood Drive Friday, 12/18 11:30am-4:30pm Winsor Room The American Red Cross is looking for your blood type to help meet patient needs in Southeastern...",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/18057994",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/28d9b7a8-e1c6-4462-80da-cf668a2edae2.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-craftforms-2026-3afb09",
-      "name": "CraftForms 2026",
-      "category": "events",
-      "subcategories": [
-        "crafts",
-        "visual-arts"
-      ],
-      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "2027-01-23",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.craftforms.org",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "27 dates, Dec 18 - Jan 23",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-05",
-        "2027-01-06",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-12",
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-19",
-        "2027-01-20",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23"
-      ],
-      "occurrences": 27
-    },
-    {
-      "id": "ev-media-deconstructing-the-beatles-christmas-editi-3d18c2",
-      "name": "Deconstructing The Beatles: Christmas Edition",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "holiday",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Deconstructing the Beatles: Christmas Edition With Grammy Award winning Producer Phil Nicolo",
-      "address": "Delaware County Institute of Science, Media, PA",
-      "town": "Media",
-      "lat": 39.918825,
-      "lng": -75.391589,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.mediaartscouncil.org/calendar/christmas-with-the-beatles-presented-by-phil-nicolo",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/R6ONFhu9VE6F2aabP6xWkw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-bryn-mawr-found-wandering-christmas-concert-w-sp-1579ee",
-      "name": "Found Wandering Christmas Concert w/ special guests The Midnighters",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "concert",
-        "holiday",
-        "music"
-      ],
-      "shortDescription": "An intimate evening of music. Two show times (5:30pm & 8:00pm)",
-      "address": "Medley Arts Center, Bryn Mawr, PA",
-      "town": "Bryn Mawr",
-      "lat": 40.02467,
-      "lng": -75.326,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/found-wandering-christmas-concert-w-special-guests-the-midnighters-tickets-2004917088984",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/LSWOWKk_4EGe23JRCb82IQ.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-swarthmore-hamell-on-trial-e59259",
-      "name": "Hamell on Trial",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "live-music",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Hamell on Trial is the musical alias of anti-folk punk hero Ed Hamell.",
-      "address": "WaR3House 3, Swarthmore, PA",
-      "town": "Swarthmore",
-      "lat": 39.901337,
-      "lng": -75.349723,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.bandsintown.com/e/108700294?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=event",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/A2eEY6cdMEKy5S2my0u-Hg.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-into-the-mystic-van-morrison-tribute-at-11-6eb323",
-      "name": "Into The Mystic: Van Morrison Tribute at 118 North",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "special-audience"
-      ],
-      "shortDescription": "Into The Mystic: Van Morrison Tribute at 118 North Friday, December 18, 2026 Doors: 7:00 PM | Show: 8:00 PM 21+ Unless Accompanied by Parent or Legal Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1419431646318528/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/de8a8d2e-0aee-4a6e-b082-3194ae1b1c25.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-sophisticated-simplicity-in-watercolor-wit-ce7a94",
-      "name": "Sophisticated Simplicity in Watercolor with Mick McAndrews",
-      "category": "events",
-      "subcategories": [
-        "visual-arts"
-      ],
-      "shortDescription": "A Five Friday, five (5) hour workshop",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://wayneart.org/events/2183/sophisticated-simplicity-in-watercolor-with-mick-mcandrews",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9vHyS0lcJkKHTZNx9SCorg.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "11 dates, Dec 18 - Jan 2",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 11
-    },
-    {
-      "id": "ev-newtown-square-winter-track-girls-dvgtca-invitat-7cf29f",
-      "name": "Winter Track - Girls @ DVGTCA Invitational @ Lehigh",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Winter Track - Girls @ DVGTCA Invitational @ Lehigh",
-      "address": "Lehigh University, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-18",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9f09036d-f755-4f63-9652-5dbcb82a4dcd.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Fri, Dec 18",
-      "nextDate": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-collingdale-a-night-of-grace-glory-gala-c697a0",
       "name": "A Night Of Grace & Glory GALA",
@@ -732,6 +271,69 @@
         "2026-12-19"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-craftforms-2026-3afb09",
+      "name": "CraftForms 2026",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "visual-arts"
+      ],
+      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
+      "address": "Wayne Art Center, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.03894,
+      "lng": -75.394446,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-19",
+      "endDate": "2027-01-23",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.craftforms.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "26 dates, Dec 19 - Jan 23",
+      "nextDate": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "occurrences": 26
     },
     {
       "id": "ev-media-free-play-art-a6bfda",
@@ -1077,6 +679,53 @@
       "dates": [
         "2026-12-19"
       ]
+    },
+    {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-19",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "10 dates, Dec 19 - Jan 2",
+      "nextDate": "2026-12-19",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 10
     },
     {
       "id": "ev-newtown-square-winter-track-boys-jim-mitchell-in-d2ee2d",
@@ -10706,6 +10355,45 @@
         "2027-02-25"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-lansdowne-get-the-led-out-two-mighty-nights-of-z-3f44ee",
+      "name": "Get The Led Out - Two Mighty Nights of Zeppelin!",
+      "category": "events",
+      "subcategories": [
+        "live-music",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Get The Led Out Two Mighty Nights of Zeppelin!",
+      "address": "Lansdowne Theater, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.939405,
+      "lng": -75.27221,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-27",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.etix.com/ticket/e/1062618/get-the-led-out-lansdowne-lansdowne-theater?fbclid=IwY2xjawWSP2lleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9GOzKTSZmh9uoy8HJ6DBOJq5JFr10tnAl8HKDytLsRCsN621oBtmtoW6aQPQ_aem_4mLdPM5WAlmkS7xqMs1wLg",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/VZwd-OLm8UWQKMn3knA2PQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Daily, Feb 26 - Feb 27",
+      "nextDate": "2027-02-26",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "occurrences": 2
     },
     {
       "id": "ev-newtown-square-open-mic-night-e8a0c9",
