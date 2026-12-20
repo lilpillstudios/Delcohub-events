@@ -1,770 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-19T15:04:11.666455+00:00",
+  "scraped_at": "2026-12-20T15:20:20.478783+00:00",
   "horizon_days": 180,
-  "event_count": 388,
+  "event_count": 379,
   "listings": [
-    {
-      "id": "ev-collingdale-a-night-of-grace-glory-gala-c697a0",
-      "name": "A Night Of Grace & Glory GALA",
-      "category": "events",
-      "subcategories": [
-        "destinations",
-        "holiday"
-      ],
-      "shortDescription": "Join us for a night of thanksgiving, praise and adoration as we show appreciation to God for his mercies and graces. All are welcome!!",
-      "address": "Collingdale, PA",
-      "town": "Collingdale",
-      "lat": 39.915686,
-      "lng": -75.268172,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/a-night-of-grace-glory-gala-tickets-2003490490991",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eYg3hCvrUEKxxqObqSbmPQ.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-boys-jv-v-shipley-a3af36",
-      "name": "Basketball - Boys JV v Shipley",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Boys JV v Shipley",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/d79fec9e-625d-494a-8623-ed009ee58656.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-boys-varsity-v-shipley-1a318a",
-      "name": "Basketball - Boys Varsity v Shipley",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Boys Varsity v Shipley",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/94f14392-5a57-4160-b378-7b637cfb697d.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-girls-jv-v-shipley-af0fcd",
-      "name": "Basketball - Girls JV v Shipley",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls JV v Shipley",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dce3bfdb-89e5-4b34-a3fc-0a2507a30f0e.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-girls-varsity-v-shiple-32857e",
-      "name": "Basketball - Girls Varsity v Shipley",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls Varsity v Shipley",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/aa5bfa61-658d-4e5c-8c9b-146f36f52107.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-glen-mills-bird-walks-d33ffe",
-      "name": "Bird Walks",
-      "category": "events",
-      "subcategories": [
-        "nature",
-        "outdoor-recreation",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Newlin Grist Mill and Wild Birds Unlimited (Glen Mills) have teamed up to explore the wonderful world of bird life!",
-      "address": "Newlin Grist Mill, Glen Mills, PA",
-      "town": "Glen Mills",
-      "lat": 39.890529,
-      "lng": -75.506043,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group",
-        "outdoor"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://newlingristmill.org/bird-walks/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/AuYeeb8Vr0-G-xfSB_aimg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-brown-sugar-rolling-stones-tribute-at-118-7d557a",
-      "name": "Brown Sugar (Rolling Stones Tribute) at 118 North",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Brown Sugar (Rolling Stones Tribute) at 118 North Saturday, December 19, 2026 Doors: 7:00 PM | Show: 8:00 PM 21+ Unless Accompanied by a Parent or Guardian Tickets >>...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1612534300273255/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/hlx-kF16zUyt-96ASIIplA.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-wayne-craftforms-2026-3afb09",
-      "name": "CraftForms 2026",
-      "category": "events",
-      "subcategories": [
-        "crafts",
-        "visual-arts"
-      ],
-      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
-      "address": "Wayne Art Center, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.03894,
-      "lng": -75.394446,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "2027-01-23",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.craftforms.org",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "26 dates, Dec 19 - Jan 23",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-05",
-        "2027-01-06",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-12",
-        "2027-01-13",
-        "2027-01-14",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-19",
-        "2027-01-20",
-        "2027-01-21",
-        "2027-01-22",
-        "2027-01-23"
-      ],
-      "occurrences": 26
-    },
-    {
-      "id": "ev-media-free-play-art-a6bfda",
-      "name": "Free Play Art!",
-      "category": "events",
-      "subcategories": [
-        "crafts",
-        "visual-arts"
-      ],
-      "shortDescription": "Join us for a family-friendly craft day and unleash your creative chaos!",
-      "address": "Media Borough Parlor Room, Media, PA",
-      "town": "Media",
-      "lat": 39.920906,
-      "lng": -75.38843,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://tinyurl.com/PlayArt-26",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/tU_y3N2Ic0SBkFKryD432A.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-chester-jingle-with-johnnie-live-music-experienc-79b9da",
-      "name": "Jingle with Johnnie - Live Music Experience",
-      "category": "events",
-      "subcategories": [
-        "live-music",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "A little jingle, a whole lot of soul! Come for the live music, stay for the vibe. R&B favorites, sing-alongs, and a little holiday cheer.",
-      "address": "Everybody Eats, Chester, PA",
-      "town": "Chester",
-      "lat": 39.848032,
-      "lng": -75.360686,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/jingle-with-johnnie-live-music-experience-tickets-2004987737295",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/RQHomnUfnk-uY_R75s0d8w.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "lansdowne-farmers-market-lansdowne",
-      "name": "Lansdowne Farmers Market",
-      "category": "events",
-      "subcategories": [
-        "farmers market",
-        "seasonal"
-      ],
-      "shortDescription": "Seasonal Saturday farmers market in Lansdowne selling local produce, baked goods, and handmade items.",
-      "address": "N Lansdowne Ave, Lansdowne, PA 19050",
-      "town": "Lansdowne",
-      "lat": 39.9385,
-      "lng": -75.2725,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "family",
-        "outdoor",
-        "group"
-      ],
-      "featured": true,
-      "localsGuide": false,
-      "source": "visitdelco.com",
-      "needsVerify": true,
-      "hours": {},
-      "phone": "",
-      "website": "",
-      "images": [],
-      "schedule": "Saturdays, summer-fall",
-      "recurring": "weekly",
-      "nextDate": "2026-12-19",
-      "venueId": "",
-      "imageUrl": "",
-      "occurrences": 1,
-      "dates": [
-        "2026-12-19"
-      ]
-    },
-    {
-      "id": "ev-chester-luther-relives-ugo-f66b92",
-      "name": "Luther ReLives & UGO",
-      "category": "events",
-      "subcategories": [
-        "live-music",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Luther Vandross remains one of the greatest vocalists of all time, and his music continues to inspire audiences worldwide.",
-      "address": "Event Center at Harrah's Philadelphia, Chester, PA",
-      "town": "Chester",
-      "lat": 39.850518,
-      "lng": -75.349234,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/m5tNFjUH_0WU0soCSgZ05A.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-chester-roots-rock-reggae-2026-6e1263",
-      "name": "ROOTS ROCK REGGAE 2026",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Get ready to vibe at ROOTS ROCK REGGAE 2026 – live beats, good vibes, and nonstop reggae fun!",
-      "address": "Harrah's Philadelphia Casino and Racetrack - A Caesars Rewards Destination, Chester, PA",
-      "town": "Chester",
-      "lat": 39.849962,
-      "lng": -75.34766,
-      "priceTier": 3,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/roots-rock-reggae-2026-tickets-2003176147782",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/olsEXCRNxU2z7K3-WClL_A.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-swarthmore-rhythm-rhyme-time-51be1e",
-      "name": "Rhythm & Rhyme Time",
-      "category": "events",
-      "subcategories": [
-        "kids",
-        "music",
-        "performing-arts",
-        "special-audience"
-      ],
-      "shortDescription": "Rhythm & Rhyme Time is an engaging, interactive music and reading experience designed especially for young children.",
-      "address": "Park Avenue Community Center (PAC Center), Swarthmore, PA",
-      "town": "Swarthmore",
-      "lat": 39.901274,
-      "lng": -75.350011,
-      "priceTier": 1,
-      "tags": [
-        "family",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.thepac.center/full-calendar/rhythm-rhyme-time-6b5ra-9rjaf-lbtt8",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Yv4Ti0F48U--swBqYv1Kdg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ridley-park-farmers-market",
-      "name": "Ridley Park Farmers Market",
-      "category": "events",
-      "subcategories": [
-        "market",
-        "seasonal"
-      ],
-      "shortDescription": "Seasonal Saturday market in Ridley Park selling produce, baked goods, and local products through the warmer months.",
-      "schedule": "Saturdays, June-October",
-      "recurring": "weekly",
-      "nextDate": "2026-12-19",
-      "address": "105 E Ward St, Ridley Park, PA 19078",
-      "town": "Ridley Park",
-      "lat": 39.8815,
-      "lng": -75.3238,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "family",
-        "outdoor",
-        "kid-friendly"
-      ],
-      "featured": false,
-      "localsGuide": false,
-      "source": "visitdelco.com",
-      "needsVerify": true,
-      "hours": {},
-      "phone": "",
-      "website": "",
-      "images": [],
-      "venueId": "",
-      "imageUrl": "",
-      "occurrences": 1,
-      "dates": [
-        "2026-12-19"
-      ]
-    },
-    {
-      "id": "springfield-farmers-market",
-      "name": "Springfield Farmers Market",
-      "category": "events",
-      "subcategories": [
-        "market",
-        "seasonal"
-      ],
-      "shortDescription": "Springfield's seasonal outdoor market offers fresh produce, flowers, and local goods on weekends through summer and fall.",
-      "schedule": "Weekends, summer-fall",
-      "recurring": "weekly",
-      "nextDate": "2026-12-19",
-      "address": "Springfield, PA 19064",
-      "town": "Springfield",
-      "lat": 39.9312,
-      "lng": -75.3479,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "family",
-        "outdoor",
-        "kid-friendly"
-      ],
-      "featured": false,
-      "localsGuide": false,
-      "source": "visitdelco.com",
-      "needsVerify": true,
-      "hours": {},
-      "phone": "",
-      "website": "",
-      "images": [],
-      "venueId": "",
-      "imageUrl": "",
-      "occurrences": 1,
-      "dates": [
-        "2026-12-19"
-      ]
-    },
-    {
-      "id": "swarthmore-farmers-market-swarthmore",
-      "name": "Swarthmore Farmers Market",
-      "category": "events",
-      "subcategories": [
-        "farmers market",
-        "seasonal"
-      ],
-      "shortDescription": "Weekly warm-season market in Swarthmore featuring regional farmers, food vendors, and live music.",
-      "address": "Swarthmore Town Center, Swarthmore, PA 19081",
-      "town": "Swarthmore",
-      "lat": 39.903,
-      "lng": -75.349,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "family",
-        "outdoor",
-        "group"
-      ],
-      "featured": false,
-      "localsGuide": false,
-      "source": "visitdelco.com",
-      "needsVerify": true,
-      "hours": {},
-      "phone": "",
-      "website": "",
-      "images": [],
-      "schedule": "Saturdays, warm season",
-      "recurring": "weekly",
-      "nextDate": "2026-12-19",
-      "venueId": "",
-      "imageUrl": "",
-      "occurrences": 1,
-      "dates": [
-        "2026-12-19"
-      ]
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "10 dates, Dec 19 - Jan 2",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 10
-    },
-    {
-      "id": "ev-newtown-square-winter-track-boys-jim-mitchell-in-d2ee2d",
-      "name": "Winter Track - Boys @ Jim Mitchell Invitational @ The Armory",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Winter Track - Boys @ Jim Mitchell Invitational @ The Armory",
-      "address": "Armory, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-19",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7a283148-c0a7-4b68-b1e1-ee4e292920a7.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Sat, Dec 19",
-      "nextDate": "2026-12-19",
-      "dates": [
-        "2026-12-19"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-swarthmore-delco-winter-social-a-holiday-fundrai-981216",
       "name": "Delco Winter Social: A Holiday Fundraiser for Delco Historical Society",
@@ -844,6 +83,52 @@
         "2026-12-20"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-20",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "9 dates, Dec 20 - Jan 2",
+      "nextDate": "2026-12-20",
+      "dates": [
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 9
     },
     {
       "id": "ev-swarthmore-winter-solstice-sound-bath-ccc3a4",
@@ -1081,6 +366,68 @@
         "2026-12-22"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-craftforms-2026-3afb09",
+      "name": "CraftForms 2026",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "visual-arts"
+      ],
+      "shortDescription": "Wayne Art Center is pleased to present CraftForms 2026.",
+      "address": "Wayne Art Center, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.03894,
+      "lng": -75.394446,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-22",
+      "endDate": "2027-01-23",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.craftforms.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cEKWnw7piUWSgeiyMHuijA.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "25 dates, Dec 22 - Jan 23",
+      "nextDate": "2026-12-22",
+      "dates": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "occurrences": 25
     },
     {
       "id": "ev-chester-oldies-in-the-park-a0e86f",
@@ -1424,7 +771,7 @@
       ],
       "hours": {},
       "startDate": "2026-12-24",
-      "endDate": "2027-06-10",
+      "endDate": "2027-06-17",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -1435,7 +782,7 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Thursdays, Dec 24 - Jun 10",
+      "schedule": "Thursdays, Dec 24 - Jun 17",
       "nextDate": "2026-12-24",
       "dates": [
         "2026-12-24",
@@ -1462,9 +809,48 @@
         "2027-05-20",
         "2027-05-27",
         "2027-06-03",
-        "2027-06-10"
+        "2027-06-10",
+        "2027-06-17"
       ],
-      "occurrences": 25
+      "occurrences": 26
+    },
+    {
+      "id": "lansdowne-farmers-market-lansdowne",
+      "name": "Lansdowne Farmers Market",
+      "category": "events",
+      "subcategories": [
+        "farmers market",
+        "seasonal"
+      ],
+      "shortDescription": "Seasonal Saturday farmers market in Lansdowne selling local produce, baked goods, and handmade items.",
+      "address": "N Lansdowne Ave, Lansdowne, PA 19050",
+      "town": "Lansdowne",
+      "lat": 39.9385,
+      "lng": -75.2725,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "family",
+        "outdoor",
+        "group"
+      ],
+      "featured": true,
+      "localsGuide": false,
+      "source": "visitdelco.com",
+      "needsVerify": true,
+      "hours": {},
+      "phone": "",
+      "website": "",
+      "images": [],
+      "schedule": "Saturdays, summer-fall",
+      "recurring": "weekly",
+      "nextDate": "2026-12-26",
+      "venueId": "",
+      "imageUrl": "",
+      "occurrences": 1,
+      "dates": [
+        "2026-12-26"
+      ]
     },
     {
       "id": "ev-wayne-molly-martin-at-118-north-0cef38",
@@ -1544,6 +930,120 @@
         "2026-12-26"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ridley-park-farmers-market",
+      "name": "Ridley Park Farmers Market",
+      "category": "events",
+      "subcategories": [
+        "market",
+        "seasonal"
+      ],
+      "shortDescription": "Seasonal Saturday market in Ridley Park selling produce, baked goods, and local products through the warmer months.",
+      "schedule": "Saturdays, June-October",
+      "recurring": "weekly",
+      "nextDate": "2026-12-26",
+      "address": "105 E Ward St, Ridley Park, PA 19078",
+      "town": "Ridley Park",
+      "lat": 39.8815,
+      "lng": -75.3238,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "family",
+        "outdoor",
+        "kid-friendly"
+      ],
+      "featured": false,
+      "localsGuide": false,
+      "source": "visitdelco.com",
+      "needsVerify": true,
+      "hours": {},
+      "phone": "",
+      "website": "",
+      "images": [],
+      "venueId": "",
+      "imageUrl": "",
+      "occurrences": 1,
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "id": "springfield-farmers-market",
+      "name": "Springfield Farmers Market",
+      "category": "events",
+      "subcategories": [
+        "market",
+        "seasonal"
+      ],
+      "shortDescription": "Springfield's seasonal outdoor market offers fresh produce, flowers, and local goods on weekends through summer and fall.",
+      "schedule": "Weekends, summer-fall",
+      "recurring": "weekly",
+      "nextDate": "2026-12-26",
+      "address": "Springfield, PA 19064",
+      "town": "Springfield",
+      "lat": 39.9312,
+      "lng": -75.3479,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "family",
+        "outdoor",
+        "kid-friendly"
+      ],
+      "featured": false,
+      "localsGuide": false,
+      "source": "visitdelco.com",
+      "needsVerify": true,
+      "hours": {},
+      "phone": "",
+      "website": "",
+      "images": [],
+      "venueId": "",
+      "imageUrl": "",
+      "occurrences": 1,
+      "dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "id": "swarthmore-farmers-market-swarthmore",
+      "name": "Swarthmore Farmers Market",
+      "category": "events",
+      "subcategories": [
+        "farmers market",
+        "seasonal"
+      ],
+      "shortDescription": "Weekly warm-season market in Swarthmore featuring regional farmers, food vendors, and live music.",
+      "address": "Swarthmore Town Center, Swarthmore, PA 19081",
+      "town": "Swarthmore",
+      "lat": 39.903,
+      "lng": -75.349,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "family",
+        "outdoor",
+        "group"
+      ],
+      "featured": false,
+      "localsGuide": false,
+      "source": "visitdelco.com",
+      "needsVerify": true,
+      "hours": {},
+      "phone": "",
+      "website": "",
+      "images": [],
+      "schedule": "Saturdays, warm season",
+      "recurring": "weekly",
+      "nextDate": "2026-12-26",
+      "venueId": "",
+      "imageUrl": "",
+      "occurrences": 1,
+      "dates": [
+        "2026-12-26"
+      ]
     },
     {
       "id": "ev-wayne-rift-phish-tribute-at-118-north-9845ee",
@@ -1698,6 +1198,45 @@
         "2026-12-30"
       ],
       "occurrences": 3
+    },
+    {
+      "id": "ev-media-silent-book-club-media-book-swap-ff0036",
+      "name": "Silent Book Club Media (+ Book Swap",
+      "category": "events",
+      "subcategories": [
+        "flea-market",
+        "literary-arts",
+        "markets"
+      ],
+      "shortDescription": "For book lovers in Media, PA and beyond. Bring your own book and come join us for Silent Book Club!",
+      "address": "Middletown Free Library, Media, PA",
+      "town": "Media",
+      "lat": 39.896022,
+      "lng": -75.40293,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-28",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/silent-book-club-media-book-swap-dec-28-at-middletown-free-library-tickets-2005166726657",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/T0U1ZSFhM0iSGJbiOgUP1w.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Dec 28",
+      "nextDate": "2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "occurrences": 1
     },
     {
       "id": "ev-wayne-yoga-for-all-ages-10d418",
@@ -2469,6 +2008,43 @@
         "2027-01-25"
       ],
       "occurrences": 2
+    },
+    {
+      "id": "ev-chester-little-gems-presented-by-tag-truly-a-gem-2d0d67",
+      "name": "Little Gems Presented by TAG Truly A Gem Inc.",
+      "category": "events",
+      "subcategories": [
+        "destinations"
+      ],
+      "shortDescription": "A one-time, in-person confidence-building celebration for girls ages 4–6, with creativity, fun, and little gems of encouragement.",
+      "address": "J Lewis Crozer Library, Chester, PA",
+      "town": "Chester",
+      "lat": 39.846284,
+      "lng": -75.369703,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-05",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/little-gems-presented-by-tag-truly-a-gem-inc-tickets-2005406033430",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/iyMmAWy7xk6J-eCOknRvUA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tue, Jan 5",
+      "nextDate": "2027-01-05",
+      "dates": [
+        "2027-01-05"
+      ],
+      "occurrences": 1
     },
     {
       "id": "ev-newtown-square-squash-boys-varsity-v-tower-hill-e45da9",
@@ -3739,7 +3315,7 @@
       ],
       "hours": {},
       "startDate": "2027-01-11",
-      "endDate": "",
+      "endDate": "2027-01-12",
       "recurring": "none",
       "venueId": "",
       "phone": "",
@@ -3750,12 +3326,13 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Mon, Jan 11",
+      "schedule": "Daily, Jan 11 - Jan 12",
       "nextDate": "2027-01-11",
       "dates": [
-        "2027-01-11"
+        "2027-01-11",
+        "2027-01-12"
       ],
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "ev-newtown-square-squash-varsity-girls-hill-school-83192c",
@@ -6667,6 +6244,40 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-barbara-benedett-a-practical-philanthropis-8d2060",
+      "name": "Barbara Benedett, \"A Practical Philanthropist\"",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "Come learn the story of Mary Louise Curtis, founder of The Curtis Institute of Music",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-27",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://www.eventbrite.com/e/barbara-benedett-a-practical-philanthropist-tickets-2006595426938",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/TrLm5DeAlUGI8tfgJEIeAQ.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Jan 27",
+      "nextDate": "2027-01-27",
+      "dates": [
+        "2027-01-27"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-basketball-boys-jv-caravel-15e579",
       "name": "Basketball - Boys JV @ Caravel",
       "category": "events",
@@ -7388,6 +6999,43 @@
       "nextDate": "2027-01-29",
       "dates": [
         "2027-01-29"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-swarthmore-doodling-with-dad-4a1bec",
+      "name": "Doodling with Dad",
+      "category": "events",
+      "subcategories": [
+        "lifestyle",
+        "visual-arts"
+      ],
+      "shortDescription": "Bring your little artist for Doodling with Dad, a relaxed two-hour workshop at the PAC.",
+      "address": "Park Avenue Community Center (PAC Center) - Park Avenue Room, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901274,
+      "lng": -75.350011,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-30",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.thepac.center/music-arts-and-culture-winter-2027",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/VszDxv9J7E2c0SwZzXM_cQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 30",
+      "nextDate": "2027-01-30",
+      "dates": [
+        "2027-01-30"
       ],
       "occurrences": 1
     },
