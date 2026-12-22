@@ -1,132 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-21T19:12:50.871193+00:00",
+  "scraped_at": "2026-12-22T16:58:08.830627+00:00",
   "horizon_days": 180,
-  "event_count": 376,
+  "event_count": 385,
   "listings": [
-    {
-      "id": "ev-wayne-a-cozy-nordic-holiday-with-special-appeara-e4dfa0",
-      "name": "A Cozy Nordic Holiday: With Special Appearance from the Snow Queen!",
-      "category": "events",
-      "subcategories": [
-        "family",
-        "kids",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Winsor Room - Registration required - All ages Visit with the Snow Queen for a sing-along and storytime, then get your photo taken with our royal guest while exploring...",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-21",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17980507",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/203ba12e-3146-4daa-a04c-73631664d3ff.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 21",
-      "nextDate": "2026-12-21",
-      "dates": [
-        "2026-12-21"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-glenolden-monday-trivia-night-at-the-fainting-go-c68d01",
-      "name": "Monday Trivia Night at The Fainting Goat (Glenolden - Delaware County",
-      "category": "events",
-      "subcategories": [
-        "animals",
-        "destinations",
-        "farms",
-        "games"
-      ],
-      "shortDescription": "Monday Night Trivia Starts at 7pm at the Fainting Goat in Glenolden, PA. $50 gift card for 1st Place team and $25 for 2nd Place.",
-      "address": "The Fainting Goat Bar and Restaurant, Glenolden, PA",
-      "town": "Glenolden",
-      "lat": 39.903658,
-      "lng": -75.29411,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-28",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/monday-trivia-night-at-the-fainting-goat-glenolden-delaware-county-pa-tickets-1106985927709",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/QD52Na3--EGn6QKh_-aT8g.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mondays, Dec 21 - Dec 28",
-      "nextDate": "2026-12-21",
-      "dates": [
-        "2026-12-21",
-        "2026-12-28"
-      ],
-      "occurrences": 2
-    },
-    {
-      "id": "ev-media-winter-solstice-83ae05",
-      "name": "Winter Solstice",
-      "category": "events",
-      "subcategories": [
-        "destinations",
-        "festival",
-        "street-fair"
-      ],
-      "shortDescription": "Winter Solstice at a Delco venue in Media.",
-      "address": "Media, PA",
-      "town": "Media",
-      "lat": 39.91678,
-      "lng": -75.38769,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group",
-        "outdoor"
-      ],
-      "hours": {},
-      "startDate": "2026-12-21",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.mediaborough.com/calendar.aspx?EID=2935",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/ec6e7177-e658-4022-886b-1826a5cb51f9.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Mon, Dec 21",
-      "nextDate": "2026-12-21",
-      "dates": [
-        "2026-12-21"
-      ],
-      "occurrences": 1
-    },
     {
       "id": "ev-newtown-square-basketball-boys-varsity-abington-5d5db5",
       "name": "Basketball - Boys Varsity @ Abington Friends",
@@ -1001,6 +878,46 @@
       "nextDate": "2026-12-27",
       "dates": [
         "2026-12-27"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-glenolden-monday-trivia-night-at-the-fainting-go-c68d01",
+      "name": "Monday Trivia Night at The Fainting Goat (Glenolden - Delaware County",
+      "category": "events",
+      "subcategories": [
+        "animals",
+        "destinations",
+        "farms",
+        "games"
+      ],
+      "shortDescription": "Monday Night Trivia Starts at 7pm at the Fainting Goat in Glenolden, PA. $50 gift card for 1st Place team and $25 for 2nd Place.",
+      "address": "The Fainting Goat Bar and Restaurant, Glenolden, PA",
+      "town": "Glenolden",
+      "lat": 39.903658,
+      "lng": -75.29411,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-28",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/monday-trivia-night-at-the-fainting-goat-glenolden-delaware-county-pa-tickets-1106985927709",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/QD52Na3--EGn6QKh_-aT8g.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Dec 28",
+      "nextDate": "2026-12-28",
+      "dates": [
+        "2026-12-28"
       ],
       "occurrences": 1
     },
@@ -2283,6 +2200,44 @@
       "occurrences": 1
     },
     {
+      "id": "ev-glen-mills-bird-bingo-with-ethan-a7e77a",
+      "name": "Bird Bingo with Ethan",
+      "category": "events",
+      "subcategories": [
+        "games",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Come on over and play a few games of Bird Bingo for prizes!",
+      "address": "Wild Birds Unlimited, Glen Mills, PA",
+      "town": "Glen Mills",
+      "lat": 39.88612,
+      "lng": -75.531132,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-07",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/bird-bingo-with-ethan-tickets-2005573731018",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/mprAzGWerk6llUudEWCWlQ.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Jan 7",
+      "nextDate": "2027-01-07",
+      "dates": [
+        "2027-01-07"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-dead-band-at-118-north-80105a",
       "name": "Dead Band at 118 North",
       "category": "events",
@@ -2763,6 +2718,46 @@
       "website": "https://www.facebook.com/events/1534532745387320/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9361e5ac-d208-4303-a54f-cf9888f14f8a.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 9",
+      "nextDate": "2027-01-09",
+      "dates": [
+        "2027-01-09"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-ardmore-silhouettes-below-d6e989",
+      "name": "Silhouettes Below",
+      "category": "events",
+      "subcategories": [
+        "concert",
+        "live-music",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Silhouettes Below at The Nail in Ardmore.",
+      "address": "The Nail, Ardmore, PA",
+      "town": "Ardmore",
+      "lat": 39.995764,
+      "lng": -75.301587,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-09",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.bandsintown.com/e/109251558?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=event",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/FJQX1HTT-E2ocaehPlr-lg.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -3991,6 +3986,43 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/20076af0-a3d5-4c8c-a43b-a0003bc637d1.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Jan 15",
+      "nextDate": "2027-01-15",
+      "dates": [
+        "2027-01-15"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-media-silent-book-club-media-january-15th-meet-u-d75c11",
+      "name": "Silent Book Club Media - January 15th Meet-up at Bookish Notions",
+      "category": "events",
+      "subcategories": [
+        "literary-arts"
+      ],
+      "shortDescription": "For book lovers in Media, PA and beyond. Bring your own book and come join us for quiet reading time!",
+      "address": "Bookish Notions, Media, PA",
+      "town": "Media",
+      "lat": 39.917999,
+      "lng": -75.388939,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-15",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/silent-book-club-media-january-15th-meet-up-at-bookish-notions-tickets-2000987942802",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pWuenYfBWkKVabtrRpFzIA.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -5461,6 +5493,43 @@
       "website": "https://www.facebook.com/events/1082360858010368/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/9ffd6ad4-a5fe-4ee8-a746-02776a158996.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Jan 22",
+      "nextDate": "2027-01-22",
+      "dates": [
+        "2027-01-22"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-media-silent-book-club-media-january-22nd-meet-u-9fa7e2",
+      "name": "Silent Book Club Media - January 22nd Meet-up at Burlap and Bean",
+      "category": "events",
+      "subcategories": [
+        "literary-arts"
+      ],
+      "shortDescription": "For book lovers in Media, PA and beyond. Bring your own book and come join us for quiet reading time!",
+      "address": "Burlap And Bean Roastery, Media, PA",
+      "town": "Media",
+      "lat": 39.91815,
+      "lng": -75.39723,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-22",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/silent-book-club-media-january-22nd-meet-up-at-burlap-and-bean-tickets-2006130431123",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PFp9rBm4TUy1v9cyL0TZRA.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -7149,6 +7218,43 @@
       "occurrences": 2
     },
     {
+      "id": "ev-swarthmore-silent-book-club-media-edc813",
+      "name": "Silent Book Club Media",
+      "category": "events",
+      "subcategories": [
+        "literary-arts"
+      ],
+      "shortDescription": "For book lovers in Media, PA and beyond. Bring your own book and come join us for quiet reading time!",
+      "address": "Celia Bookshop, Swarthmore, PA",
+      "town": "Swarthmore",
+      "lat": 39.901558,
+      "lng": -75.34937,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-31",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/silent-book-club-media-january-31st-at-celia-bookshop-tickets-2006134673813",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/PFp9rBm4TUy1v9cyL0TZRA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Jan 31",
+      "nextDate": "2027-01-31",
+      "dates": [
+        "2027-01-31"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-that-1-guy-23aad5",
       "name": "That 1 Guy",
       "category": "events",
@@ -8105,6 +8211,46 @@
       "occurrences": 1
     },
     {
+      "id": "ev-ardmore-the-looms-no-buddy-56ada3",
+      "name": "The Looms & No, Buddy!",
+      "category": "events",
+      "subcategories": [
+        "concert",
+        "live-music",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "The Looms & No, Buddy! at The Nail in Ardmore.",
+      "address": "The Nail, Ardmore, PA",
+      "town": "Ardmore",
+      "lat": 39.995764,
+      "lng": -75.301587,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-06",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.bandsintown.com/e/109299150?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=event",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eX6YPnhX70uldlspUksMUg.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Feb 6",
+      "nextDate": "2027-02-06",
+      "dates": [
+        "2027-02-06"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-voices-of-freedom-gospel-celebration-57c1d9",
       "name": "Voices of Freedom Gospel Celebration",
       "category": "events",
@@ -8328,6 +8474,44 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/39935459-ff78-41d8-9f82-97bd69c90b2e.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sun, Feb 7",
+      "nextDate": "2027-02-07",
+      "dates": [
+        "2027-02-07"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-drexel-hill-romantic-cello-8774e4",
+      "name": "Romantic Cello",
+      "category": "events",
+      "subcategories": [
+        "literary-arts",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Celebrated cellist Amy Barston solos in Dvořák's passionate cello concerto, and Robert Schumann's poetry-infused Spring Symphony.",
+      "address": "Upper Darby School District Performing Arts Center, Drexel Hill, PA",
+      "town": "Drexel Hill",
+      "lat": 39.95531,
+      "lng": -75.345821,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-07",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/romantic-cello-tickets-2006120014968",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/4vuGpZ2Y90SAGFSJBoYGVw.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -9169,6 +9353,41 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/d05c4723-9dca-4e9a-b8b5-9dad7f8c3a98.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Feb 17",
+      "nextDate": "2027-02-17",
+      "dates": [
+        "2027-02-17"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-chester-fruit-tree-winter-pruning-2-17-2027-80438c",
+      "name": "Fruit Tree Winter Pruning 2.17.2027",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "Learn how to winter prune fruit trees. This is a critical step in fruit tree care. It stimulates the direction of fruit tree spring growth.",
+      "address": "Ruth Bennett Community Farm, Chester, PA",
+      "town": "Chester",
+      "lat": 39.846962,
+      "lng": -75.381689,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-17",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/fruit-tree-winter-pruning-2172027-tickets-1995203023954",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Zd86rlnYvkqTvYVs42_CUQ.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -11712,6 +11931,43 @@
       "occurrences": 1
     },
     {
+      "id": "ev-lansdowne-nephew-tommy-friends-47607b",
+      "name": "Nephew Tommy & Friends",
+      "category": "events",
+      "subcategories": [
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The King of Pranks from the Steve Harvey Morning Show Nephew Tommy is coming to the Lansdowne Theater Saturday April 3rd 2027",
+      "address": "Lansdowne Theater, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.939405,
+      "lng": -75.27221,
+      "priceTier": 3,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-04-03",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/nephew-tommy-friends-tickets-2006671261762",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/rxFXF-kMDkGfAteOCTZUVg.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Apr 3",
+      "nextDate": "2027-04-03",
+      "dates": [
+        "2027-04-03"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-chester-philadelphia-union-vs-fc-cincinnati-283fbb",
       "name": "Philadelphia Union vs. FC Cincinnati",
       "category": "events",
@@ -11935,6 +12191,45 @@
       "nextDate": "2027-04-12",
       "dates": [
         "2027-04-12"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-chester-spring-fruit-tree-organic-pest-weed-dise-989674",
+      "name": "Spring Fruit Tree Organic Pest, Weed & Disease Prevention & Control 4.14.27",
+      "category": "events",
+      "subcategories": [
+        "civic",
+        "health-wellness",
+        "lifestyle"
+      ],
+      "shortDescription": "Learn tips and tricks for pest, weed and disease prevention and management from long time small scale orchardists using organic methods.",
+      "address": "Ruth Bennett Community Farm, Chester, PA",
+      "town": "Chester",
+      "lat": 39.846962,
+      "lng": -75.381689,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-04-14",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/spring-fruit-tree-organic-pest-weed-disease-prevention-control-41427-tickets-1995204150323",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/gF9ctTRmUEOQN8PkCLUchA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Apr 14",
+      "nextDate": "2027-04-14",
+      "dates": [
+        "2027-04-14"
       ],
       "occurrences": 1
     },
@@ -13168,6 +13463,46 @@
       "occurrences": 1
     },
     {
+      "id": "ev-chester-fruit-tree-thinning-summer-og-pest-weed-f981e2",
+      "name": "Fruit Tree Thinning & Summer OG Pest, Weed & Disease Prevention 5.13.27",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "health-wellness",
+        "learning",
+        "lifestyle"
+      ],
+      "shortDescription": "Learn how to support your fruit trees by thinning at the right time. Plan ahead for summer organic by learning sheet mulching & foliar feeds",
+      "address": "Ruth Bennett Community Farm, Chester, PA",
+      "town": "Chester",
+      "lat": 39.846962,
+      "lng": -75.381689,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-05-13",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/fruit-tree-thinning-summer-og-pest-weed-disease-prevention-51327-tickets-1995204900567",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/Z2ehJDAXQUCICZv2ZTzzBg.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, May 13",
+      "nextDate": "2027-05-13",
+      "dates": [
+        "2027-05-13"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-spring-concert-for-lower-school-527399",
       "name": "Spring Concert for Lower School",
       "category": "events",
@@ -13682,7 +14017,7 @@
       ],
       "hours": {},
       "startDate": "2027-06-05",
-      "endDate": "2027-06-14",
+      "endDate": "2027-06-19",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -13693,7 +14028,7 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 14",
+      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 19",
       "nextDate": "2027-06-05",
       "dates": [
         "2027-06-05",
@@ -13701,9 +14036,10 @@
         "2027-06-07",
         "2027-06-12",
         "2027-06-13",
-        "2027-06-14"
+        "2027-06-14",
+        "2027-06-19"
       ],
-      "occurrences": 6
+      "occurrences": 7
     },
     {
       "id": "ev-newtown-square-senior-parent-celebration-63c9f9",
