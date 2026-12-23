@@ -1,84 +1,50 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-22T16:58:08.830627+00:00",
+  "scraped_at": "2026-12-23T16:44:27.298921+00:00",
   "horizon_days": 180,
-  "event_count": 385,
+  "event_count": 404,
   "listings": [
     {
-      "id": "ev-newtown-square-basketball-boys-varsity-abington-5d5db5",
-      "name": "Basketball - Boys Varsity @ Abington Friends",
+      "id": "ev-wayne-chess-club-634d75",
+      "name": "Chess Club",
       "category": "events",
       "subcategories": [
-        "sports",
-        "sports-outdoors"
+        "classes",
+        "games",
+        "health-wellness",
+        "learning"
       ],
-      "shortDescription": "Basketball - Boys JV @ Abington Friends",
-      "address": "Abington Friends School, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
+      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
       "priceTier": 0,
       "tags": [
         "free",
         "group"
       ],
       "hours": {},
-      "startDate": "2026-12-22",
-      "endDate": "",
-      "recurring": "none",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-06",
+      "recurring": "weekly",
       "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/17971809",
       "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea3008d-a0ef-4003-9897-ba4228e0a5e2.medium.png",
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Tue, Dec 22",
-      "nextDate": "2026-12-22",
+      "schedule": "Wednesdays, Dec 23 - Jan 6",
+      "nextDate": "2026-12-23",
       "dates": [
-        "2026-12-22"
+        "2026-12-23",
+        "2026-12-30",
+        "2027-01-06"
       ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-newtown-square-basketball-girls-varsity-v-friend-0a1a59",
-      "name": "Basketball - Girls Varsity v Friends Select",
-      "category": "events",
-      "subcategories": [
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Basketball - Girls Varsity v Friends Select",
-      "address": "O'Neill Gym, Newtown Square, PA",
-      "town": "Newtown Square",
-      "lat": 39.98678,
-      "lng": -75.40103,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-22",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.episcopalacademy.org/calendar",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cd7fcb1c-2598-4537-95d4-c5aef83193b9.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Tue, Dec 22",
-      "nextDate": "2026-12-22",
-      "dates": [
-        "2026-12-22"
-      ],
-      "occurrences": 1
+      "occurrences": 3
     },
     {
       "id": "ev-wayne-craftforms-2026-3afb09",
@@ -99,7 +65,7 @@
         "group"
       ],
       "hours": {},
-      "startDate": "2026-12-22",
+      "startDate": "2026-12-23",
       "endDate": "2027-01-23",
       "recurring": "none",
       "venueId": "",
@@ -111,10 +77,9 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "25 dates, Dec 22 - Jan 23",
-      "nextDate": "2026-12-22",
+      "schedule": "24 dates, Dec 23 - Jan 23",
+      "nextDate": "2026-12-23",
       "dates": [
-        "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
@@ -140,252 +105,7 @@
         "2027-01-22",
         "2027-01-23"
       ],
-      "occurrences": 25
-    },
-    {
-      "id": "ev-chester-oldies-in-the-park-a0e86f",
-      "name": "Oldies in the Park",
-      "category": "events",
-      "subcategories": [
-        "concert",
-        "destinations",
-        "music",
-        "outdoor-concert"
-      ],
-      "shortDescription": "Oldies in the Park at Ethel Waters Park in Chester.",
-      "address": "Ethel Waters Park, Chester, PA",
-      "town": "Chester",
-      "lat": 39.846465,
-      "lng": -75.358842,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group",
-        "outdoor"
-      ],
-      "hours": {},
-      "startDate": "2026-12-22",
-      "endDate": "2027-06-15",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.chestercity.com/event/oldies-in-the-park-2/2026-12-22/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/o6XxL0PM3kaE6hDXOaFfuw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Tuesdays, Dec 22 - Jun 15",
-      "nextDate": "2026-12-22",
-      "dates": [
-        "2026-12-22",
-        "2026-12-29",
-        "2027-01-05",
-        "2027-01-12",
-        "2027-01-19",
-        "2027-01-26",
-        "2027-02-02",
-        "2027-02-09",
-        "2027-02-16",
-        "2027-02-23",
-        "2027-03-02",
-        "2027-03-09",
-        "2027-03-16",
-        "2027-03-23",
-        "2027-03-30",
-        "2027-04-06",
-        "2027-04-13",
-        "2027-04-20",
-        "2027-04-27",
-        "2027-05-04",
-        "2027-05-11",
-        "2027-05-18",
-        "2027-05-25",
-        "2027-06-01",
-        "2027-06-08",
-        "2027-06-15"
-      ],
-      "occurrences": 26
-    },
-    {
-      "id": "ev-wayne-preschool-ballet-3317b3",
-      "name": "Preschool Ballet",
-      "category": "events",
-      "subcategories": [
-        "dance",
-        "kids",
-        "performing-arts",
-        "special-audience"
-      ],
-      "shortDescription": "Winsor Room - Registration required Ages 3-6 Bring your fairy dust and experience the magic of ballet with Miss Sarah!",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group",
-        "kid-friendly"
-      ],
-      "hours": {},
-      "startDate": "2026-12-22",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17980287",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/7a00f85d-c787-4eda-a736-f5f847b0dd7e.medium.PNG",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Tue, Dec 22",
-      "nextDate": "2026-12-22",
-      "dates": [
-        "2026-12-22"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-22",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "8 dates, Dec 22 - Jan 2",
-      "nextDate": "2026-12-22",
-      "dates": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 8
-    },
-    {
-      "id": "ev-holmes-tuesday-karaoke-at-haggertys-in-holmes-pa-3b255e",
-      "name": "Tuesday Karaoke at Haggertys in Holmes, PA (Delaware County",
-      "category": "events",
-      "subcategories": [
-        "open-mic",
-        "performing-arts"
-      ],
-      "shortDescription": "Karaoke is Every Tuesday at Haggertys in Homes, PA (Delaware County, PA) Karaoke starts at 8pm.",
-      "address": "Haggerty's Cafe, Holmes, PA",
-      "town": "Holmes",
-      "lat": 39.899696,
-      "lng": -75.305652,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-22",
-      "endDate": "2027-03-30",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/tuesday-karaoke-at-haggertys-in-holmes-pa-delaware-county-pa-tickets-1225315845679",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/g_89wQtSp0Sz9smp4PcgxA.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Tuesdays, Dec 22 - Mar 30",
-      "nextDate": "2026-12-22",
-      "dates": [
-        "2026-12-22",
-        "2026-12-29",
-        "2027-01-05",
-        "2027-01-12",
-        "2027-01-19",
-        "2027-01-26",
-        "2027-02-02",
-        "2027-02-09",
-        "2027-02-16",
-        "2027-02-23",
-        "2027-03-02",
-        "2027-03-09",
-        "2027-03-16",
-        "2027-03-23",
-        "2027-03-30"
-      ],
-      "occurrences": 15
-    },
-    {
-      "id": "ev-wayne-chess-club-634d75",
-      "name": "Chess Club",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "games",
-        "health-wellness",
-        "learning"
-      ],
-      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-23",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17971809",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 23",
-      "nextDate": "2026-12-23",
-      "dates": [
-        "2026-12-23"
-      ],
-      "occurrences": 1
+      "occurrences": 24
     },
     {
       "id": "media-dining-under-the-stars",
@@ -466,6 +186,50 @@
         "2026-12-23"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "7 dates, Dec 23 - Jan 2",
+      "nextDate": "2026-12-23",
+      "dates": [
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 7
     },
     {
       "id": "ev-villanova-villanova-university-women-s-basketbal-8ada39",
@@ -804,6 +568,49 @@
       ]
     },
     {
+      "id": "ev-havertown-train-display-historic-mansion-8a766e",
+      "name": "Train Display & Historic Mansion",
+      "category": "events",
+      "subcategories": [
+        "family",
+        "ongoing",
+        "special-audience"
+      ],
+      "shortDescription": "Celebrate the magic of the holiday season at Historic Grange Estate in Havertown!",
+      "address": "Historic Grange Estate, Havertown, PA",
+      "town": "Havertown",
+      "lat": 39.976839,
+      "lng": -75.284743,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-26",
+      "endDate": "2027-01-03",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.facebook.com/thegrangeestate.net/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/YfWVOp_NoE6JDBFTYSHQyg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Sun, Dec 26 - Jan 3",
+      "nextDate": "2026-12-26",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "occurrences": 4
+    },
+    {
       "id": "ev-wayne-rift-phish-tribute-at-118-north-9845ee",
       "name": "Rift (Phish Tribute) at 118 North",
       "category": "events",
@@ -1118,6 +925,71 @@
       "occurrences": 1
     },
     {
+      "id": "ev-chester-oldies-in-the-park-a0e86f",
+      "name": "Oldies in the Park",
+      "category": "events",
+      "subcategories": [
+        "concert",
+        "destinations",
+        "music",
+        "outdoor-concert"
+      ],
+      "shortDescription": "Oldies in the Park at Ethel Waters Park in Chester.",
+      "address": "Ethel Waters Park, Chester, PA",
+      "town": "Chester",
+      "lat": 39.846465,
+      "lng": -75.358842,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group",
+        "outdoor"
+      ],
+      "hours": {},
+      "startDate": "2026-12-29",
+      "endDate": "2027-06-15",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.chestercity.com/event/oldies-in-the-park-2/2026-12-29/",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/o6XxL0PM3kaE6hDXOaFfuw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tuesdays, Dec 29 - Jun 15",
+      "nextDate": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26",
+        "2027-02-02",
+        "2027-02-09",
+        "2027-02-16",
+        "2027-02-23",
+        "2027-03-02",
+        "2027-03-09",
+        "2027-03-16",
+        "2027-03-23",
+        "2027-03-30",
+        "2027-04-06",
+        "2027-04-13",
+        "2027-04-20",
+        "2027-04-27",
+        "2027-05-04",
+        "2027-05-11",
+        "2027-05-18",
+        "2027-05-25",
+        "2027-06-01",
+        "2027-06-08",
+        "2027-06-15"
+      ],
+      "occurrences": 25
+    },
+    {
       "id": "ev-wayne-open-play-in-the-library-5e7250",
       "name": "Open Play in the Library",
       "category": "events",
@@ -1159,6 +1031,57 @@
         "2026-12-30"
       ],
       "occurrences": 2
+    },
+    {
+      "id": "ev-holmes-tuesday-karaoke-at-haggertys-in-holmes-pa-3b255e",
+      "name": "Tuesday Karaoke at Haggertys in Holmes, PA (Delaware County",
+      "category": "events",
+      "subcategories": [
+        "open-mic",
+        "performing-arts"
+      ],
+      "shortDescription": "Karaoke is Every Tuesday at Haggertys in Homes, PA (Delaware County, PA) Karaoke starts at 8pm.",
+      "address": "Haggerty's Cafe, Holmes, PA",
+      "town": "Holmes",
+      "lat": 39.899696,
+      "lng": -75.305652,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-29",
+      "endDate": "2027-03-30",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/tuesday-karaoke-at-haggertys-in-holmes-pa-delaware-county-pa-tickets-1225315845679",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/g_89wQtSp0Sz9smp4PcgxA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tuesdays, Dec 29 - Mar 30",
+      "nextDate": "2026-12-29",
+      "dates": [
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26",
+        "2027-02-02",
+        "2027-02-09",
+        "2027-02-16",
+        "2027-02-23",
+        "2027-03-02",
+        "2027-03-09",
+        "2027-03-16",
+        "2027-03-23",
+        "2027-03-30"
+      ],
+      "occurrences": 14
     },
     {
       "id": "ev-villanova-villanova-university-men-s-basketball-c83aef",
@@ -1690,6 +1613,46 @@
       "dates": [
         "2027-01-02",
         "2027-02-10"
+      ],
+      "occurrences": 2
+    },
+    {
+      "id": "ev-wayne-3d-printer-for-teens-b6e34c",
+      "name": "3D Printer for Teens",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "special-audience"
+      ],
+      "shortDescription": "Drop in to use the 3D printer or try the 3D printing pen. First come, first served. For grades 6-12. Teen Room",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-11",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18278294",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c9315526-eea5-4cdc-b9eb-4ffa8188ea57.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mondays, Jan 4 - Jan 11",
+      "nextDate": "2027-01-04",
+      "dates": [
+        "2027-01-04",
+        "2027-01-11"
       ],
       "occurrences": 2
     },
@@ -2461,6 +2424,98 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-preschool-spanish-class-c931c2",
+      "name": "Preschool Spanish Class",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "kids",
+        "learning",
+        "lifestyle"
+      ],
+      "shortDescription": "Peter Rabbit Storytime Room - Registration required Ages 2 1/2 - 5 In this 4-week interactive storytime series, students will be introduced to greetings, colors,...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-29",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18293017",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e04e48cf-45db-4883-b6ec-7300514cd7c0.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fridays, Jan 8 - Jan 29",
+      "nextDate": "2027-01-08",
+      "dates": [
+        "2027-01-08",
+        "2027-01-15",
+        "2027-01-22",
+        "2027-01-29"
+      ],
+      "occurrences": 4
+    },
+    {
+      "id": "ev-wayne-reading-rocks-a-music-dance-and-comedy-sho-7179e6",
+      "name": "Reading Rocks!: A Music, Dance, and Comedy Show with Mr. Matt from Turtle Dance Music",
+      "category": "events",
+      "subcategories": [
+        "comedy",
+        "dance",
+        "health-wellness",
+        "kids"
+      ],
+      "shortDescription": "Winsor Room - No registration required - Ages 18 months & up The Reading Rocks!",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-08",
+      "endDate": "2027-06-11",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18292829",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dfbc8e82-cbbc-45df-b109-75d61c56c4ed.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fridays, Jan 8 - Jun 11",
+      "nextDate": "2027-01-08",
+      "dates": [
+        "2027-01-08",
+        "2027-02-12",
+        "2027-03-12",
+        "2027-04-09",
+        "2027-05-14",
+        "2027-06-11"
+      ],
+      "occurrences": 6
+    },
+    {
       "id": "ev-wayne-reggae-thunder-i-yahn-i-arkestra-at-118-no-d32dc4",
       "name": "Reggae Thunder + I Yahn I Arkestra at 118 North",
       "category": "events",
@@ -2489,6 +2544,42 @@
       "website": "https://www.facebook.com/events/1147620067839757/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/oE9osF1nVUqZR-fLs_m27w.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Jan 8",
+      "nextDate": "2027-01-08",
+      "dates": [
+        "2027-01-08"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-philadelphia-soundhouse-live-5cde15",
+      "name": "SOUNDHOUSE LIVE",
+      "category": "events",
+      "subcategories": [
+        "performing-arts"
+      ],
+      "shortDescription": "SOUNDHOUSE gives independent artists opportunities to perform alongside established performers",
+      "address": "Crafty's, Philadelphia, PA",
+      "town": "Philadelphia",
+      "lat": 39.92396,
+      "lng": -75.31271,
+      "priceTier": 1,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-08",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/soundhouse-live-tickets-2006676501434",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bWiaO42TwkCWzkHwiX9j6A.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -3175,6 +3266,48 @@
       "occurrences": 2
     },
     {
+      "id": "ev-media-maker-mondays-e4e42e",
+      "name": "Maker Mondays",
+      "category": "events",
+      "subcategories": [
+        "crafts"
+      ],
+      "shortDescription": "Maker Mondays at Parlor (Mansion) Room in Media.",
+      "address": "Parlor (Mansion) Room, Media, PA",
+      "town": "Media",
+      "lat": 39.920906,
+      "lng": -75.38843,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-11",
+      "endDate": "2027-06-14",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.mediaborough.com/calendar.aspx?EID=3314",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/bd3a038a-7c16-4116-8ffd-2a210530e12a.medium.PNG",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mondays, Jan 11 - Jun 14",
+      "nextDate": "2027-01-11",
+      "dates": [
+        "2027-01-11",
+        "2027-02-08",
+        "2027-03-08",
+        "2027-04-12",
+        "2027-05-10",
+        "2027-06-14"
+      ],
+      "occurrences": 6
+    },
+    {
       "id": "ev-chester-nsbe-philly-widener-university-nsbe-janu-ed4c99",
       "name": "NSBE Philly & Widener University NSBE January GBM",
       "category": "events",
@@ -3292,6 +3425,56 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-toddler-storytime-ages-2-3-years-67d052",
+      "name": "Toddler Storytime (Ages 2 - 3 years)",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "kids",
+        "learning",
+        "lifestyle"
+      ],
+      "shortDescription": "Ages 2 - 3 years - Winsor Room Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-11",
+      "endDate": "2027-02-11",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18293118",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fe5023d6-7e53-42a2-b2aa-b93e19cac158.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Thu, Jan 11 - Feb 11",
+      "nextDate": "2027-01-11",
+      "dates": [
+        "2027-01-11",
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-25",
+        "2027-01-28",
+        "2027-02-01",
+        "2027-02-04",
+        "2027-02-08",
+        "2027-02-11"
+      ],
+      "occurrences": 9
+    },
+    {
       "id": "ev-newtown-square-basketball-girls-ms-c-v-montogmer-14792f",
       "name": "Basketball - Girls MS C v Montogmery",
       "category": "events",
@@ -3368,6 +3551,52 @@
         "2027-01-12"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-mother-goose-on-the-loose-ages-birth-24-mo-94f84e",
+      "name": "Mother Goose on the Loose (Ages Birth - 24 months)",
+      "category": "events",
+      "subcategories": [
+        "kids",
+        "literary-arts",
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Winsor Room - Registration required Birth - Age 24 months Stories, songs, and movement activities to help your young child build early literacy skills in a safe, social...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-12",
+      "endDate": "2027-02-09",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18293172",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/e04e48cf-45db-4883-b6ec-7300514cd7c0.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tuesdays, Jan 12 - Feb 9",
+      "nextDate": "2027-01-12",
+      "dates": [
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26",
+        "2027-02-02",
+        "2027-02-09"
+      ],
+      "occurrences": 5
     },
     {
       "id": "ev-wayne-radlit-book-club-4f7dca",
@@ -3487,6 +3716,47 @@
       "nextDate": "2027-01-12",
       "dates": [
         "2027-01-12"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-library-storytime-at-chick-fil-a-ea2cfb",
+      "name": "Library Storytime at Chick-Fil-A",
+      "category": "events",
+      "subcategories": [
+        "kids",
+        "literary-arts",
+        "special-audience"
+      ],
+      "shortDescription": "Join Miss Carrie for a fun storytime at Chick-Fil-A for ages 2-6!",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-13",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18293515",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/38280c50-03ee-48c0-8203-46b3c2f4b5cc.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Jan 13",
+      "nextDate": "2027-01-13",
+      "dates": [
+        "2027-01-13"
       ],
       "occurrences": 1
     },
@@ -3750,6 +4020,87 @@
       "website": "https://wayneart.org/events/2182/patron-french-provenal-culinary-evening-with-chef-patrick-nina-gauthron-and-sommelier-michael-walsh",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/ZUbA7rylEkKVXHpkNIh-Jw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Jan 14",
+      "nextDate": "2027-01-14",
+      "dates": [
+        "2027-01-14"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-preschool-storytime-craft-ages-3-5-years-7202f3",
+      "name": "Preschool Storytime & Craft (Ages 3-5 years)",
+      "category": "events",
+      "subcategories": [
+        "crafts",
+        "kids",
+        "literary-arts",
+        "music"
+      ],
+      "shortDescription": "Ages 3 - 5 years Winsor Room - Registration required Stories, songs, and movement activities to help your young child engage with literature in a safe, social setting.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-14",
+      "endDate": "2027-02-11",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18293303",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/c537856d-867f-43e4-8bdd-b49297ef9405.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thursdays, Jan 14 - Feb 11",
+      "nextDate": "2027-01-14",
+      "dates": [
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-28",
+        "2027-02-04",
+        "2027-02-11"
+      ],
+      "occurrences": 5
+    },
+    {
+      "id": "ev-wayne-rml-cookbook-club-8aac35",
+      "name": "RML Cookbook Club",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "Do you enjoy trying out new recipes? Sign up for Cookbook Club, where you'll prepare a dish from our featured cookbook, Dig In!, by Erin O'Brien, sample recipes others...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-14",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18029789",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3b7389f5-900a-4a0e-b12a-d72b2c058736.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -4413,6 +4764,41 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-harmonies-for-home-4ef0dc",
+      "name": "Harmonies for HOME",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "Join Everett Finn-Lerner, Colbie Tomei, Faye Stockmal, Maya Medina & Mary Kinsella live at 118 North to support Project HOME!",
+      "address": "118 NORTH, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.044905,
+      "lng": -75.388148,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-16",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/harmonies-for-home-tickets-2006032926484",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dEmU9HFtuk2hWKf19r52pA.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 16",
+      "nextDate": "2027-01-16",
+      "dates": [
+        "2027-01-16"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-swarthmore-rhythm-ryme-time-34a999",
       "name": "Rhythm & Ryme Time",
       "category": "events",
@@ -4998,6 +5384,85 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-sing-along-with-dani-b-9fbaed",
+      "name": "Sing Along with Dani B!",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Winsor Room - No registration required - Ages birth-6 years Join local children's entertainer, Dani B, for a fun, interactive music session filled with singing,...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-20",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18293672",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/29285568-7de3-428e-a16d-3491ad349d9e.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Jan 20",
+      "nextDate": "2027-01-20",
+      "dates": [
+        "2027-01-20"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-teen-book-review-cafe-c97382",
+      "name": "Teen Book Review Cafe",
+      "category": "events",
+      "subcategories": [
+        "civic",
+        "food",
+        "food-drink",
+        "literary-arts"
+      ],
+      "shortDescription": "Do you enjoy reading? Do you like talking about books with others?",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-20",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18278365",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3dd1f9ae-52ef-4143-a3b0-f01137e1f714.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Jan 20",
+      "nextDate": "2027-01-20",
+      "dates": [
+        "2027-01-20"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-upper-school-welcome-reception-02f58c",
       "name": "Upper School Welcome Reception",
       "category": "events",
@@ -5024,6 +5489,46 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/220822T170928%7CDAaDrjct6UiUWaoUv8zESQ.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Jan 20",
+      "nextDate": "2027-01-20",
+      "dates": [
+        "2027-01-20"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-walk-in-septa-senior-key-card-event-e437b9",
+      "name": "WALK-IN SEPTA Senior Key Card event",
+      "category": "events",
+      "subcategories": [
+        "fitness",
+        "special-audience",
+        "sports-outdoors"
+      ],
+      "shortDescription": "SEPTA Senior Card Event Wednesday, 1/20/27 10am-12:30pm Teen Room Do you need a SEPTA Senior Key Card?",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-20",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18325476",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/76a56556-542b-4ec4-bc83-c92ec367f3fd.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -5220,6 +5725,44 @@
       "website": "https://www.eventbrite.com/e/other-legacies-great-unsung-american-poets-with-editor-adrienne-perry-tickets-2005944256269",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/xEPLZfayKky1W0tRzLlxXg.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Jan 21",
+      "nextDate": "2027-01-21",
+      "dates": [
+        "2027-01-21"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-tail-waggin-tutors-70c78c",
+      "name": "Tail Waggin' Tutors",
+      "category": "events",
+      "subcategories": [
+        "lifestyle",
+        "literary-arts"
+      ],
+      "shortDescription": "Peter Rabbit Room - Registration required - Grades K-5th Practice reading to therapy dogs Benny and Chewy.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-21",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18293797",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/0f2575b7-6157-40f2-9d56-21499a4ccb9a.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -5467,6 +6010,45 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-friday-film-practical-magic-2-2c7d06",
+      "name": "Friday Film: PRACTICAL MAGIC 2",
+      "category": "events",
+      "subcategories": [
+        "film",
+        "performing-arts",
+        "visual-arts"
+      ],
+      "shortDescription": "Friday Films Friday, January 22 2:00pm Winsor Room Film: Practical Magic (2026) The supernatural-romantic-fantasy sequel to Practical Magic (1998), the film stars Sandra...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-01-22",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18294633",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/8aa14537-9f18-4b9f-899e-fc0012516744.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Fri, Jan 22",
+      "nextDate": "2027-01-22",
+      "dates": [
+        "2027-01-22"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-melt-with-you-at-118-north-0912e3",
       "name": "Melt With You at 118 North",
       "category": "events",
@@ -5643,6 +6225,48 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/6fd36e51-1df7-4647-a66f-8bfe543660fb.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Sat, Jan 23",
+      "nextDate": "2027-01-23",
+      "dates": [
+        "2027-01-23"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-messy-creative-art-adventures-for-kids-127801",
+      "name": "Messy Creative Art Adventures for Kids",
+      "category": "events",
+      "subcategories": [
+        "kids",
+        "lifestyle",
+        "special-audience",
+        "visual-arts"
+      ],
+      "shortDescription": "Winsor Room - Registration required - Grades K-5th A beginner-friendly art experience centered around creativity, exploration, experimentation, and-most...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly"
+      ],
+      "hours": {},
+      "startDate": "2027-01-23",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18297643",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dce0b9d7-c45e-4cfd-a9e4-024ffaf54dc3.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -6500,6 +7124,49 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-mountain-laurel-book-club-49ca5c",
+      "name": "Mountain Laurel Book Club",
+      "category": "events",
+      "subcategories": [
+        "kids",
+        "literary-arts",
+        "outdoor-recreation",
+        "special-audience"
+      ],
+      "shortDescription": "Winsor Room - Registration required - Grades 3rd-5th A book club featuring discussion of 2026-2027 Mountain Laurel Award-winning books along with a variety of response...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group",
+        "kid-friendly",
+        "outdoor"
+      ],
+      "hours": {},
+      "startDate": "2027-01-28",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18297679",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3f703fca-10f0-4ff3-917e-cf044452a35c.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Jan 28",
+      "nextDate": "2027-01-28",
+      "dates": [
+        "2027-01-28"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-squash-boys-jv-haverford-0ef401",
       "name": "Squash - Boys JV @ Haverford",
       "category": "events",
@@ -7329,6 +7996,46 @@
         "2027-04-17"
       ],
       "occurrences": 2
+    },
+    {
+      "id": "ev-wayne-celebrate-chinese-new-year-8ed88f",
+      "name": "Celebrate Chinese New Year!",
+      "category": "events",
+      "subcategories": [
+        "destinations",
+        "holiday",
+        "lifestyle",
+        "multicultural"
+      ],
+      "shortDescription": "Winsor Room - Registration required Ages 5 & up A professional Mandarin instructor from the Main Line Chinese Culture Center will introduce families to the legends and...",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-02-01",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18297683",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3cfa2db6-55f7-4a59-b5e3-7719cd21b79b.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Mon, Feb 1",
+      "nextDate": "2027-02-01",
+      "dates": [
+        "2027-02-01"
+      ],
+      "occurrences": 1
     },
     {
       "id": "ev-newtown-square-ice-hockey-varsity-hill-school-cac826",
@@ -11215,6 +11922,40 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-maj-gen-mari-k-eder-the-girls-who-beat-the-39da24",
+      "name": "Maj. Gen. Mari K Eder: The Girls Who Beat the Odds",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "Mari Eder returns with her new book about the women athletes who opened doors and possibilities",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-03-16",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://www.eventbrite.com/e/maj-gen-mari-k-eder-the-girls-who-beat-the-odds-tickets-2007191172830",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/U35bGx_PgEyTfB7AaMEn0w.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tue, Mar 16",
+      "nextDate": "2027-03-16",
+      "dates": [
+        "2027-03-16"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "media-restaurant-week",
       "name": "Media Restaurant Week",
       "category": "events",
@@ -11617,6 +12358,40 @@
       "nextDate": "2027-03-22",
       "dates": [
         "2027-03-22"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-wayne-arcangela-the-rebel-nun-who-defied-the-vat-f54fff",
+      "name": "Arcangela:The Rebel Nun Who Defied the Vatican and Set the World Ablaze",
+      "category": "events",
+      "subcategories": [],
+      "shortDescription": "The fascinating, never-before-told story of Arcangela Tarabotti, the late-Renaissance Venetian nun who set the European world alight",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-03-25",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://www.eventbrite.com/e/arcangela-the-rebel-nun-who-defied-the-vatican-and-set-the-world-ablaze-tickets-2007191715453",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/we2m8ZxxFkSy7N46ral12A.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Mar 25",
+      "nextDate": "2027-03-25",
+      "dates": [
+        "2027-03-25"
       ],
       "occurrences": 1
     },
@@ -14017,7 +14792,7 @@
       ],
       "hours": {},
       "startDate": "2027-06-05",
-      "endDate": "2027-06-19",
+      "endDate": "2027-06-20",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -14028,7 +14803,7 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 19",
+      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 20",
       "nextDate": "2027-06-05",
       "dates": [
         "2027-06-05",
@@ -14037,9 +14812,10 @@
         "2027-06-12",
         "2027-06-13",
         "2027-06-14",
-        "2027-06-19"
+        "2027-06-19",
+        "2027-06-20"
       ],
-      "occurrences": 7
+      "occurrences": 8
     },
     {
       "id": "ev-newtown-square-senior-parent-celebration-63c9f9",
