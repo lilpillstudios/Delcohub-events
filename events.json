@@ -1,51 +1,9 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-23T16:44:27.298921+00:00",
+  "scraped_at": "2026-12-24T16:38:42.613297+00:00",
   "horizon_days": 180,
   "event_count": 404,
   "listings": [
-    {
-      "id": "ev-wayne-chess-club-634d75",
-      "name": "Chess Club",
-      "category": "events",
-      "subcategories": [
-        "classes",
-        "games",
-        "health-wellness",
-        "learning"
-      ],
-      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
-      "address": "Radnor Memorial Library, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.042952,
-      "lng": -75.389088,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-23",
-      "endDate": "2027-01-06",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "+1 610-687-1124",
-      "website": "https://delcolibraries.libcal.com/event/17971809",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wednesdays, Dec 23 - Jan 6",
-      "nextDate": "2026-12-23",
-      "dates": [
-        "2026-12-23",
-        "2026-12-30",
-        "2027-01-06"
-      ],
-      "occurrences": 3
-    },
     {
       "id": "ev-wayne-craftforms-2026-3afb09",
       "name": "CraftForms 2026",
@@ -65,7 +23,7 @@
         "group"
       ],
       "hours": {},
-      "startDate": "2026-12-23",
+      "startDate": "2026-12-24",
       "endDate": "2027-01-23",
       "recurring": "none",
       "venueId": "",
@@ -77,10 +35,9 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "24 dates, Dec 23 - Jan 23",
-      "nextDate": "2026-12-23",
+      "schedule": "23 dates, Dec 24 - Jan 23",
+      "nextDate": "2026-12-24",
       "dates": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
@@ -105,171 +62,7 @@
         "2027-01-22",
         "2027-01-23"
       ],
-      "occurrences": 24
-    },
-    {
-      "id": "media-dining-under-the-stars",
-      "name": "Dining Under the Stars",
-      "category": "events",
-      "subcategories": [
-        "food-festival",
-        "street-dining"
-      ],
-      "shortDescription": "Media's signature warm-weather event closing State Street so restaurants serve al fresco dinners under string lights.",
-      "address": "State St, Media, PA 19063",
-      "town": "Media",
-      "lat": 39.9166,
-      "lng": -75.388,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "date",
-        "group",
-        "family"
-      ],
-      "hours": {},
-      "startDate": "",
-      "endDate": "",
-      "recurring": "weekly",
-      "venueId": "media-state-street-district",
-      "phone": "",
-      "website": "",
-      "images": [],
-      "featured": false,
-      "localsGuide": false,
-      "source": "visitdelco.com",
-      "needsVerify": true,
-      "schedule": "Wednesdays, June-August",
-      "nextDate": "2026-12-23",
-      "imageUrl": "",
-      "occurrences": 1,
-      "dates": [
-        "2026-12-23"
-      ]
-    },
-    {
-      "id": "ev-wayne-eric-mintel-quartet-charlie-brown-christma-c4af0a",
-      "name": "Eric Mintel Quartet: Charlie Brown Christmas at 118 North",
-      "category": "events",
-      "subcategories": [
-        "christmas",
-        "holiday",
-        "music",
-        "performing-arts"
-      ],
-      "shortDescription": "Eric Mintel Quartet: Charlie Brown Christmas at 118 North Wednesday, December 23, 2026 Doors: 4:00 PM | Show: 6:00 PM 21+ Unless Accompanied by a Parent or Guardian...",
-      "address": "118 NORTH, Wayne, PA",
-      "town": "Wayne",
-      "lat": 40.044905,
-      "lng": -75.388148,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-23",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.facebook.com/events/1571758707480386/",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/3add9484-9e7c-4e08-9ea1-c61fbd9858db.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 23",
-      "nextDate": "2026-12-23",
-      "dates": [
-        "2026-12-23"
-      ],
-      "occurrences": 1
-    },
-    {
-      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
-      "name": "The Old Man and the Old Moon",
-      "category": "events",
-      "subcategories": [
-        "music",
-        "performing-arts",
-        "theater"
-      ],
-      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
-      "address": "Hedgerow Theatre, Media, PA",
-      "town": "Media",
-      "lat": 39.897539,
-      "lng": -75.386668,
-      "priceTier": 2,
-      "tags": [
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-23",
-      "endDate": "2027-01-02",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "(610) 565-4211",
-      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "7 dates, Dec 23 - Jan 2",
-      "nextDate": "2026-12-23",
-      "dates": [
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "occurrences": 7
-    },
-    {
-      "id": "ev-villanova-villanova-university-women-s-basketbal-8ada39",
-      "name": "Villanova University Women's Basketball vs University of Connecticut",
-      "category": "events",
-      "subcategories": [
-        "special-audience",
-        "sports",
-        "sports-outdoors"
-      ],
-      "shortDescription": "Villanova University Women's Basketball vs University of Connecticut",
-      "address": "Finneran Pavilion, Villanova, PA",
-      "town": "Villanova",
-      "lat": 40.033811,
-      "lng": -75.335447,
-      "priceTier": 0,
-      "tags": [
-        "family",
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-23",
-      "endDate": "",
-      "recurring": "none",
-      "venueId": "",
-      "phone": "",
-      "website": "https://villanova.com/calendar.aspx?game_id=17939&amp;sport_id=14",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/dce3bfdb-89e5-4b34-a3fc-0a2507a30f0e.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Wed, Dec 23",
-      "nextDate": "2026-12-23",
-      "dates": [
-        "2026-12-23"
-      ],
-      "occurrences": 1
+      "occurrences": 23
     },
     {
       "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
@@ -566,6 +359,49 @@
       "dates": [
         "2026-12-26"
       ]
+    },
+    {
+      "id": "ev-media-the-old-man-and-the-old-moon-14c52d",
+      "name": "The Old Man and the Old Moon",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts",
+        "theater"
+      ],
+      "shortDescription": "The Old Man and the Old Moon November 25 - January 3 Book, music, and lyrics by PigPen Theatre Co.",
+      "address": "Hedgerow Theatre, Media, PA",
+      "town": "Media",
+      "lat": 39.897539,
+      "lng": -75.386668,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-26",
+      "endDate": "2027-01-02",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "(610) 565-4211",
+      "website": "https://www.hedgerowtheatre.org/the-old-man-and-the-old-moon",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/cTqYWIjOmkGxO2PJB_YgHg.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "6 dates, Dec 26 - Jan 2",
+      "nextDate": "2026-12-26",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "occurrences": 6
     },
     {
       "id": "ev-havertown-train-display-historic-mansion-8a766e",
@@ -1122,6 +958,44 @@
       "occurrences": 1
     },
     {
+      "id": "ev-villanova-villanova-wildcats-mens-basketball-vs-9e430c",
+      "name": "Villanova Wildcats Mens Basketball vs. Fairleigh Dickinson Knights Mens Basketball",
+      "category": "events",
+      "subcategories": [
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Villanova Wildcats Mens Basketball vs. Fairleigh Dickinson Knights Mens Basketball at Finneran Pavilion in Villanova.",
+      "address": "Finneran Pavilion, Villanova, PA",
+      "town": "Villanova",
+      "lat": 40.033811,
+      "lng": -75.335447,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-29",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/5b15b818-ec15-43d5-8d9e-bbd48a7fed08.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Tue, Dec 29",
+      "nextDate": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-basketball-boys-jv-v-st-joes-prep-c572f1",
       "name": "Basketball - Boys JV v St. Joes Prep",
       "category": "events",
@@ -1198,6 +1072,87 @@
       "occurrences": 1
     },
     {
+      "id": "ev-wayne-chess-club-634d75",
+      "name": "Chess Club",
+      "category": "events",
+      "subcategories": [
+        "classes",
+        "games",
+        "health-wellness",
+        "learning"
+      ],
+      "shortDescription": "Delaware Valley Chess Club meets at RML, weekly on Wednesdays.",
+      "address": "Radnor Memorial Library, Wayne, PA",
+      "town": "Wayne",
+      "lat": 40.042952,
+      "lng": -75.389088,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "+1 610-687-1124",
+      "website": "https://delcolibraries.libcal.com/event/18290442",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/eea63be5-c4d3-46d5-9632-af64e5f10861.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wednesdays, Dec 30 - Jan 6",
+      "nextDate": "2026-12-30",
+      "dates": [
+        "2026-12-30",
+        "2027-01-06"
+      ],
+      "occurrences": 2
+    },
+    {
+      "id": "media-dining-under-the-stars",
+      "name": "Dining Under the Stars",
+      "category": "events",
+      "subcategories": [
+        "food-festival",
+        "street-dining"
+      ],
+      "shortDescription": "Media's signature warm-weather event closing State Street so restaurants serve al fresco dinners under string lights.",
+      "address": "State St, Media, PA 19063",
+      "town": "Media",
+      "lat": 39.9166,
+      "lng": -75.388,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "date",
+        "group",
+        "family"
+      ],
+      "hours": {},
+      "startDate": "",
+      "endDate": "",
+      "recurring": "weekly",
+      "venueId": "media-state-street-district",
+      "phone": "",
+      "website": "",
+      "images": [],
+      "featured": false,
+      "localsGuide": false,
+      "source": "visitdelco.com",
+      "needsVerify": true,
+      "schedule": "Wednesdays, June-August",
+      "nextDate": "2026-12-30",
+      "imageUrl": "",
+      "occurrences": 1,
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    {
       "id": "ev-wayne-love-you-to-a-tribute-to-the-beatles-at-11-4498f3",
       "name": "Love You To: A Tribute to the Beatles at 118 North",
       "category": "events",
@@ -1225,6 +1180,46 @@
       "website": "https://www.facebook.com/events/29472771115656900/",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/ae3b5cbf-d92f-4c24-96b9-cf5c90b02fac.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Wed, Dec 30",
+      "nextDate": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-villanova-villanova-university-women-s-basketbal-25c8e1",
+      "name": "Villanova University Women's Basketball vs Georgetown University",
+      "category": "events",
+      "subcategories": [
+        "special-audience",
+        "sports",
+        "sports-outdoors"
+      ],
+      "shortDescription": "Villanova University Women's Basketball vs Georgetown University",
+      "address": "Finneran Pavilion, Villanova, PA",
+      "town": "Villanova",
+      "lat": 40.033811,
+      "lng": -75.335447,
+      "priceTier": 0,
+      "tags": [
+        "family",
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-30",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://villanova.com/calendar.aspx?game_id=17940&amp;sport_id=14",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/440b5bad-552b-44ee-a8d7-224f5016a0e0.medium.png",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
@@ -14792,7 +14787,7 @@
       ],
       "hours": {},
       "startDate": "2027-06-05",
-      "endDate": "2027-06-20",
+      "endDate": "2027-06-21",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -14803,7 +14798,7 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 20",
+      "schedule": "Mon, Sat, Sun, Jun 5 - Jun 21",
       "nextDate": "2027-06-05",
       "dates": [
         "2027-06-05",
@@ -14813,9 +14808,10 @@
         "2027-06-13",
         "2027-06-14",
         "2027-06-19",
-        "2027-06-20"
+        "2027-06-20",
+        "2027-06-21"
       ],
-      "occurrences": 8
+      "occurrences": 9
     },
     {
       "id": "ev-newtown-square-senior-parent-celebration-63c9f9",
