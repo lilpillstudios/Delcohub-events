@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-24T16:38:42.613297+00:00",
+  "scraped_at": "2026-12-25T16:42:15.074391+00:00",
   "horizon_days": 180,
   "event_count": 404,
   "listings": [
@@ -23,7 +23,7 @@
         "group"
       ],
       "hours": {},
-      "startDate": "2026-12-24",
+      "startDate": "2026-12-25",
       "endDate": "2027-01-23",
       "recurring": "none",
       "venueId": "",
@@ -35,10 +35,9 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "23 dates, Dec 24 - Jan 23",
-      "nextDate": "2026-12-24",
+      "schedule": "22 dates, Dec 25 - Jan 23",
+      "nextDate": "2026-12-25",
       "dates": [
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-29",
@@ -62,72 +61,7 @@
         "2027-01-22",
         "2027-01-23"
       ],
-      "occurrences": 23
-    },
-    {
-      "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
-      "name": "Thursday Karaoke at Casey's Restaurant (Drexel Hill - Delaware County",
-      "category": "events",
-      "subcategories": [
-        "food",
-        "food-drink",
-        "open-mic",
-        "performing-arts"
-      ],
-      "shortDescription": "Sing your heart out at Casey's Restaurant every Thursday night with some karaoke fun in Drexel Hill, Delaware County, PA! Starts at 8pm.",
-      "address": "Casey's Saloon & Restaurant, Drexel Hill, PA",
-      "town": "Drexel Hill",
-      "lat": 39.960126,
-      "lng": -75.288562,
-      "priceTier": 0,
-      "tags": [
-        "free",
-        "group"
-      ],
-      "hours": {},
-      "startDate": "2026-12-24",
-      "endDate": "2027-06-17",
-      "recurring": "weekly",
-      "venueId": "",
-      "phone": "",
-      "website": "https://www.eventbrite.com/e/thursday-karaoke-at-caseys-restaurant-drexel-hill-delaware-county-pa-tickets-1061653848239",
-      "images": [],
-      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pgpVzPSpoUaADfBllel6lw.medium.png",
-      "featured": false,
-      "localsGuide": false,
-      "source": "delcotimes.com",
-      "needsVerify": false,
-      "schedule": "Thursdays, Dec 24 - Jun 17",
-      "nextDate": "2026-12-24",
-      "dates": [
-        "2026-12-24",
-        "2026-12-31",
-        "2027-01-07",
-        "2027-01-14",
-        "2027-01-21",
-        "2027-01-28",
-        "2027-02-04",
-        "2027-02-11",
-        "2027-02-18",
-        "2027-02-25",
-        "2027-03-04",
-        "2027-03-11",
-        "2027-03-18",
-        "2027-03-25",
-        "2027-04-01",
-        "2027-04-08",
-        "2027-04-15",
-        "2027-04-22",
-        "2027-04-29",
-        "2027-05-06",
-        "2027-05-13",
-        "2027-05-20",
-        "2027-05-27",
-        "2027-06-03",
-        "2027-06-10",
-        "2027-06-17"
-      ],
-      "occurrences": 26
+      "occurrences": 22
     },
     {
       "id": "lansdowne-farmers-market-lansdowne",
@@ -783,7 +717,7 @@
       ],
       "hours": {},
       "startDate": "2026-12-29",
-      "endDate": "2027-06-15",
+      "endDate": "2027-06-22",
       "recurring": "weekly",
       "venueId": "",
       "phone": "",
@@ -794,7 +728,7 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "Tuesdays, Dec 29 - Jun 15",
+      "schedule": "Tuesdays, Dec 29 - Jun 22",
       "nextDate": "2026-12-29",
       "dates": [
         "2026-12-29",
@@ -821,9 +755,10 @@
         "2027-05-25",
         "2027-06-01",
         "2027-06-08",
-        "2027-06-15"
+        "2027-06-15",
+        "2027-06-22"
       ],
-      "occurrences": 25
+      "occurrences": 26
     },
     {
       "id": "ev-wayne-open-play-in-the-library-5e7250",
@@ -1387,6 +1322,70 @@
         "2026-12-31"
       ],
       "occurrences": 1
+    },
+    {
+      "id": "ev-drexel-hill-thursday-karaoke-at-casey-s-restaura-4579c1",
+      "name": "Thursday Karaoke at Casey's Restaurant (Drexel Hill - Delaware County",
+      "category": "events",
+      "subcategories": [
+        "food",
+        "food-drink",
+        "open-mic",
+        "performing-arts"
+      ],
+      "shortDescription": "Sing your heart out at Casey's Restaurant every Thursday night with some karaoke fun in Drexel Hill, Delaware County, PA! Starts at 8pm.",
+      "address": "Casey's Saloon & Restaurant, Drexel Hill, PA",
+      "town": "Drexel Hill",
+      "lat": 39.960126,
+      "lng": -75.288562,
+      "priceTier": 0,
+      "tags": [
+        "free",
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2026-12-31",
+      "endDate": "2027-06-17",
+      "recurring": "weekly",
+      "venueId": "",
+      "phone": "",
+      "website": "https://www.eventbrite.com/e/thursday-karaoke-at-caseys-restaurant-drexel-hill-delaware-county-pa-tickets-1061653848239",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pgpVzPSpoUaADfBllel6lw.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thursdays, Dec 31 - Jun 17",
+      "nextDate": "2026-12-31",
+      "dates": [
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-28",
+        "2027-02-04",
+        "2027-02-11",
+        "2027-02-18",
+        "2027-02-25",
+        "2027-03-04",
+        "2027-03-11",
+        "2027-03-18",
+        "2027-03-25",
+        "2027-04-01",
+        "2027-04-08",
+        "2027-04-15",
+        "2027-04-22",
+        "2027-04-29",
+        "2027-05-06",
+        "2027-05-13",
+        "2027-05-20",
+        "2027-05-27",
+        "2027-06-03",
+        "2027-06-10",
+        "2027-06-17"
+      ],
+      "occurrences": 25
     },
     {
       "id": "ev-newtown-square-basketball-boys-varsity-penningto-9c925e",
