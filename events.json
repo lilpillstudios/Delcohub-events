@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "scraped_at": "2026-12-25T16:42:15.074391+00:00",
+  "scraped_at": "2026-12-26T15:46:20.147601+00:00",
   "horizon_days": 180,
-  "event_count": 404,
+  "event_count": 408,
   "listings": [
     {
       "id": "ev-wayne-craftforms-2026-3afb09",
@@ -23,7 +23,7 @@
         "group"
       ],
       "hours": {},
-      "startDate": "2026-12-25",
+      "startDate": "2026-12-26",
       "endDate": "2027-01-23",
       "recurring": "none",
       "venueId": "",
@@ -35,10 +35,9 @@
       "localsGuide": false,
       "source": "delcotimes.com",
       "needsVerify": false,
-      "schedule": "22 dates, Dec 25 - Jan 23",
-      "nextDate": "2026-12-25",
+      "schedule": "21 dates, Dec 26 - Jan 23",
+      "nextDate": "2026-12-26",
       "dates": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-29",
         "2026-12-30",
@@ -61,7 +60,7 @@
         "2027-01-22",
         "2027-01-23"
       ],
-      "occurrences": 22
+      "occurrences": 21
     },
     {
       "id": "lansdowne-farmers-market-lansdowne",
@@ -12059,6 +12058,43 @@
       "occurrences": 1
     },
     {
+      "id": "ev-lansdowne-ilyaimy-at-lansdowne-folk-club-94aa95",
+      "name": "ilyAIMY at Lansdowne Folk Club",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Lansdowne Folk Club presents energetic, electric, and edgy folk band ilyAIMY on Thursday, March 18, 2027.",
+      "address": "Lansdowne Folk Club, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.93561,
+      "lng": -75.27206,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-03-18",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://folkclub.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/AYbWPoMGZUeXq2mVhxXMHw.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Mar 18",
+      "nextDate": "2027-03-18",
+      "dates": [
+        "2027-03-18"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-wayne-alla-prima-painting-4-fridays-with-georgan-11bb00",
       "name": "Alla Prima Painting 4 Fridays with Georganna Lenssen",
       "category": "events",
@@ -13345,6 +13381,43 @@
       "occurrences": 1
     },
     {
+      "id": "ev-lansdowne-ash-eric-at-lansdowne-folk-club-7bc482",
+      "name": "Ash & Eric at Lansdowne Folk Club",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "On April 22, 2027, Lansdowne Folk Club will present Ash & Eric, known for their warm harmonies, acoustic guitars, and stage performances.",
+      "address": "Lansdowne Folk Club, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.93561,
+      "lng": -75.27206,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-04-22",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://folkclub.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/1pRiB3FJ20iVjBUbg-zPIw.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Apr 22",
+      "nextDate": "2027-04-22",
+      "dates": [
+        "2027-04-22"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-artsfest-dbb0bb",
       "name": "ArtsFest",
       "category": "events",
@@ -14312,6 +14385,43 @@
       "occurrences": 1
     },
     {
+      "id": "ev-lansdowne-the-rough-tumble-at-lansdowne-folk-clu-707dc4",
+      "name": "The Rough & Tumble at Lansdowne Folk Club",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Lansdowne Folk Club presents The Rough and Tumble, a dynamic folk-rock duo on Thursday, May 13, 2027.",
+      "address": "Lansdowne Folk Club, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.93561,
+      "lng": -75.27206,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-05-13",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://folkclub.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/aOlS3A_WaUGvFzAxiXUl6w.medium.jpg",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, May 13",
+      "nextDate": "2027-05-13",
+      "dates": [
+        "2027-05-13"
+      ],
+      "occurrences": 1
+    },
+    {
       "id": "ev-newtown-square-ms-us-band-concert-abe706",
       "name": "MS & US Band Concert",
       "category": "events",
@@ -14758,6 +14868,43 @@
       "website": "https://www.episcopalacademy.org/calendar",
       "images": [],
       "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/08e27546-cb90-4eb6-9150-6c0c7d7bf89b.medium.png",
+      "featured": false,
+      "localsGuide": false,
+      "source": "delcotimes.com",
+      "needsVerify": false,
+      "schedule": "Thu, Jun 3",
+      "nextDate": "2027-06-03",
+      "dates": [
+        "2027-06-03"
+      ],
+      "occurrences": 1
+    },
+    {
+      "id": "ev-lansdowne-kray-van-kirk-at-lansdowne-folk-club-17dcf7",
+      "name": "Kray Van Kirk at Lansdowne Folk Club",
+      "category": "events",
+      "subcategories": [
+        "music",
+        "performing-arts"
+      ],
+      "shortDescription": "Lansdowne Folk Club presents Kray Van Kirk, a finger-style guitarist with a precise baritone on Thursday, June 3, 2027.",
+      "address": "Lansdowne Folk Club, Lansdowne, PA",
+      "town": "Lansdowne",
+      "lat": 39.93561,
+      "lng": -75.27206,
+      "priceTier": 2,
+      "tags": [
+        "group"
+      ],
+      "hours": {},
+      "startDate": "2027-06-03",
+      "endDate": "",
+      "recurring": "none",
+      "venueId": "",
+      "phone": "",
+      "website": "https://folkclub.org",
+      "images": [],
+      "imageUrl": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/pagaa8DybUacrSwphGMpDA.medium.jpg",
       "featured": false,
       "localsGuide": false,
       "source": "delcotimes.com",
